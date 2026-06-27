@@ -1,0 +1,816 @@
+﻿Summary Expert Report ESP PredictSummary Expert Report ESP Predictwww.se.comwww.se.comFor more information regarding specific asset details, please visit the EcoStruxure Asset Advisor platform by clicking here.For more information regarding specific asset details, please visit the EcoStruxure Asset Advisor platform by clicking here.Nestle TutburyAnalysis Period: 1st NOV 2022 -31st OCT 2023Created onContractContract period 14th AUG2023E&P - 40015780JAN 2022 to  DEC 2023Created byReviewed byCustomer Success Manager[Malappa.c][Kevin. Jones][Tan Singh][malappa.c@se.com][kevin.jones-gbt-d@se.com][tan.singh@se.com] Nestle TutburyAnalysis Period: 1st NOV 2022 -31st OCT 2023Created onContractContract period 14th AUG2023E&P - 40015780JAN 2022 to  DEC 2023Created byReviewed byCustomer Success Manager[Malappa.c][Kevin. Jones][Tan Singh][malappa.c@se.com][kevin.jones-gbt-d@se.com][tan.singh@se.com]  
+Summary Expert Report 
+ESP Predict
+Summary Expert Report 
+ESP Predict
+www.se.com
+www.se.com
+For more information regarding specific asset details, please visit the EcoStruxure Asset Advisor platform by clicking here.
+For more information regarding specific asset details, please visit the EcoStruxure Asset Advisor platform by clicking here.
+Nestle Tutbury
+Analysis Period: 1st NOV 2022 -31st OCT 2023
+Created onContractContract period 
+14th AUG2023E&P - 40015780JAN 2022 to  DEC 2023
+Created byReviewed byCustomer Success Manager
+[Malappa.c][Kevin. Jones][Tan Singh]
+[malappa.c@se.com][kevin.jones-gbt-d@se.com][tan.singh@se.com] 
+Nestle Tutbury
+Analysis Period: 1st NOV 2022 -31st OCT 2023
+Created onContractContract period 
+14th AUG2023E&P - 40015780JAN 2022 to  DEC 2023
+Created byReviewed byCustomer Success Manager
+[Malappa.c][Kevin. Jones][Tan Singh]
+[malappa.c@se.com][kevin.jones-gbt-d@se.com][tan.singh@se.com] 
+Contents
+1.Executive Summary3
+1.1.Context3
+1.2.Asset Health3
+1.3.Dynamic Asset Maintenance5
+1.4.Recommendations summary6
+2.Detailed Summary8
+2.1.Electrical view8
+LOW VOLTAGE SWITCHGEARS9
+2.2.LV Circuit Breaker9
+2.2.1.Health Index9
+2.2.2.Asset Analysis10
+2.2.3.Thermal Monitoring – LV panel15
+2.3.Electrical Health Analysis16
+2.3.1.Key Findings16
+2.3.2.LV Electrical Network17
+ENVIRONMENT ANALYSIS20
+2.4.Environmental Monitoring20
+2.4.1.Ambient Temperature20
+2.4.2.Ambient Humidity21
+2.4.3.Harmonic Filter AccuSine PCS22
+2.5.Gateway Communication Status24
+3.Appendix25
+3.1.Health Index Interpretations25
+3.3. Asset Details26
+3.3.4. LV Circuit Breakers26
+3.4. Analytics List27
+3.5. EAA Enhancement28
+3.7. Highlights of Maintenance Report29
+Executive Summary  
+This report presents health status of connected electrical assets and observations in the installation during the reporting period. 
+The information in the report is intended for qualified personnel who is responsible for serving and maintaining your electrical system. Use this information to correct the issues and improve the performance and availability of the system.
+For detailed information in the issue type and asset health details, please, see the full summary report.
+Context
+Connected to cloud since October 2019 Connected to cloud since October 2019 
+Connected to cloud since October 2019 
+Connected to cloud since October 2019 
+     36Connected Assets36Connected Assets0MVAssets0MVAssets0Dry Transformer0Dry Transformer0Oil Transformer0Oil Transformer36LVAsset36LVAsset0LV & MV Drives0LV & MV Drives0Rotating Machines0Rotating MachinesOther AssetsOther Assets           
+36
+Connected Assets
+36
+Connected Assets
+0
+MV
+Assets
+0
+MV
+Assets
+0
+Dry 
+Transformer
+0
+Dry 
+Transformer
+0
+Oil Transformer
+0
+Oil Transformer
+36
+LVAsset
+36
+LVAsset
+0
+LV & MV Drives
+0
+LV & MV Drives
+0
+Rotating Machines
+0
+Rotating Machines
+Other Assets
+Other Assets
+Asset Health
+The following Health Matrix summarizes the asset health status of all the assets computed by the platform and as evaluated by our experts.
+7 Number of assets at medium criticality is in medium health condition and the particulars are given below.
+29 Number of assets in medium criticality are in good health condition and the particulars are given below.
+Asset Name
+Asset: 
+LVCB -41 -7-NH3 Comp 2 Feeder.
+LVCB -41 -15 NH3 Comp-3 Feeder.
+TX-30-15-NH3 Comp Common
+Feeder
+Ticket Reference
+-
+Click here for details
+Issue cause
+Cluster grease aging index
+Asset Name
+Asset: 
+LVCB -TX41 -ACB Main Incomer.
+TX30 - ACB Main Incomer
+Main incomer
+Ticket Reference
+-
+Click here for details
+Issue cause
+Cluster grease aging index, Undervoltage coil (MN) calendar aging.
+Asset Name
+Asset: 
+TX-30-14-NH3 Comp 5
+Main incomer
+Ticket Reference
+-
+Click here for details
+Issue cause
+Cluster grease aging, Corrosion aging trip unit, Opening coil (MX) corrosion
+Asset Name
+Asset: 
+Thermal aging trip unit
+Main incomer
+Ticket Reference
+-
+Click here for details
+Issue cause
+Cluster grease aging index, Undervoltage coil (MN) calendar aging.
+Health index are at 3 due various factors as mentioned above 
+Dynamic Asset Maintenance
+The following table provides a summary of the maintenance index and recommendation for the monitored assets as computed by the platform and evaluated by our experts.
+Last Maintenance date Last Maintenance date Maintenance activity has to be re-scheduled with high priorityMaintenance activity has to be re-scheduled with high priority    
+Last Maintenance date 
+Last Maintenance date 
+Maintenance activity has to be re-scheduled with high priority
+Maintenance activity has to be re-scheduled with high priority
+Please contact the Customer Success Manager to discuss matters concerning the rescheduling of maintenance.Please contact the Customer Success Manager to discuss matters concerning the rescheduling of maintenance.
+Please contact the Customer Success Manager to discuss matters concerning the rescheduling of maintenance.
+Please contact the Customer Success Manager to discuss matters concerning the rescheduling of maintenance.
+Please click here for more details *** Maintenance Schedule is applicable only for Ecostruxure Service Plan and Eco Care offersPlease click here for more details *** Maintenance Schedule is applicable only for Ecostruxure Service Plan and Eco Care offers
+Please click here for more details 
+*** Maintenance Schedule is applicable only for Ecostruxure Service Plan and Eco Care offers
+Please click here for more details 
+*** Maintenance Schedule is applicable only for Ecostruxure Service Plan and Eco Care offers
+Recommendations summary 
+Below, you will find the primary recommendations generated by the platform and our experts. 
+Potential impact on LIFECYCLE MANAGEMENT
+Report/
+Section
+Asset
+Recommendation
+Benefit
+Priority/
+Status
+October -2022/2023
+§2.4.2
+NH4 sub- Station
+Install CL110: Ambient Temperature and humidity parameter are required to evaluate the health of the assets.
+Measure the Environmental parameter
+New
+October -2022/2023
+§2.3.2
+TX-30ACB Main incomer
+Reduce the high switching current which above the rated current, by using smooth starting methods. If VFD are installed by Re-programming current can be reduced.
+Avoid the production down   time.
+Reduce the current stress on the cables
+New
+October -2022/2023
+§2.3.2
+LVCB-41 -15 NH3 Comp-3 Feeder
+Check the breaker protection settings and we have observed electrical wear increased 2% to 3% and captured trip events.
+Avoid the production down   time.
+Pending
+Source of optimization
+Report/
+Section
+Asset
+Recommendation
+Benefit
+Priority/
+Status
+October -2022/2023
+§2.2.3
+NH3 Sub station-TX30 incomer
+Perform a Power Quality study and to comply the harmonics level according to the standards.
+Perform the protection coordination study.
+1.Quality of Power/Avoid the Nuisance tripping /Heating effect on electronic equipment’s
+New
+October -2022/2023
+§2.2.3
+NH3 and NH4 main incomers
+Upgrade the mycologic E to P/H.
+To know the electrical wear of the assets.
+Pending 
+October -2022/2023
+§2.3.2
+LV panels
+Install the Heat tag at LV panels.
+For monitoring the critical connection. It’s starting point to the fire prevention monitoring.
+             Priority – Low             Priority – Medium              Priority – High Status: New / Pending/ In Progress              Priority – Low             Priority – Medium              Priority – High Status: New / Pending/ In Progress 
+             Priority – Low
+             Priority – Medium 
+             Priority – High 
+Status: New / Pending/ In Progress 
+             Priority – Low
+             Priority – Medium 
+             Priority – High 
+Status: New / Pending/ In Progress 
+Detailed Summary
+This section offers comprehensive and detailed information regarding the observations made through the Asset Advisor. It provides an overview of the connected assets at the site, presents a detailed health status assessment, and includes the prioritization of identified issues along with their corresponding recommendations. 
+Electrical view 
+Good HealthMedium HealthPoor HealthGood HealthMedium HealthPoor Health
+Good Health
+Medium Health
+Poor Health
+Good Health
+Medium Health
+Poor Health
+The above Electrical view represents the Single Line Diagram (SLD) of the monitored site and its connected assets. Please share the as-built SLD to ensure that the electrical view accurately reflects the current configuration of the monitoring site.
+To create a Single Line Diagram, we can support with our offer.To create a Single Line Diagram, we can support with our offer.
+To create a Single Line Diagram, we can support with our offer.
+To create a Single Line Diagram, we can support with our offer.
+LOW VOLTAGE SWITCHGEARS
+LV Circuit Breaker
+32 LV Circuit Breakers and 2 LV Panels are connected to EAA cloud platform.
+Health Index
+The following Health Matrix summarizes connected LV Circuit Breaker & LV panel’s health computed by the platform and the criticality as evaluated by the power network experts:
+The health of the assets is the following:
+25 Numbers LV circuit breakers are in good health at medium criticality.
+7 Numbers LV circuit breaker is in medium health at medium criticality.
+2 Numbers LV panel is in good health at medium criticality.
+2.2.2 Key Events 
+LVCB -41 -3 Fire Alarm Panel Feeder, total number of operations increases 2 to 4Operations.
+LVCB -41 -3 Fire Alarm Panel Feeder, 15th August Supply voltage was zero.
+LVCB -41 -6 Chiller -1 Feeder, total number of operations increases 65 to 67 Operations.
+LVCB -41 -6 Chiller -1 Feeder, 01st March 2023 and 15th August 2023, Supply voltage was zero. 
+LVCB -41 -7-NH3 Comp 2 Feeder, total number of operations increases 47 to 51 Operations.
+LVCB -41 -7-NH3 Comp 2 Feeder, 01st and 29th, March 2023 and 15th August 2023, Supply voltage was zero
+LVCB -41 -7-NH3 Comp 2 Feeder, Number of trips measured 2to 4 number of trips.
+LVCB -41 -8-Common Building Services, total number of operations increases 44 to 45 Operations.
+LVCB -41 -15 NH3 Comp-3 Feeder, total number of operations increases 88 to 92 Operations.
+LVCB -41 -15 NH3 Comp-3 Feeder, 01st, 29th, March 2023, and 15th August 2023, Supply voltage and 6th and June 2023 to 9th 2023 June feeder was offline.
+TX-30-6-Chiller 2 feeder, total number of operations increases 23 to 24 Operations.
+TX-30-6-Chiller 2 feeder, on 19th September 2023, Supply voltage was zero.
+TX-30-7-NH3 Comp 4 feed, total number of operations increases 28 to 30 Operations, and 27th April 2023 to 9th September 2023 June feeder was offline.
+TX-30-8-Common Bldg Services, Supply voltage was below threshold several times, 27th April 2023 to 9th September 2023 June feeder was offline.
+LVSB-4 – ACB Main incomer, total number of operations increases 5 to 6 Operations.
+LVSB-4-1 – Glas Jar Loading Bay, total number of operations increases 5 to 6 Operations
+LVSB-4-2 Line 2 Miniform Palletiser, total number of operations increases 6 to 7 Operations.
+LVSB-4-11 - Glass Jar Substation, total number of operations increases 3 to 4 Operations.
+LVSB-4-5 - First Floor DB, total number of operations increases 5 to 6 Operations.
+LVSB-4-7 - Remote PFC, total number of operations increases 12 to 14 Operations and number of trips increased 7 to 8.
+LVSB-4-8 - Glass Jar Warehouse, total number of operations increases 12 to 14 Operations and number of trips increased 7 to 8.
+LVSB-4-10 - Battery Bay, total number of operations increases 03 to 05 Operations.
+LVSB-4-11 - Glass Jar Substation, total number of operations increases 7 to 8Operations.
+LVSB-4-12 - Miniform Greenbean, total number of operations increases 6 to 10 Operations and number of trips increased 7 to 8.
+All chiller feeders and compressor feeders are overloaded most of the time crossing load current above the breaker rated current.
+Detailed recommendations and benefit highlighted in the summary recommendations
+Asset Analysis
+Partial Health Index
+The following table summarizes the partial health status of the asset that is in good, medium, or poor health. 
+LV Circuit Breaker
+Electrical wear
+Mechanical wear
+Corrosion aging
+Trip Unit corrosion aging
+Trip Unit thermal aging
+Health Status
+NH3-TX-30 - ACB Main Incomer
+Ø
+1
+2
+2
+2
+Good
+NH3-TX41-ACB Main Incomer
+Ø
+1
+1
+1
+1
+Good
+NH-4-LVSB-4 -Main Incomer 
+Ø
+1
+2
+1
+2
+Good
+Ø à Data unavailable, X à Data not updated to run the algorithms.
+Concerning all the other assets the partial health index is in good health status.  For details on the recommendation on each Health Index please refer to Appendix- 3.1 
+The health rating 4 indicates that.
+The equipment is faulty on one noncritical function.
+The wear or aging of the equipment has reached a critical level.
+The probability of failure is high above the normal acceptable level.
+Short term maintenance action is needed.
+*The health index will vary based on the incidents of notification index. All other assets partial health index are in good health status except those highlighted above.
+Analytics
+The following table summarizes the various analytics computed on Low Voltage Circuit Breaker.
+Low Voltage Circuit Breaker
+CB Operation number (Δ)
+Mechanical Wear (%)
+Electrical Wear (%)
+Trip Unit Battery Status
+NH3-TX-30 - ACB Main Incomer
+0
+0.05
+Ø
+Not OK
+NH3-LVCB -TX41-ACB Main Incomer
+0
+0.05
+Ø
+Not OK
+NH-4-LVSB-4 -Main Incomer 
+2
+0.06
+Ø
+Not OK
+Number of operations: The number of operations during the monitoring period is in accordance with the normal ageing and does not present any issue, detailed highlighted in Key events section 2.2.2.
+Mechanical wear: Mechanical Wear is very low in comparison with the age of the breakers and therefore there is no issue.
+Trip unit battery status: The battery’s function is to maintain the trip indicator lights in the unlikely event that both the voltage and the auxiliary power supplies are interrupted. Even if all power sources are lost, the history logs are maintained in the non-volatile memory in the trip units. These logs can be accessed to indicate why the circuit breaker tripped. 
+Trip unit battery status is not normal and not found ok.
+Aging
+The ageing of the LV breakers are as follows:
+*The spare breaker is aging is not calculated.
+The ageing is consistent. The aging is computed based on the environmental conditions, the commissioning date, and its nominal lifetime as per the manufacturer the aging process is limited.
+Recommendation: 
+replace the Micrologic trip unit during the next maintenance and schedule the maintenance in next 12months
+Load Factor
+Below is summed up the average and maximum loading of the LV Circuit Breaker during the period:
+LV Circuit Breakers
+Average load factor (%)
+Maximum load factor (%)
+NH3-TX-30 - ACB Main Incomer
+39
+115
+NH3-LVCB -TX41-ACB Main Incomer
+38
+110
+NH-4-LVSB-4 -Main Incomer 
+5
+12
+The LV circuit breakers are operating at a load factor that is lower than their designated ratings. Given that the average load factor is less than 50% and the environmental conditions fall within the acceptable range, the aging process is limited.
+However above highlighted feeder, load profile crossing the specified limit, its only short time period  with respect operating load current.
+Harmonic Filter AccuSine PCS
+The Harmonics filter re-connected on 2nd October 2023.
+The measured maximum IGBT temperature is 58.89 C. and voltage harmonics is maximum 5.5%.
+Parameter
+Maximum
+Average
+IGBT Temperature
+A
+58°C
+40.71°C
+B
+58°C
+40.71°C
+C
+61°C
+42.8°C
+Voltage THD
+A
+5.5%
+2.96%
+B
+5.3%
+2.92%
+C
+5.46%
+2.91%
+Load side THDi
+A
+25.9%
+13.1%
+B
+25.7%
+13.61%
+C
+25.4%
+13.84%
+Source side THDi
+A
+9.2%
+5.11%
+B
+9.14%
+5.02%
+C
+9.03%
+5.0%
+Control board Temperature
+33°C
+28°C
+DC bus voltage
+724V
+666V
+All parameters are within the limit.
+Thermal Monitoring – LV panel
+Following table summarizes the temperature recordings of TH110 sensor installed in the various connection points on TX-30 Main incomer breakers.
+Asset / Location
+Connection points
+ Alarm Threshold
+Maximum Temperature phase A (°C)
+Maximum Temperature phase B (°C)
+Maximum Temperature phase C (°C)
+TX30 -ACB Main Incomer
+Conn. Up
+100
+91.9
+102
+93
+Conn. Down
+100
+103
+121
+114
+LVCB -41 TX41 -ACB Main Incomer
+Conn. Up
+100
+90.8
+97.8
+91.1
+Conn. Down
+100
+82.9
+90.7
+85.3
+Bus coupler
+Conn. Up
+100
+51.6
+52.7
+53.1
+Canalis Bus Way Joint 1
+Bus Way
+60
+55.9
+Canalis Bus Way Joint 2
+Bus Way
+60
+64.5
+LV Switch Board NH3 panel:
+The Green Bar indicates that temperature all connection points are within the threshold limits. Hence the connection quality is good, the average temperature discrepancy is not crossing the threshold temperature 15°C.
+Electrical Health Analysis 
+Key Findings
+TX-30 - ACB Main Incomer high voltage harmonics.
+Event
+Volatge Harmonics : The  measured Volatge harmonics are 11%  for the monitoring peroid ,this show the prsenace of harmonics in the netwwork.
+Cause
+The harmonics may be due to non-liner load switching in the network.
+Impact
+•Malfunctions of microprocessor-based equipment
+•Overheating of motors and transformers
+•Power factor correction capacitor failure and/or fuses blowing
+•Intermittent breaker and/or relay operation
+•Decreased operational efficiency
+•Shorter equipment life.
+Recommendation
+Conduct a Power Quality study to find solutions to comply the harmonics level according to the standards.
+LV Electrical Network
+Voltage & Frequency
+The following table summarizes the allowable voltage limits based on standard limit.
+Nominal Voltage
+Minimum (V)
+Maximum (V)
+Reference
+400V
+-6%
++10%
+UK ESQR (-6%) UK ESQR (+10%)
+The following table summarizes the voltage and frequency recordings in the incomer circuit breakers. 
+LV Circuit Breaker
+Phase
+Minimum Voltage (V)
+Maximum Voltage (V)
+Frequency (
+Hz) min/max
+NH3-TX-30 - ACB Main Incomer
+A-B
+375
+429
+49.73-50.29
+B-C
+374
+429
+C-A
+375
+428
+NH3-LVCB -TX41-ACB Main Incomer
+A-B
+379
+427
+49.73-50.29
+B-C
+378
+427
+C-A
+379
+426
+NH-4-LVSB-4 -Main Incomer
+A-B
+375
+429
+49.7-50.3
+B-C
+374
+429
+C-A
+375
+428
+Voltage: Maximum and average voltages are within the standards voltage. However, we noticed that on main incomer of TX30 and Tx41 supply voltage dropping below lower threshold of 377volts, this happening during switching of the compressor and chiller loads, this can be avoided by reducing the starting inrush current of the motors.
+Frequency
+The frequency of the electrical grid is comprised between 49.75 and 50.3 This is in full compliance with the standards which impose a frequency tolerance of ± 1 %, which corresponds to a lower limit of 49.5Hz and an upper one of 50.5Hz.
+Harmonics
+The following table summarizes the allowable Voltage Unbalance and Harmonics based on standard limit.
+Bus Voltage V at PCC
+Voltage Harmonics THDV (%)
+Reference
+V ≤ 1.0 KV
+3
+5% As per ERG std
+Asset Name
+Phase
+Voltage Harmonics
+Max
+Average Current Harmonics
+NH3-TX-30 - ACB Main Incomer
+A
+10.9 %
+18.03 %
+B
+11.3%
+18.3 %
+C
+11.5%
+17.8 %
+NH3-TX-41 - ACB Main Incomer
+A
+10.5 %
+17.59 %
+B
+10.6%
+17.41 %
+C
+10.6%
+17.41 %
+Observations:
+In TX-30 - ACB Main Incomer Voltage Harmonics is maximum 11.5 at Maximum load, it is warning sign for the presence harmonics in the network.
+In NH3-TX-41 - ACB Main Incomer Voltage Harmonics is maximum 11.5 at Maximum load, however April 2023 the harmonics level reduced below 5% it is warning sign for the presence harmonics in the network.
+High current and voltage harmonics in the network this lead the aging of the equipment and insulation degradation of the asset.
+Recommendations: 
+Check the operational usage of installed harmonic’s filter at TX40 incomer.
+Perform the detailed harmonic study for the NH3 TX-30 and NH4 substation, to give the suitable recommendations.
+Power Factor
+The following table summarizes the PF values recorded during the monitoring period.
+LV Circuit Breaker
+Current (A)
+Peak Power (kW)
+Peak Reactive Power (kVAr)
+Peak Power Factor
+NH3-TX-30 - ACB Main Incomer
+3717
+1637
+1865
+0.66 lag
+3950
+3725
+NH3-LVCB -TX41-ACB Main Incomer
+2553
+1707
+619
+0.94 lag
+2175
+2116
+NH4-LVSB-4 -Main 
+391
+264
+94
+1 lag
+351
+351
+Recommendations: 
+It is confirmed that high switching currents are due to starting of motor load.
+We recommend connecting the critical motor/VFD asset to EAA monitor and detailed health of analysis.
+ENVIRONMENT ANALYSIS
+Environmental Monitoring
+Ambient Temperature 
+Based on the standard the following value indicates the normal service conditions for the electrical assets installed.
+Asset Type
+Category
+Limits
+LV Circuit Breaker
+(Ref - IEC 61439-1)
+Ambient Temperature 
+Maximum T <40°C, Minimum T > -5°C
+Average T <35°C for mean time of 24 hours
+Relative Humidity
+Maximum 95 % at −5°C to +30 °C 
+Maximum 70 % at +35 °C & 57 % at +40 °C
+Ambient temperatures of various locations are given below:
+Electrical Room
+Ambient temperature °C
+Minimum
+Average
+Maximum
+Electrical Room  
+11.1
+33.2
+64.3
+LV Switch Board NH3
+15.1
+22.93
+36.8
+LV Switch Board NH3
+15.1
+21.41
+34.43
+The average ambient temperature of all the locations is within the limit specified in the standards. 
+The following graph shows the evolution of the ambient temperature during the period of monitoring:
+Ambient Humidity 
+The Ambient humidity of the monitored locations given below:
+Electrical Room
+Relative humidity %
+Minimum
+Average
+Maximum
+Electrical Room  
+10.74
+32.63
+59.04
+LV Switch Board NH3
+12.61
+35.87
+70.55
+Location sensor 
+16.01
+40.55
+71.01
+The average ambient humidity of all the locations is within the limit specified in the standards.
+The following graph shows the evolution of the ambient humidity during the monitoring period:
+Recommendations:
+we are not monitoring the environmental parameter for NH4 substation, install the CL110 sensors. It will helps evaluate the health of the assets.
+Gateway Communication Status
+Globally the communication between the gateway installed on site and EAA was healthy except few instances where the data flow was stopped. 
+Following table represents the communication status of various gateways installed in the site. 
+Sl. No.
+Gateway
+Communication status
+Remarks
+1
+NH3-TX30
+Online 
+2
+NH3-TX41
+Online 
+3
+NH4-LVCB40
+Online
+LVCB -41 -14-NH3 Comp -1 Feeder, is offline since, Feb 22,2022 12:45:00 PM
+TX-30-9-Surge, is offline since 11/27/2023 01:0,
+Recommendation.
+Check the communication accessories for offline asset.
+Appendix
+Health Index Interpretations
+Level
+Definition
+The equipment is in good health state.
+No abnormal behaviour has been detected.
+Wear and aging are far from any critical level.
+No action is required but the normal maintenance.
+The health of the equipment is correct.
+There are signs of ongoing not critical degradation.
+Wear or aging is getting significant while not critical.
+No immediate action is needed but the equipment should be specifically watched.
+The health of the equipment is worrying.
+There are tangible signs of degradation.
+Wear or aging is approaching the critical limit.
+Maintenance action should be planned.
+The equipment is faulty on one noncritical function.
+The wear or aging of the equipment has reached a critical level.
+The probability of failure is high above the normal acceptable level.
+Short term maintenance action is needed.
+The equipment is faulty and not able to fulfil its main mission.
+Potentially dangerous events may occur.
+Immediate intervention is required.
+3.3. Asset Details
+3.3.4. LV Circuit Breakers
+LV Panel
+Breaker Rating Amps
+Micrologic Trip unit type
+2-AHC
+Compact NSX 250N
+Micrologic 5.2E
+6-Chiller 2
+Compact NSX 400N
+Micrologic 5.2E
+7-NH3 Comp
+Compact NSX 630N
+Micrologic 5.2E
+8-Common Bldg Services
+Compact NSX 250N
+Micrologic 5.2E
+9-Surge
+Compact NSX 100N
+Micrologic 5.2E
+13-Chiller 3
+Compact NSX 630N
+Micrologic 5.2E
+14-NH3 Comp 5
+Compact NSX 630N
+Micrologic 5.2E
+15-NH3 Comp Common
+Compact NSX 630N
+Micrologic 5.2E
+TX-30-ACB
+Masterpact NW 32 H1
+Micrologic 5.2E
+2 - Future AHC
+Compact NSX 250N
+Micrologic 5.2E
+3 - Fire Alarm Panel
+Compact NSX 400N
+Micrologic 5.2E 
+6 - Chiller 1
+Compact NSX 630N
+Micrologic 5.2E
+7 - NH3 Comp 2
+Compact NSX 250N
+Micrologic 5.2E
+8 - Common Building Services
+Compact NSX 100N
+Micrologic 5.2E
+9 - Surge Suppression
+Compact NSX 630N
+Micrologic 5.2E
+12 - Harmonic Filter
+Compact NSX 630N
+Micrologic 5.2E
+14 - NH3 Comp 1
+Compact NSX 630N
+Micrologic 5.2E
+15 - NH3 Comp 3
+Compact NSX 630N
+Micrologic 5.2E
+TX-LVCB 41
+Masterpact NW 32 H1
+Micrologic 5.2E
+AccuSine PCS+
+LVSB-4-1-Glass Jar Loading Bay
+NSX250N
+Micrologic 5.2E
+LVSB-4-2-Line 2 Miniform Palletiser
+NSX630N
+Micrologic 5.2E
+LVSB-4-3-Miniform Greenbean Plant Room    
+NSX630N
+Micrologic 5.2E
+LVSB-4-4-Glass Jar Substation
+NSX400N
+Micrologic 5.2E
+LVSB-4-5-First Floor DB
+NSX630N
+Micrologic 5.2E
+LVSB-4-7-Remote PFC
+NSX630N
+Micrologic 5.2E
+LVSB-4-8-Glass Jar Warehouse
+NSX250N
+Micrologic 5.2E
+LVSB-4-10-Battery Bay
+NSX400N
+Micrologic 5.2E
+LVSB-4-11-Glass Jar Substation
+NSX630N
+Micrologic 5.2E
+LVSB-4-12-Miniform Greenbean       
+NSX630N
+Micrologic 5.2E
+LVSB-4Main Incomer
+NW20H1
+Micrologic 5.2E
+3.4. Analytics List
+More than 100 different variables are measured and computed through our platform to provide accurate and reliable condition monitoring. To run our algorithms, we monitor (among others) the parameters highlighted in blue.
+As result of these analytics, different calculations such as the ageing profile, life expectancy and global health index are constantly computed for all monitored assets and reported in the criticality matrix shown above.
+3.5. EAA Enhancement 
+EcoStruxure Asset Advisor offer also gives you the opportunity to improve your site monitoring with the solutions below:
+For more details regarding Digital Services offer please have a look at the link below:https://www.se.com/ww/en/work/services/digital-services/ For more details regarding Digital Services offer please have a look at the link below:https://www.se.com/ww/en/work/services/digital-services/ 
+For more details regarding Digital Services offer please have a look at the link below:
+https://www.se.com/ww/en/work/services/digital-services/ 
+For more details regarding Digital Services offer please have a look at the link below:
+https://www.se.com/ww/en/work/services/digital-services/ 
+3.7. Highlights of Maintenance Report
+The last maintenance details will be updated here.
+© 2023 Schneider Electric Industries, SAS
+Schneider Electric takes your feedback to heart. Please take a moment to answer our satisfaction surveyBy clinking hereSchneider Electric takes your feedback to heart. Please take a moment to answer our satisfaction surveyBy clinking herewww.se.comwww.se.comThis publication is the property of Schneider Electric and The Customer. Partial or complete reprints, translations or reproductions of this document require written consent from both parties.This publication is the property of Schneider Electric and The Customer. Partial or complete reprints, translations or reproductions of this document require written consent from both parties.
+Schneider Electric takes your feedback to heart. 
+Please take a moment to answer our satisfaction survey
+By clinking here
+Schneider Electric takes your feedback to heart. 
+Please take a moment to answer our satisfaction survey
+By clinking here
+www.se.com
+www.se.com
+This publication is the property of Schneider Electric and The Customer. Partial or complete reprints, translations or reproductions of this document require written consent from both parties.
+This publication is the property of Schneider Electric and The Customer. Partial or complete reprints, translations or reproductions of this document require written consent from both parties.

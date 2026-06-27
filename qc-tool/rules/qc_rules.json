@@ -1,0 +1,69 @@
+{
+  "spelling": [
+    { "pattern": "\\bMian\\b", "replacement": "Main", "severity": "error", "desc": "Common typo: Mian → Main" },
+    { "pattern": "\\bStaus\\b", "replacement": "Status", "severity": "error", "desc": "Common typo: Staus → Status" },
+    { "pattern": "\\bmycologic\\b", "replacement": "Micrologic", "severity": "error", "desc": "Product name: mycologic → Micrologic", "caseSensitive": false },
+    { "pattern": "\\bMycologic\\b", "replacement": "Micrologic", "severity": "error", "desc": "Product name: Mycologic → Micrologic" },
+    { "pattern": "\\bprsenace\\b", "replacement": "presence", "severity": "error", "desc": "Common typo: prsenace → presence", "caseSensitive": false },
+    { "pattern": "\\bLVAsset\\b", "replacement": "LV Asset", "severity": "error", "desc": "Missing space: LVAsset → LV Asset" },
+    { "pattern": "\\bLVAssets\\b", "replacement": "LV Assets", "severity": "error", "desc": "Missing space: LVAssets → LV Assets" },
+    { "pattern": "\\bMVAssets\\b", "replacement": "MV Assets", "severity": "error", "desc": "Missing space: MVAssets → MV Assets" },
+    { "pattern": "\\bMVAsset\\b", "replacement": "MV Asset", "severity": "error", "desc": "Missing space: MVAsset → MV Asset" },
+    { "pattern": "\\bclinking\\b", "replacement": "clicking", "severity": "error", "desc": "Common typo: clinking → clicking" },
+    { "pattern": "\\bEcoStruxture\\b", "replacement": "EcoStruxure", "severity": "error", "desc": "Product name: EcoStruxture → EcoStruxure" },
+    { "pattern": "\\bequipment's\\b", "replacement": "equipment", "severity": "warning", "desc": "Likely wrong apostrophe: equipment's → equipment (plural, not possessive)" },
+    { "pattern": "\\bdown\\s{2,}time\\b", "replacement": "downtime", "severity": "warning", "desc": "Spacing: down  time → downtime" },
+    { "pattern": "\\bdown time\\b", "replacement": "downtime", "severity": "warning", "desc": "Should be one word: down time → downtime" }
+  ],
+  "units": [
+    { "pattern": "\\bKV\\b", "replacement": "kV", "severity": "error", "desc": "Unit capitalisation: KV → kV" },
+    { "pattern": "\\bKW\\b", "replacement": "kW", "severity": "error", "desc": "Unit capitalisation: KW → kW" },
+    { "pattern": "\\bKWH\\b", "replacement": "kWh", "severity": "error", "desc": "Unit capitalisation: KWH → kWh", "caseSensitive": false },
+    { "pattern": "\\bKWh\\b", "replacement": "kWh", "severity": "error", "desc": "Unit capitalisation: KWh → kWh" },
+    { "pattern": "\\bkwh\\b", "replacement": "kWh", "severity": "error", "desc": "Unit capitalisation: kwh → kWh" },
+    { "pattern": "\\bKVAR\\b", "replacement": "kVAr", "severity": "error", "desc": "Unit capitalisation: KVAR → kVAr" },
+    { "pattern": "\\bKVAr\\b", "replacement": "kVAr", "severity": "error", "desc": "Unit capitalisation: KVAr → kVAr" },
+    { "pattern": "\\bkvar\\b", "replacement": "kVAr", "severity": "error", "desc": "Unit capitalisation: kvar → kVAr" },
+    { "pattern": "\\bDb\\b", "replacement": "dB", "severity": "error", "desc": "Unit capitalisation: Db → dB" },
+    { "pattern": "\\bDB\\b", "replacement": "dB", "severity": "warning", "desc": "Unit capitalisation: DB → dB (check context — may be abbreviation for database)" }
+  ],
+  "plurals": [
+    { "pattern": "\\bLVCB'?s\\b", "replacement": "LVCBs", "severity": "warning", "desc": "No apostrophe in plural: LVCB's → LVCBs" },
+    { "pattern": "\\bMVCB'?s\\b", "replacement": "MVCBs", "severity": "warning", "desc": "No apostrophe in plural: MVCB's → MVCBs" },
+    { "pattern": "\\bACB'?s\\b", "replacement": "ACBs", "severity": "warning", "desc": "No apostrophe in plural: ACB's → ACBs" },
+    { "pattern": "\\bVFD'?s\\b", "replacement": "VFDs", "severity": "warning", "desc": "No apostrophe in plural: VFD's → VFDs" },
+    { "pattern": "\\bCB'?s\\b", "replacement": "CBs", "severity": "warning", "desc": "No apostrophe in plural: CB's → CBs" },
+    { "pattern": "\\bPD'?s\\b", "replacement": "PDs", "severity": "warning", "desc": "No apostrophe in plural: PD's → PDs" }
+  ],
+  "placeholders": [
+    { "pattern": "\\[name\\]", "replacement": null, "severity": "error", "desc": "Placeholder not filled: [name]" },
+    { "pattern": "\\[email\\]", "replacement": null, "severity": "error", "desc": "Placeholder not filled: [email]" },
+    { "pattern": "\\[full name\\]", "replacement": null, "severity": "error", "desc": "Placeholder not filled: [full name]" },
+    { "pattern": "\\bDD MMM YYYY\\b", "replacement": null, "severity": "error", "desc": "Date placeholder not filled: DD MMM YYYY" },
+    { "pattern": "\\bDD/MM/YY\\b", "replacement": null, "severity": "error", "desc": "Date placeholder not filled: DD/MM/YY" },
+    { "pattern": "\\bDD/MMM/YYYY\\b", "replacement": null, "severity": "error", "desc": "Date placeholder not filled: DD/MMM/YYYY" },
+    { "pattern": "\\bxxxx\\b", "replacement": null, "severity": "error", "desc": "Placeholder not filled: xxxx" }
+  ],
+  "dates": [
+    { "pattern": "\\b(\\d{1,2})(st|nd|rd|th)\\s+(January|February|March|April|May|June|July|August|September|October|November|December|JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)\\b", "replacement": null, "severity": "warning", "desc": "Date format: remove ordinal suffix, use DD MMM YYYY format" },
+    { "pattern": "\\b(\\d{1,2})/(\\d{1,2})/(\\d{2,4})\\b", "replacement": null, "severity": "warning", "desc": "Date format: use DD MMM YYYY instead of numeric date format" }
+  ],
+  "style": [
+    { "pattern": "[Ii]t is recommended that", "replacement": "[use direct imperative phrasing]", "severity": "warning", "desc": "Avoid passive: 'it is recommended that' → use direct imperative" },
+    { "pattern": "[Ii]t is recommended to", "replacement": "[use direct imperative phrasing]", "severity": "warning", "desc": "Avoid passive: 'it is recommended to' → use direct imperative" },
+    { "pattern": "[Ww]e recommend to", "replacement": "[rephrase: 'We recommend + gerund' or direct imperative]", "severity": "warning", "desc": "Grammar: 'we recommend to do' → 'we recommend doing' or direct imperative" },
+    { "pattern": "  +", "replacement": " ", "severity": "info", "desc": "Double space detected" },
+    { "pattern": "\\bnot found ok\\b", "replacement": "not normal", "severity": "warning", "desc": "Vague phrasing: 'not found ok' → 'not normal' or more specific status", "caseSensitive": false }
+  ],
+  "informal": [
+    { "pattern": "\\bu have\\b", "replacement": "you have", "severity": "error", "desc": "Informal language left in: 'u have' → 'you have'" },
+    { "pattern": "\\bur\\b", "replacement": "your", "severity": "error", "desc": "Informal language left in: 'ur' → 'your'" },
+    { "pattern": "\\brt clk\\b", "replacement": "right-click", "severity": "error", "desc": "Reviewer shorthand left in: 'rt clk'" },
+    { "pattern": "\\bn columns\\b", "replacement": "and columns", "severity": "warning", "desc": "Informal shorthand: 'n columns' → 'and columns'" },
+    { "pattern": "\\bn rows\\b", "replacement": "and rows", "severity": "warning", "desc": "Informal shorthand: 'n rows' → 'and rows'" },
+    { "pattern": "--- logo take care", "replacement": null, "severity": "error", "desc": "Reviewer note left in document" },
+    { "pattern": "Change red font to automatic", "replacement": null, "severity": "error", "desc": "Reviewer instruction left in document" },
+    { "pattern": "Right clk and update", "replacement": null, "severity": "error", "desc": "Reviewer instruction left in document" },
+    { "pattern": "Customise glossary as per report", "replacement": null, "severity": "error", "desc": "Reviewer instruction left in document" }
+  ]
+}

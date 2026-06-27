@@ -70,20 +70,45 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#f4f6f8;color:#1a233
 .cat-su{background:#e0f7fa;color:#00695c}
 .cat-ot{background:#f5f5f5;color:#616161}
 
-/* Radio */
-input[type=radio]{accent-color:#003c71;width:16px;height:16px;cursor:pointer}
+/* Quantity pill */
+.qty-pill{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:24px;border-radius:4px;background:#003c71;color:#fff;font-size:11px;font-weight:700;cursor:pointer;user-select:none;padding:0 6px;transition:.1s;white-space:nowrap;letter-spacing:.02em}
+.qty-pill:hover{background:#00315e;transform:scale(1.08)}
+.qty-pill:active{transform:scale(.95)}
+.range-row .qty-pill{background:#1a5a9e}
+.range-row .qty-pill:hover{background:#003c71}
+
+/* Grouped range rows */
+.range-row td{background:#f8f9fb;border-bottom:1px solid #dde3ea}
+.range-row:hover td{background:#edf2f8!important}
+.range-row .expand-arrow{display:inline-block;font-size:9px;color:#8a96a3;transition:transform .15s;margin-right:6px;width:12px;text-align:center}
+.range-row.open .expand-arrow{transform:rotate(90deg)}
+.range-row .dt-count{font-size:11px;color:#8a96a3;font-weight:400;margin-left:6px}
+.sub-row td:nth-child(2){padding-left:38px}
+.sub-row td{font-size:12px;background:#fff}
+.sub-row.selected td{background:#e8f0fb}
+
+/* Category pills with select-all action */
+.pill-wrap{display:inline-flex;align-items:center;gap:0;border:1px solid #c5cdd8;border-radius:4px;overflow:hidden;transition:.15s}
+.pill-wrap:hover{border-color:#003c71}
+.pill-wrap .pill{border:none;border-radius:0;margin:0}
+.pill-wrap .pill-sel{padding:4px 6px;border-left:1px solid #c5cdd8;font-size:10px;font-weight:700;color:#8a96a3;cursor:pointer;background:#fff;transition:.15s;display:none}
+.pill-wrap .pill-sel:hover{color:#003c71;background:#edf2f8}
+.pill-wrap:not(:first-child) .pill-sel{display:block}
+.pill-wrap .pill.active~.pill-sel{display:block;border-left-color:#003c71}
+
+/* Checkbox */
 input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
+
+/* Bulk actions */
+.bulk-actions{display:flex;gap:6px;align-items:center}
+.btn-sm{padding:4px 10px;border-radius:4px;font-size:11px;font-weight:600;border:1px solid #c5cdd8;background:#fff;color:#5a6a7a;cursor:pointer;transition:.15s;white-space:nowrap}
+.btn-sm:hover{border-color:#003c71;color:#003c71}
+.sel-badge{display:inline-flex;align-items:center;gap:4px;background:#003c71;color:#fff;border-radius:4px;padding:4px 10px;font-size:11px;font-weight:700;white-space:nowrap}
 
 /* Empty state */
 .empty-state{text-align:center;padding:48px 24px;color:#8a96a3;font-size:13px}
 .empty-state strong{display:block;font-size:15px;color:#5a6a7a;margin-bottom:6px}
 
-/* Selected asset strip */
-.selected-asset-strip{background:#e8f0fb;border:1px solid #bad0f0;border-radius:6px;padding:12px 16px;margin-bottom:20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.sa-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#5a7aaa;margin-bottom:2px}
-.sa-value{font-size:13px;font-weight:700;color:#1a2332}
-.sa-sub{font-size:12px;color:#5a6a7a}
-.sa-sep{width:1px;height:36px;background:#bad0f0}
 
 /* Service list */
 .svc-list{display:flex;flex-direction:column;gap:8px}
@@ -134,6 +159,43 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
 .table-scroll{max-height:420px;overflow-y:auto}
 .table-scroll::-webkit-scrollbar{width:6px}
 .table-scroll::-webkit-scrollbar-thumb{background:#c5cdd8;border-radius:3px}
+
+/* CR selection (Step 3) */
+.cr-group{background:#fff;border:1px solid #dde3ea;border-radius:6px;margin-bottom:12px;overflow:hidden}
+.cr-group-head{padding:10px 16px;background:#f8f9fb;border-bottom:1px solid #edf0f4;display:flex;align-items:center;gap:10px}
+.cr-group-range{font-weight:700;font-size:13px;color:#1a2332}
+.cr-group-dt{font-size:12px;color:#5a6a7a;flex:1}
+.cr-group-code{font-family:monospace;font-size:11px;color:#8a96a3}
+.cr-svc-block{padding:10px 16px;border-bottom:1px solid #edf0f4}
+.cr-svc-block:last-child{border-bottom:none}
+.cr-svc-label{font-size:12px;font-weight:700;color:#5a6a7a;margin-bottom:8px}
+.cr-cards{display:flex;flex-wrap:wrap;gap:8px}
+.cr-card{border:1.5px solid #dde3ea;border-radius:5px;padding:8px 12px;cursor:pointer;transition:.15s;background:#fff;min-width:140px;flex:0 1 auto}
+.cr-card:hover{border-color:#6a9fd8}
+.cr-card.picked{border-color:#003c71;background:#eef3fa}
+.cr-ref{font-family:monospace;font-size:12px;font-weight:700;color:#1a2332;margin-bottom:3px}
+.cr-meta-row{font-size:11px;color:#5a6a7a;line-height:1.5}
+.cr-meta-label{color:#8a96a3}
+.cr-only{font-size:11px;color:#8a96a3;font-style:italic;padding:6px 0}
+
+/* Mounting toggle */
+.mounting-toggle{display:inline-flex;border:1px solid #c5cdd8;border-radius:4px;overflow:hidden;margin-bottom:10px;margin-left:12px}
+.mt-btn{padding:4px 14px;font-size:11px;font-weight:600;cursor:pointer;background:#fff;color:#5a6a7a;border:none;transition:.15s}
+.mt-btn:not(:last-child){border-right:1px solid #c5cdd8}
+.mt-btn:hover{background:#edf2f8}
+.mt-btn.active{background:#003c71;color:#fff}
+
+/* Offer badges */
+.offer-badge{display:inline-block;padding:2px 7px;border-radius:3px;font-size:10px;font-weight:700;letter-spacing:.03em;margin-bottom:4px;white-space:nowrap}
+.offer-asp{background:#e8f5e9;color:#2e7d32}
+.offer-fsm{background:#e3f2fd;color:#1565c0}
+.offer-ecr{background:#fff3e0;color:#e65100}
+.offer-fsm2{background:#f3e5f5;color:#6a1b9a}
+.offer-unknown{background:#f5f5f5;color:#757575}
+
+/* Offer filter pills (step 3) */
+.offer-legend{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+.offer-legend-label{font-size:11px;font-weight:700;color:#8a96a3;text-transform:uppercase;letter-spacing:.06em}
 </style>
 </head>
 <body>
@@ -141,7 +203,7 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
 <header class="app-header">
   <div>
     <div class="brand">Service Configurator</div>
-    <div class="sub">Select an asset and configure applicable services</div>
+    <div class="sub">Select assets and configure applicable services</div>
   </div>
 </header>
 
@@ -149,7 +211,7 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
   <div class="stepper">
     <div class="step-item active" id="si1">
       <div class="step-num" id="sn1">1</div>
-      <div class="step-label" id="sl1">Select Asset</div>
+      <div class="step-label" id="sl1">Select Assets</div>
     </div>
     <div class="step-connector" id="sc1"></div>
     <div class="step-item" id="si2">
@@ -159,7 +221,12 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
     <div class="step-connector" id="sc2"></div>
     <div class="step-item" id="si3">
       <div class="step-num" id="sn3">3</div>
-      <div class="step-label" id="sl3">Review &amp; Confirm</div>
+      <div class="step-label" id="sl3">Select References</div>
+    </div>
+    <div class="step-connector" id="sc3"></div>
+    <div class="step-item" id="si4">
+      <div class="step-num" id="sn4">4</div>
+      <div class="step-label" id="sl4">Review &amp; Confirm</div>
     </div>
   </div>
 </div>
@@ -169,8 +236,8 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
   <!-- STEP 1 -->
   <div class="panel active" id="step1">
     <div class="panel-head">
-      <div class="panel-title">Select Asset</div>
-      <div class="panel-desc">Search for a product range and select the matching device type.</div>
+      <div class="panel-title">Select Assets</div>
+      <div class="panel-desc">Search and select one or more product ranges. Use bulk actions for quick selection.</div>
     </div>
     <div class="toolbar">
       <div class="search-box">
@@ -178,6 +245,13 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
         <input type="text" id="assetSearch" placeholder="Search by range, code, or device type…" oninput="renderAssetTable()"/>
       </div>
       <div class="filter-pills" id="catPills"></div>
+    </div>
+    <div class="toolbar">
+      <div class="bulk-actions">
+        <button class="btn-sm" onclick="selectAllVisible()">Select all visible</button>
+        <button class="btn-sm" onclick="clearAllAssets()">Clear all</button>
+      </div>
+      <div id="selBadge"></div>
       <div class="result-count" id="assetCount"></div>
     </div>
     <div class="asset-table-wrap">
@@ -185,11 +259,11 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
         <table class="asset-table">
           <thead>
             <tr>
-              <th></th>
+              <th><input type="checkbox" id="headerCb" title="Toggle all visible" onclick="toggleAllVisible()"/></th>
               <th>Range</th>
               <th>Code</th>
               <th>Category</th>
-              <th>Device Type</th>
+              <th>Device Types</th>
             </tr>
           </thead>
           <tbody id="assetTbody"></tbody>
@@ -202,36 +276,29 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
   <div class="panel" id="step2">
     <div class="panel-head">
       <div class="panel-title">Select Services</div>
-      <div class="panel-desc">Choose one or more services applicable to the selected asset.</div>
+      <div class="panel-desc">Choose which service types to apply. Each service is automatically mapped to all compatible assets.</div>
     </div>
-    <div class="selected-asset-strip" id="assetStrip"></div>
-    <div class="toolbar">
-      <div class="search-box">
-        <span class="si">&#128269;</span>
-        <input type="text" id="svcSearch" placeholder="Filter services…" oninput="renderServices()"/>
-      </div>
-      <div class="result-count" id="svcCount"></div>
-    </div>
+    <div class="result-count" id="svcCount" style="margin-bottom:14px"></div>
     <div class="svc-list" id="svcList"></div>
   </div>
 
   <!-- STEP 3 -->
   <div class="panel" id="step3">
     <div class="panel-head">
+      <div class="panel-title">Select Commercial References</div>
+      <div class="panel-desc">Click on the references you need. Where only one reference exists it is shown inline.</div>
+    </div>
+    <div class="result-count" id="crCount" style="margin-bottom:14px"></div>
+    <div id="crGroups"></div>
+  </div>
+
+  <!-- STEP 4 -->
+  <div class="panel" id="step4">
+    <div class="panel-head">
       <div class="panel-title">Review &amp; Confirm</div>
-      <div class="panel-desc">Verify the asset and services before confirming the configuration.</div>
+      <div class="panel-desc">Verify assets, services, and selected references before confirming.</div>
     </div>
-    <div class="review-section">
-      <div class="review-section-head">Asset</div>
-      <div class="review-body"><dl class="review-kv" id="reviewAsset"></dl></div>
-    </div>
-    <div class="review-section">
-      <div class="review-section-head">Selected Services</div>
-      <div class="review-body">
-        <table class="review-svc-table"><thead><tr><th>Service</th><th>References</th><th>Description</th></tr></thead>
-        <tbody id="reviewSvcs"></tbody></table>
-      </div>
-    </div>
+    <div id="reviewContent"></div>
     <div class="confirm-bar">
       <button class="btn-confirm" onclick="onConfirm()">Confirm Configuration</button>
     </div>
@@ -10090,164 +10157,474 @@ function catBadgeClass(cat){
   return{LV:'cat-lv',MV:'cat-mv',Transformer:'cat-tr',Relay:'cat-pr','Power Factor':'cat-pf','Surge Protection':'cat-su'}[cat]||'cat-ot';
 }
 function esc(s){return(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function escAttr(s){return esc(s).replace(/'/g,'&#39;').replace(/"/g,'&quot;')}
+function offerType(ref){
+  if(ref.startsWith('ASP'))  return {name:'ASP',cls:'offer-asp'};
+  if(ref.startsWith('FSM2')) return {name:'EcoCare 1.0',cls:'offer-fsm2'};
+  if(ref.startsWith('FSM'))  return {name:'On-Demand Maintenance',cls:'offer-fsm'};
+  if(ref.startsWith('ECR'))  return {name:'EcoCare',cls:'offer-ecr'};
+  return {name:'Other',cls:'offer-unknown'};
+}
+function unesc(s){return s.replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&gt;/g,'>').replace(/&lt;/g,'<').replace(/&amp;/g,'&')}
 
-/* ── Build flat asset rows ── */
+/* ── Build flat asset rows + range groups ── */
 const ASSET_ROWS=[];
+const RANGE_GROUPS=new Map(); // rangeName → {code, rows:[]}
 for(const range of Object.keys(DATA).sort()){
   const rd=DATA[range];
+  const group={code:rd.code,rows:[]};
   for(const dt of Object.keys(rd.devTypes)){
-    ASSET_ROWS.push({range,code:rd.code,devType:dt,cat:devTypeCategory(dt)});
+    const row={range,code:rd.code,devType:dt,cat:devTypeCategory(dt)};
+    ASSET_ROWS.push(row);
+    group.rows.push(row);
   }
+  RANGE_GROUPS.set(range,group);
 }
+function assetKey(r){return r.range+'|||'+r.devType}
 
 /* ── State ── */
-let selectedRow=null;   // {range, code, devType, cat}
-let selectedSvcs=new Set();
+const selectedAssets=new Map();
+const assetQty=new Map(); // assetKey → quantity (default 1)
+const expandedRanges=new Set();
 let activeCat='All';
+let lastVisibleRows=[];
+function getQty(k){return assetQty.get(k)||1}
+function setQty(k,n){assetQty.set(k,Math.max(1,n))}
 
-/* ── Category pills ── */
+/* ── Category pills with "+all" action ── */
 const CATS=['All',...[...new Set(ASSET_ROWS.map(r=>r.cat))].sort()];
 (function buildPills(){
-  const wrap=document.getElementById('catPills');
-  wrap.innerHTML=CATS.map(c=>`<button class="pill${c==='All'?' active':''}" onclick="setCat('${c}')">${c}</button>`).join('');
+  document.getElementById('catPills').innerHTML=CATS.map(c=>{
+    if(c==='All') return`<span class="pill-wrap"><button class="pill active" onclick="setCat('All')">All</button></span>`;
+    return`<span class="pill-wrap"><button class="pill" onclick="setCat('${escAttr(c)}')">${esc(c)}</button><span class="pill-sel" title="Select all ${c} assets" onclick="selectCat('${escAttr(c)}');event.stopPropagation()">+all</span></span>`;
+  }).join(' ');
 })();
 function setCat(c){
   activeCat=c;
   document.querySelectorAll('.pill').forEach(p=>p.classList.toggle('active',p.textContent===c));
   renderAssetTable();
 }
+function selectCat(c){
+  c=unesc(c);
+  ASSET_ROWS.filter(r=>r.cat===c).forEach(r=>{const k=assetKey(r);selectedAssets.set(k,r);if(!assetQty.has(k))setQty(k,1);});
+  renderAssetTable();
+}
 
-/* ── Step 1: Asset table ── */
-function renderAssetTable(){
+/* ── Step 1: Grouped asset table ── */
+function getVisibleRows(){
   const q=(document.getElementById('assetSearch').value||'').toLowerCase();
-  const rows=ASSET_ROWS.filter(r=>{
+  return ASSET_ROWS.filter(r=>{
     const matchCat=activeCat==='All'||r.cat===activeCat;
     const matchQ=!q||r.range.toLowerCase().includes(q)||r.code.toLowerCase().includes(q)||r.devType.toLowerCase().includes(q);
     return matchCat&&matchQ;
   });
-  document.getElementById('assetCount').textContent=rows.length+' result'+(rows.length!==1?'s':'');
+}
+
+function getVisibleGroups(){
+  const rows=getVisibleRows();
+  const grouped=new Map();
+  for(const r of rows){
+    if(!grouped.has(r.range)) grouped.set(r.range,[]);
+    grouped.get(r.range).push(r);
+  }
+  return {rows,grouped};
+}
+
+function renderAssetTable(){
+  const {rows,grouped}=getVisibleGroups();
+  lastVisibleRows=rows;
+  const totalGroups=grouped.size;
+  document.getElementById('assetCount').textContent=totalGroups+' range'+(totalGroups!==1?'s':'')+' ('+rows.length+' device type'+(rows.length!==1?'s':'')+')';
+  updateSelBadge();
   const tbody=document.getElementById('assetTbody');
+
   if(rows.length===0){
     tbody.innerHTML='<tr><td colspan="5"><div class="empty-state"><strong>No results</strong>Adjust your search or category filter.</div></td></tr>';
+    updateHeaderCb(rows);
     return;
   }
-  tbody.innerHTML=rows.map((r,i)=>{
-    const sel=selectedRow&&selectedRow.range===r.range&&selectedRow.devType===r.devType;
-    const badgeCls=catBadgeClass(r.cat);
-    return`<tr class="${sel?'selected':''}" onclick="selectAsset('${esc(r.range)}','${esc(r.devType)}')">
-      <td><input type="radio" name="assetRadio" ${sel?'checked':''} onclick="selectAsset('${esc(r.range)}','${esc(r.devType)}')"/></td>
-      <td class="range-name">${esc(r.range)}</td>
-      <td class="code-cell">${esc(r.code)}</td>
-      <td><span class="cat-badge ${badgeCls}">${esc(r.cat)}</span></td>
-      <td class="dt-cell">${esc(r.devType)}</td>
+
+  let html='';
+  for(const [rangeName,dtRows] of grouped){
+    const grp=RANGE_GROUPS.get(rangeName);
+    const code=grp.code;
+    const cats=[...new Set(dtRows.map(r=>r.cat))];
+    const catBadges=cats.map(c=>`<span class="cat-badge ${catBadgeClass(c)}">${esc(c)}</span>`).join(' ');
+    const selCount=dtRows.filter(r=>selectedAssets.has(assetKey(r))).length;
+    const allSel=selCount===dtRows.length;
+    const someSel=selCount>0;
+    const isOpen=expandedRanges.has(rangeName);
+    const hasSingle=dtRows.length===1;
+
+    // range header — first cell: qty pill if all selected, checkbox otherwise
+    let rangeFirstCell;
+    if(allSel){
+      // show total qty for all DTs in this range
+      const totalQ=dtRows.reduce((s,r)=>s+getQty(assetKey(r)),0);
+      rangeFirstCell=`<span class="qty-pill" onclick="incrRangeQty('${escAttr(rangeName)}');event.stopPropagation()" title="Click to increase qty for all types">&times;${totalQ}</span>`;
+    }else{
+      rangeFirstCell=`<input type="checkbox" ${someSel?'indeterminate':''}
+        onclick="toggleRangeSel('${escAttr(rangeName)}');event.stopPropagation()"/>`;
+    }
+
+    html+=`<tr class="range-row${isOpen?' open':''}" onclick="toggleRange('${escAttr(rangeName)}')">
+      <td>${rangeFirstCell}</td>
+      <td class="range-name"><span class="expand-arrow">${hasSingle?'':'&#9654;'}</span>${esc(rangeName)}${hasSingle?'':'<span class="dt-count">('+dtRows.length+' types)</span>'}</td>
+      <td class="code-cell">${esc(code)}</td>
+      <td>${catBadges}</td>
+      <td class="dt-cell">${hasSingle?esc(dtRows[0].devType):(selCount>0?selCount+' of '+dtRows.length+' selected':'')}</td>
     </tr>`;
-  }).join('');
+
+    // sub-rows
+    if(isOpen&&!hasSingle){
+      for(const r of dtRows){
+        const k=assetKey(r);
+        const sel=selectedAssets.has(k);
+        const firstCell=sel
+          ?`<span class="qty-pill" onclick="incrQty('${escAttr(k)}');event.stopPropagation()" title="Click to increase qty">&times;${getQty(k)}</span>`
+          :`<input type="checkbox" onclick="toggleAsset('${escAttr(r.range)}','${escAttr(r.devType)}');event.stopPropagation()"/>`;
+        html+=`<tr class="sub-row${sel?' selected':''}" onclick="toggleAsset('${escAttr(r.range)}','${escAttr(r.devType)}')">
+          <td>${firstCell}</td>
+          <td class="dt-cell" colspan="4">${esc(r.devType)}</td>
+        </tr>`;
+      }
+    }
+  }
+  tbody.innerHTML=html;
+  // fix indeterminate state via JS
+  let idx=0;
+  for(const [rangeName,dtRows] of grouped){
+    const selCount=dtRows.filter(r=>selectedAssets.has(assetKey(r))).length;
+    if(selCount>0&&selCount<dtRows.length){
+      const cb=tbody.querySelectorAll('.range-row')[idx]?.querySelector('input[type=checkbox]');
+      if(cb) cb.indeterminate=true;
+    }
+    idx++;
+  }
+  updateHeaderCb(rows);
   updateFooter(1);
 }
 
-function selectAsset(range,devType){
+function toggleRange(rangeName){
+  rangeName=unesc(rangeName);
+  const grp=RANGE_GROUPS.get(rangeName);
+  if(!grp||grp.rows.length<=1) return; // single DT, no expand
+  if(expandedRanges.has(rangeName)) expandedRanges.delete(rangeName);
+  else expandedRanges.add(rangeName);
+  renderAssetTable();
+}
+
+function toggleRangeSel(rangeName){
+  rangeName=unesc(rangeName);
+  const visible=getVisibleRows();
+  const dtRows=visible.filter(r=>r.range===rangeName);
+  const allSel=dtRows.every(r=>selectedAssets.has(assetKey(r)));
+  dtRows.forEach(r=>{
+    const k=assetKey(r);
+    if(allSel){selectedAssets.delete(k);assetQty.delete(k);}
+    else{selectedAssets.set(k,r);if(!assetQty.has(k))setQty(k,1);}
+  });
+  renderAssetTable();
+}
+
+function updateHeaderCb(rows){
+  const cb=document.getElementById('headerCb');
+  const allSel=rows.length>0&&rows.every(r=>selectedAssets.has(assetKey(r)));
+  const someSel=rows.some(r=>selectedAssets.has(assetKey(r)));
+  cb.checked=allSel;
+  cb.indeterminate=someSel&&!allSel;
+}
+
+function updateSelBadge(){
+  const n=selectedAssets.size;
+  if(n===0){document.getElementById('selBadge').innerHTML='';return;}
+  let totalUnits=0;
+  for(const k of selectedAssets.keys()) totalUnits+=getQty(k);
+  document.getElementById('selBadge').innerHTML=
+    `<span class="sel-badge">${n} asset${n!==1?'s':''} selected`+(totalUnits>n?` (${totalUnits} units)`:'')+`</span>`;
+}
+
+function toggleAsset(range,devType){
+  range=unesc(range);devType=unesc(devType);
   const r=ASSET_ROWS.find(x=>x.range===range&&x.devType===devType);
   if(!r) return;
-  selectedRow=r;
-  selectedSvcs.clear();
+  const k=assetKey(r);
+  if(selectedAssets.has(k)){selectedAssets.delete(k);assetQty.delete(k);}
+  else{selectedAssets.set(k,r);setQty(k,1);}
   renderAssetTable();
-  updateFooter(1);
 }
 
-/* ── Step 2: Services ── */
-function renderAssetStrip(){
-  if(!selectedRow) return;
-  document.getElementById('assetStrip').innerHTML=`
-    <div><div class="sa-label">Range</div><div class="sa-value">${esc(selectedRow.range)}</div></div>
-    <div class="sa-sep"></div>
-    <div><div class="sa-label">Code</div><div class="sa-value">${esc(selectedRow.code)}</div></div>
-    <div class="sa-sep"></div>
-    <div><div class="sa-label">Device Type</div><div class="sa-value">${esc(selectedRow.devType)}</div></div>`;
+function incrQty(key){
+  key=unesc(key);
+  if(!selectedAssets.has(key)) return;
+  setQty(key,getQty(key)+1);
+  renderAssetTable();
+}
+
+function incrRangeQty(rangeName){
+  rangeName=unesc(rangeName);
+  const visible=getVisibleRows().filter(r=>r.range===rangeName);
+  visible.forEach(r=>{const k=assetKey(r);if(selectedAssets.has(k))setQty(k,getQty(k)+1);});
+  renderAssetTable();
+}
+
+function toggleAllVisible(){
+  const rows=lastVisibleRows;
+  const allSel=rows.every(r=>selectedAssets.has(assetKey(r)));
+  rows.forEach(r=>{
+    const k=assetKey(r);
+    if(allSel){selectedAssets.delete(k);assetQty.delete(k);}
+    else{selectedAssets.set(k,r);if(!assetQty.has(k))setQty(k,1);}
+  });
+  renderAssetTable();
+}
+function selectAllVisible(){
+  lastVisibleRows.forEach(r=>{const k=assetKey(r);selectedAssets.set(k,r);if(!assetQty.has(k))setQty(k,1);});
+  renderAssetTable();
+}
+function clearAllAssets(){
+  selectedAssets.clear();assetQty.clear();
+  renderAssetTable();
+}
+
+/* ── Step 2: Flat service type list ── */
+let selectedSvcTypes=new Set();
+
+function getAvailableSvcTypes(){
+  const map=new Map();
+  for(const r of selectedAssets.values()){
+    const svcsObj=DATA[r.range].devTypes[r.devType];
+    for(const name of Object.keys(svcsObj)){
+      if(!map.has(name)) map.set(name,[]);
+      map.get(name).push(r);
+    }
+  }
+  return map;
 }
 
 function renderServices(){
-  if(!selectedRow) return;
-  const svcsObj=DATA[selectedRow.range].devTypes[selectedRow.devType];
-  const q=(document.getElementById('svcSearch').value||'').toLowerCase();
-  const svcNames=Object.keys(svcsObj).filter(s=>!q||s.toLowerCase().includes(q));
-  document.getElementById('svcCount').textContent=svcNames.length+' service'+(svcNames.length!==1?'s':'')+' available';
   const list=document.getElementById('svcList');
-  if(svcNames.length===0){list.innerHTML='<div class="empty-state"><strong>No matches</strong>Clear the filter to see all services.</div>';return;}
-  list.innerHTML=svcNames.map(name=>{
-    const entries=svcsObj[name];
-    const checked=selectedSvcs.has(name);
-    // collect unique refs with their mounting/period
-    const refs=entries.map(e=>{
-      let meta=[];
-      if(e.mounting) meta.push(e.mounting);
-      if(e.period) meta.push(e.period);
-      return`<span class="ref-tag">${esc(e.ref)}${meta.length?`<span class="ref-meta">(${meta.join(', ')})</span>`:''}</span>`;
-    }).join('');
-    const desc=entries[0]?.med||entries[0]?.short||'';
-    return`<div class="svc-row${checked?' checked':''}" onclick="toggleSvc('${esc(name)}')">
-      <input type="checkbox" ${checked?'checked':''} onclick="toggleSvc('${esc(name)}');event.stopPropagation()"/>
+  const available=getAvailableSvcTypes();
+  const totalAssets=selectedAssets.size;
+
+  if(available.size===0){
+    list.innerHTML='<div class="empty-state"><strong>No assets selected</strong>Go back and select at least one asset.</div>';
+    document.getElementById('svcCount').textContent='';
+    updateFooter(2);
+    return;
+  }
+
+  const names=[...available.keys()].sort();
+  document.getElementById('svcCount').textContent=
+    selectedSvcTypes.size+' of '+names.length+' service type'+(names.length!==1?'s':'')+' selected';
+
+  list.innerHTML=names.map(name=>{
+    const assets=available.get(name);
+    const checked=selectedSvcTypes.has(name);
+    return`<div class="svc-row${checked?' checked':''}" onclick="toggleSvcType('${escAttr(name)}')">
+      <input type="checkbox" ${checked?'checked':''} onclick="toggleSvcType('${escAttr(name)}');event.stopPropagation()"/>
       <label onclick="event.stopPropagation()">
         <div class="svc-name">${esc(name)}</div>
-        <div class="svc-desc">${esc(desc)}</div>
-        <div class="svc-refs">${refs}</div>
+        <div class="svc-desc">Available for ${assets.length} of ${totalAssets} selected asset${totalAssets!==1?'s':''}</div>
       </label>
     </div>`;
   }).join('');
   updateFooter(2);
 }
 
-function toggleSvc(name){
-  if(selectedSvcs.has(name)) selectedSvcs.delete(name);
-  else selectedSvcs.add(name);
+function toggleSvcType(name){
+  name=unesc(name);
+  if(selectedSvcTypes.has(name)) selectedSvcTypes.delete(name);
+  else selectedSvcTypes.add(name);
   renderServices();
 }
 
-/* ── Step 3: Review ── */
-function renderReview(){
-  const r=selectedRow;
-  document.getElementById('reviewAsset').innerHTML=`
-    <dt>Range</dt><dd>${esc(r.range)}</dd>
-    <dt>Code</dt><dd>${esc(r.code)}</dd>
-    <dt>Device Type</dt><dd>${esc(r.devType)}</dd>
-    <dt>Category</dt><dd>${esc(r.cat)}</dd>`;
+/* ── Step 3: CR selection ── */
+const selectedCRs=new Set();
+const mountingChoice=new Map(); // "ak|||svcName" → "Fixed"|"Withdrawable"
+function crKey(ak,svc,ref){return ak+'|||'+svc+'|||'+ref}
+function mtKey(ak,svc){return ak+'|||'+svc}
 
-  const svcsObj=DATA[r.range].devTypes[r.devType];
-  const rows=[...selectedSvcs].map(name=>{
-    const entries=svcsObj[name]||[];
-    const refs=entries.map(e=>{
-      let meta=[];if(e.mounting)meta.push(e.mounting);if(e.period)meta.push(e.period);
-      return`<span class="ref-tag">${esc(e.ref)}${meta.length?`<span class="ref-meta">(${meta.join(', ')})</span>`:''}</span>`;
-    }).join(' ');
-    const desc=entries[0]?.med||entries[0]?.short||'';
-    return`<tr>
-      <td><div class="review-svc-name">${esc(name)}</div></td>
-      <td><div class="svc-refs">${refs}</div></td>
-      <td><div class="review-svc-desc">${esc(desc)}</div></td>
-    </tr>`;
-  }).join('');
-  document.getElementById('reviewSvcs').innerHTML=rows||'<tr><td colspan="3" style="color:#8a96a3;font-style:italic">No services selected</td></tr>';
+function classifyMounting(entries){
+  const mountings=[...new Set(entries.map(e=>e.mounting).filter(Boolean))];
+  if(mountings.length<2) return {type:'none'};
+  const fixedRefs=new Set(entries.filter(e=>e.mounting==='Fixed').map(e=>e.ref));
+  const withdrRefs=new Set(entries.filter(e=>e.mounting==='Withdrawable').map(e=>e.ref));
+  const overlap=[...fixedRefs].filter(r=>withdrRefs.has(r));
+  if(overlap.length===0) return {type:'distinct',mountings};
+  return {type:'shared',mountings};
+}
+
+function filterEntries(entries,classification,ak,svcName){
+  const mk=mtKey(ak,svcName);
+  if(classification.type==='distinct'){
+    const choice=mountingChoice.get(mk)||classification.mountings[0];
+    if(!mountingChoice.has(mk)) mountingChoice.set(mk,choice);
+    return entries.filter(e=>e.mounting===choice);
+  }
+  if(classification.type==='shared'){
+    const seen=new Set();
+    return entries.filter(e=>{if(seen.has(e.ref))return false;seen.add(e.ref);return true;});
+  }
+  return entries;
+}
+
+function renderCRs(){
+  const wrap=document.getElementById('crGroups');
+  const assets=[...selectedAssets.values()];
+  let totalCRs=0;
+
+  const legend=`<div class="offer-legend">
+    <span class="offer-legend-label">Offers:</span>
+    <span class="offer-badge offer-asp">ASP</span>
+    <span class="offer-badge offer-fsm">On-Demand Maintenance</span>
+    <span class="offer-badge offer-ecr">EcoCare</span>
+    <span class="offer-badge offer-fsm2">EcoCare 1.0</span>
+  </div>`;
+
+  const html=assets.map(r=>{
+    const ak=assetKey(r);
+    const svcsObj=DATA[r.range].devTypes[r.devType];
+    const appliedSvcs=[...selectedSvcTypes].filter(name=>svcsObj[name]).sort();
+    if(appliedSvcs.length===0) return '';
+
+    const svcBlocks=appliedSvcs.map(svcName=>{
+      const allEntries=svcsObj[svcName];
+      const classification=classifyMounting(allEntries);
+      const entries=filterEntries(allEntries,classification,ak,svcName);
+
+      let toggleHtml='';
+      if(classification.type==='distinct'){
+        const mk=mtKey(ak,svcName);
+        const cur=mountingChoice.get(mk)||classification.mountings[0];
+        toggleHtml=`<span class="mounting-toggle">`+
+          classification.mountings.map(m=>
+            `<button class="mt-btn${m===cur?' active':''}" onclick="setMounting('${escAttr(mk)}','${escAttr(m)}')">${esc(m)}</button>`
+          ).join('')+`</span>`;
+      }
+
+      const cards=entries.map(e=>{
+        const ck=crKey(ak,svcName,e.ref);
+        const picked=selectedCRs.has(ck);
+        if(picked) totalCRs++;
+        const offer=offerType(e.ref);
+        let metaLines=[];
+        if(e.mounting&&classification.type==='none') metaLines.push('<span class="cr-meta-label">Mounting:</span> '+esc(e.mounting));
+        if(e.period) metaLines.push('<span class="cr-meta-label">Period:</span> '+esc(e.period));
+        if(e.duration) metaLines.push('<span class="cr-meta-label">Duration:</span> '+esc(e.duration));
+        if(e.svcGrp) metaLines.push('<span class="cr-meta-label">Group:</span> '+esc(e.svcGrp));
+        return`<div class="cr-card${picked?' picked':''}" onclick="toggleCR('${escAttr(ck)}')" title="${escAttr(e.med||e.short||'')}">
+          <span class="offer-badge ${offer.cls}">${offer.name}</span>
+          <div class="cr-ref">${esc(e.ref)}</div>
+          ${metaLines.length?'<div class="cr-meta-row">'+metaLines.join('<br>')+'</div>':''}
+          <div class="cr-meta-row" style="margin-top:3px">${esc(e.short)}</div>
+        </div>`;
+      }).join('');
+
+      return`<div class="cr-svc-block">
+        <div class="cr-svc-label">${esc(svcName)}${toggleHtml}</div>
+        <div class="cr-cards">${cards}</div>
+      </div>`;
+    }).join('');
+
+    const qty=getQty(ak);
+    return`<div class="cr-group">
+      <div class="cr-group-head">
+        <span class="cr-group-range">${esc(r.range)}${qty>1?' <span style="color:#003c71;font-weight:700">&times;'+qty+'</span>':''}</span>
+        <span class="cr-group-dt">${esc(r.devType)}</span>
+        <span class="cr-group-code">${esc(r.code)}</span>
+      </div>
+      ${svcBlocks}
+    </div>`;
+  }).filter(Boolean).join('');
+
+  wrap.innerHTML=legend+(html||'<div class="empty-state"><strong>No services selected</strong></div>');
+  document.getElementById('crCount').textContent=totalCRs+' reference'+(totalCRs!==1?'s':'')+' selected';
+  updateFooter(3);
+}
+
+function setMounting(mk,val){
+  mk=unesc(mk);val=unesc(val);
+  // clear CRs for this asset+svc since mounting changed
+  const prefix=mk+'|||';
+  for(const ck of [...selectedCRs]){if(ck.startsWith(prefix))selectedCRs.delete(ck);}
+  mountingChoice.set(mk,val);
+  renderCRs();
+}
+
+function toggleCR(ck){
+  ck=unesc(ck);
+  if(selectedCRs.has(ck)) selectedCRs.delete(ck); else selectedCRs.add(ck);
+  renderCRs();
+}
+
+/* ── Step 4: Review ── */
+function renderReview(){
+  const wrap=document.getElementById('reviewContent');
+  const assets=[...selectedAssets.values()];
+
+  const sections=assets.map(r=>{
+    const ak=assetKey(r);
+    const svcsObj=DATA[r.range].devTypes[r.devType];
+    const appliedSvcs=[...selectedSvcTypes].filter(name=>svcsObj[name]).sort();
+    if(appliedSvcs.length===0) return '';
+
+    const rows=[];
+    for(const svcName of appliedSvcs){
+      const allEntries=svcsObj[svcName];
+      const classification=classifyMounting(allEntries);
+      const filtered=filterEntries(allEntries,classification,ak,svcName);
+      const pickedEntries=filtered.filter(e=>selectedCRs.has(crKey(ak,svcName,e.ref)));
+      if(pickedEntries.length===0) continue;
+      const mk=mtKey(ak,svcName);
+      const mountingLabel=classification.type==='distinct'&&mountingChoice.has(mk)?' <span style="color:#5a6a7a;font-weight:400;font-size:11px">('+esc(mountingChoice.get(mk))+')</span>':'';
+      const refs=pickedEntries.map(e=>{
+        const o=offerType(e.ref);
+        let meta=[];if(e.period)meta.push(e.period);
+        return`<span class="ref-tag"><span class="offer-badge ${o.cls}" style="margin:0 4px 0 0;font-size:9px;padding:1px 5px">${o.name}</span>${esc(e.ref)}${meta.length?`<span class="ref-meta">(${meta.join(', ')})</span>`:''}</span>`;
+      }).join(' ');
+      const desc=pickedEntries[0]?.med||pickedEntries[0]?.short||'';
+      rows.push(`<tr>
+        <td><div class="review-svc-name">${esc(svcName)}${mountingLabel}</div></td>
+        <td><div class="svc-refs">${refs}</div></td>
+        <td><div class="review-svc-desc">${esc(desc)}</div></td>
+      </tr>`);
+    }
+    if(rows.length===0) return '';
+    const qty=getQty(ak);
+    return`<div class="review-section">
+      <div class="review-section-head">${esc(r.range)} (${esc(r.code)})${qty>1?' &times;'+qty:''} — ${esc(r.devType)}</div>
+      <div class="review-body">
+        <table class="review-svc-table"><thead><tr><th>Service</th><th>Selected References</th><th>Description</th></tr></thead>
+        <tbody>${rows.join('')}</tbody></table>
+      </div>
+    </div>`;
+  }).filter(Boolean).join('');
+  wrap.innerHTML=sections||'<div class="empty-state"><strong>No references selected</strong></div>';
 }
 
 /* ── Navigation ── */
 let currentStep=1;
+const TOTAL_STEPS=4;
 
 function goStep(n){
-  if(n===2&&!selectedRow) return;
-  if(n===3&&selectedSvcs.size===0) return;
+  if(n===2&&selectedAssets.size===0) return;
+  if(n===3&&selectedSvcTypes.size===0) return;
+  if(n===4&&selectedCRs.size===0) return;
   currentStep=n;
   document.querySelectorAll('.panel').forEach((p,i)=>p.classList.toggle('active',i+1===n));
-  // update stepper
-  [1,2,3].forEach(i=>{
+  for(let i=1;i<=TOTAL_STEPS;i++){
     const si=document.getElementById('si'+i);
     const sn=document.getElementById('sn'+i);
     si.className='step-item'+(i===n?' active':i<n?' done':'');
     sn.textContent=i<n?'✓':i;
-  });
-  [1,2].forEach(i=>{
+  }
+  for(let i=1;i<TOTAL_STEPS;i++){
     document.getElementById('sc'+i).className='step-connector'+(i<n?' done':'');
-  });
-  if(n===2){renderAssetStrip();renderServices();}
-  if(n===3){renderReview();}
+  }
+  if(n===2) renderServices();
+  if(n===3) renderCRs();
+  if(n===4) renderReview();
   updateFooter(n);
   window.scrollTo({top:0,behavior:'smooth'});
 }
@@ -10255,19 +10632,26 @@ function goStep(n){
 function updateFooter(step){
   const fi=document.getElementById('footerInfo');
   const fa=document.getElementById('footerActions');
+  const na=selectedAssets.size;
   if(step===1){
-    fi.innerHTML=selectedRow
-      ?`Asset: <strong>${esc(selectedRow.range)}</strong> — ${esc(selectedRow.devType)}`
-      :'No asset selected';
-    fa.innerHTML=`<button class="btn btn-primary" ${selectedRow?'':'disabled'} onclick="goStep(2)">Next &rarr;</button>`;
+    fi.innerHTML=na>0
+      ?`<strong>${na}</strong> asset${na!==1?'s':''} selected`
+      :'No assets selected';
+    fa.innerHTML=`<button class="btn btn-primary" ${na>0?'':'disabled'} onclick="goStep(2)">Next &rarr;</button>`;
   }else if(step===2){
-    const n=selectedSvcs.size;
-    fi.innerHTML=n===0?'No services selected':`<strong>${n}</strong> service${n!==1?'s':''} selected`;
+    const ns=selectedSvcTypes.size;
+    fi.innerHTML=ns===0?'No services selected':`<strong>${ns}</strong> service type${ns!==1?'s':''} selected`;
     fa.innerHTML=`<button class="btn btn-ghost" onclick="goStep(1)">&larr; Back</button>
-      <button class="btn btn-primary" ${n>0?'':'disabled'} onclick="goStep(3)">Review &rarr;</button>`;
+      <button class="btn btn-primary" ${ns>0?'':'disabled'} onclick="goStep(3)">Next &rarr;</button>`;
+  }else if(step===3){
+    const nc=selectedCRs.size;
+    fi.innerHTML=nc===0?'No references selected':`<strong>${nc}</strong> reference${nc!==1?'s':''} selected`;
+    fa.innerHTML=`<button class="btn btn-ghost" onclick="goStep(2)">&larr; Back</button>
+      <button class="btn btn-primary" ${nc>0?'':'disabled'} onclick="goStep(4)">Review &rarr;</button>`;
   }else{
-    fi.innerHTML=`<strong>${selectedSvcs.size}</strong> service${selectedSvcs.size!==1?'s':''} configured for <strong>${esc(selectedRow.range)}</strong>`;
-    fa.innerHTML=`<button class="btn btn-ghost" onclick="goStep(2)">&larr; Back</button>`;
+    const nc=selectedCRs.size;
+    fi.innerHTML=`<strong>${nc}</strong> reference${nc!==1?'s':''} configured across <strong>${na}</strong> asset${na!==1?'s':''}`;
+    fa.innerHTML=`<button class="btn btn-ghost" onclick="goStep(3)">&larr; Back</button>`;
   }
 }
 

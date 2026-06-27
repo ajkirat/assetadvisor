@@ -1,0 +1,143 @@
+﻿Summary Expert Report Offer levelSummary Expert Report Offer levelwww.se.comwww.se.comFor more information regarding specific asset details, please visit the EcoStruxure Asset Advisor platform by clicking here.For more information regarding specific asset details, please visit the EcoStruxure Asset Advisor platform by clicking here.Customer name, site nameAnalysis Period: DD MMM YYYY to DD MMM YYYYCreated onContractContract periodDD MMM YYYY12345667890DD/MMM/YYYY to Created byReviewed byCustomer Success ManagerSupervisor nameSupervisor email[name][email][full name][email] Customer name, site nameAnalysis Period: DD MMM YYYY to DD MMM YYYYCreated onContractContract periodDD MMM YYYY12345667890DD/MMM/YYYY to Created byReviewed byCustomer Success ManagerSupervisor nameSupervisor email[name][email][full name][email]  
+Summary Expert Report 
+Offer level
+Summary Expert Report 
+Offer level
+www.se.com
+www.se.com
+For more information regarding specific asset details, please visit the EcoStruxure Asset Advisor platform by clicking here.
+For more information regarding specific asset details, please visit the EcoStruxure Asset Advisor platform by clicking here.
+Customer name, site name
+Analysis Period: DD MMM YYYY to DD MMM YYYY
+Created on
+Contract
+Contract period
+DD MMM YYYY
+12345667890
+DD/MMM/YYYY to 
+Created by
+Reviewed by
+Customer Success Manager
+Supervisor name
+Supervisor email
+[name]
+[email]
+[full name]
+[email] 
+Customer name, site name
+Analysis Period: DD MMM YYYY to DD MMM YYYY
+Created on
+Contract
+Contract period
+DD MMM YYYY
+12345667890
+DD/MMM/YYYY to 
+Created by
+Reviewed by
+Customer Success Manager
+Supervisor name
+Supervisor email
+[name]
+[email]
+[full name]
+[email] 
+ Content list
+1.UK learnings3
+1.1.Proofing language3
+1.2.Plurals3
+1.3.Usages4
+1.4.Units4
+1.5.Repeated  spelling mistakes4
+2.Changing Logo4
+3.Fill details in cover page5
+4.Tables5
+4.1Headings row repeat6
+5.Hyperlinks6
+6.Green headers per section7
+DRY TRANSFORMERS7
+DRY TRANSFORMERS7
+7.Prepare ur analysis in excel always7
+Thick lines in some rows n columns8
+8.Insert content list and setting  headings9
+File references- table of contents- custom table of contents= level 3. = oK.9
+8.1.Show/ Hide button10
+9.The last page10
+UK learnings
+Proofing language 
+ This ask for  re start.
+ Recheck ur document.
+ Also ensure  in the doc u click  Review- language and check it
+Plurals 
+do not have apostrophe in English.—LVCBs  correct, not LVCB’s
+ Usages
+Gary comment -3
+The reports often have incorrect usage of the definite or indefinite articles.  I often see lines such as ‘we recommend to do the power quality study’  it should be ‘a power quality study’ unless we are asking the customer to refer to ‘the power quality study’ which we must be sure exists (definite vs indefinite).
+Correct usage
+Conduct a power quality study to identify solutions to mitigate harmonic distortion as the current harmonic distortion is high  in few assets
+Please avoid, it is recommended… style
+ Use simple language   infront of tables
+The following table summarizes the average and maximum loading of the LV Circuit Breakers during the monitoring period.
+The following table summarizes the temperature recordings of the TH110 sensor installed in the various connection points.
+ You may also refer the recommendations repository, where some good usages are also captured
+Units
+Correct ones- kV, kW, kVAr, I , THDV , THDI; dB
+Respect the capitalisation of units eg kV not KV, kWh not KWH, 
+ Repeated  spelling mistakes
+Mian
+Main
+Staus
+Status
+Aging & Ageing mix use
+Ageing for UK, Aging for other countries
+ Changing Logo
+ Take  snip of logo from platform, rt clk logo here, change picture
+  Fill details in cover page
+ The following   details are filled in a table with no grid. That avoids spilling of words in lines and margins
+ Remember created on--- is a table with no grid.
+ Tables
+ Header  colour is #3DCD58, font white, Arial 10, paragraph single. Aligned centre, row height is 0.7
+At Excel calibri comes, u have to set it. When it is copied from platform, the font will be different
+ 4.1Headings row repeat
+ Always enable, table layout- heading rows repeat.  
+ Select table, layout- heading row repeat
+Hyperlinks
+ Hyper links need defined heading levels. Our template has an issue of not aligning 4 level once some sections are deleted.
+ Heading 1, Arial 12, - colur #3dcd58, bold,  see paragraph, tab, spacing etc in modify
+ We keep heading 4 and  Recommendations as heading 5,  with no numbering.
+Numbering issue in our template for heading 4
+ Right click on the numbering, 2.10.3.1  choose adjust list indents
+Now  correct at the  highlighted portion to 2.3.1.1
+Green headers per section
+ Many a times we  delete this part unknowingly.  Copy it from template or from any other section and use control. And choose entire  cell to retain the formatting.
+DRY TRANSFORMERS
+DRY TRANSFORMERS
+ When u paste from other places, it looks like an empty space. Choose set default paste, that enable  the green
+ Prepare ur analysis in excel always
+  Do the necessary format ,  autofit to window, height 0.7, single, arial 12, heading white and fill colur #3DCD58.
+ Some times u can still see space.  Check paragraph spacing, and remove space before or after. This happen when u copy from platform to word directly
+Also, when u do an enter in a table in word, it might create a new row in excel.  Those tables mis behave,  check n remove
+Thick lines in some rows n columns
+Some times, when we remove one column, some lines in table may look thick. Just click on the grid, n click all boarders
+Insert content list and setting  headings
+File references- table of contents- custom table of contents= level 3. = oK.
+ These steps gives u a content list- u may modify it
+Show/ Hide button
+ This Pie symbol= π in the  tools ribbon when enabled, show page breaks and section breaks.
+ When we unknowingly delete a page break, some times our green header goes, sometimes logo pasting become challenge, some times the last page just overtake the previous page
+ This page looks like this, when the show hide button enabled. So when an unknowing delete occur, just undo, see which page breaks are there.
+ Usages
+The following table summarizes the average and maximum loading of the LV Circuit Breakers during the monitoring period
+The last page
+ We miss the last page very often. Need to update customer name here.
+© 2025 Schneider Electric Industries, SAS
+Schneider Electric takes your feedback to heart. Please take a moment to answer our satisfaction surveyBy clicking hereSchneider Electric takes your feedback to heart. Please take a moment to answer our satisfaction surveyBy clicking herewww.se.comwww.se.comThis publication is the property of Schneider Electric and The Customer. Partial or complete reprints, translations or reproductions of this document require written consent from both parties.This publication is the property of Schneider Electric and The Customer. Partial or complete reprints, translations or reproductions of this document require written consent from both parties.
+Schneider Electric takes your feedback to heart. 
+Please take a moment to answer our satisfaction survey
+By clicking here
+Schneider Electric takes your feedback to heart. 
+Please take a moment to answer our satisfaction survey
+By clicking here
+www.se.com
+www.se.com
+This publication is the property of Schneider Electric and The Customer. Partial or complete reprints, translations or reproductions of this document require written consent from both parties.
+This publication is the property of Schneider Electric and The Customer. Partial or complete reprints, translations or reproductions of this document require written consent from both parties.

@@ -1,0 +1,3784 @@
+﻿www.se.comwww.se.comSummary Expert Report ESP PredictSummary Expert Report ESP PredictFor more information regarding specific asset details, please visit the EcoStruxure Asset Advisor platform by clicking here.For more information regarding specific asset details, please visit the EcoStruxure Asset Advisor platform by clicking here.GSK, Barnard Castle--- logo take careAnalysis Period: 31 AUG 2025 to 1 Sep 2026Created onContractContract period05 May 2026UPR500-004002061819/SEP/2022 to 18/SEP/2026Created byReviewed byCustomer Success ManagerBaranitharan Gnanamoorthybaranitharan.gnanamoorthy@se.comRaghavendra Raoraghavendra2.rao@se.comNutan Singhnutan.singh@se.com GSK, Barnard Castle--- logo take careAnalysis Period: 31 AUG 2025 to 1 Sep 2026Created onContractContract period05 May 2026UPR500-004002061819/SEP/2022 to 18/SEP/2026Created byReviewed byCustomer Success ManagerBaranitharan Gnanamoorthybaranitharan.gnanamoorthy@se.comRaghavendra Raoraghavendra2.rao@se.comNutan Singhnutan.singh@se.com        
+www.se.com
+www.se.com
+Summary Expert Report 
+ESP Predict
+Summary Expert Report 
+ESP Predict
+For more information regarding specific asset details, please visit the EcoStruxure Asset Advisor platform by clicking here.
+For more information regarding specific asset details, please visit the EcoStruxure Asset Advisor platform by clicking here.
+GSK, Barnard Castle--- logo take care
+Analysis Period: 31 AUG 2025 to 1 Sep 2026
+Created on
+Contract
+Contract period
+05 May 2026
+UPR500-0040020618
+19/SEP/2022 to 18/SEP/2026
+Created by
+Reviewed by
+Customer Success Manager
+Baranitharan Gnanamoorthy
+baranitharan.gnanamoorthy@se.com
+Raghavendra Rao
+raghavendra2.rao@se.com
+Nutan Singh
+nutan.singh@se.com
+GSK, Barnard Castle--- logo take care
+Analysis Period: 31 AUG 2025 to 1 Sep 2026
+Created on
+Contract
+Contract period
+05 May 2026
+UPR500-0040020618
+19/SEP/2022 to 18/SEP/2026
+Created by
+Reviewed by
+Customer Success Manager
+Baranitharan Gnanamoorthy
+baranitharan.gnanamoorthy@se.com
+Raghavendra Rao
+raghavendra2.rao@se.com
+Nutan Singh
+nutan.singh@se.com
+Contents
+GLOSSARY4
+1.Executive Summary5
+1.1.Context5
+1.2.Asset Health5
+1.3.Dynamic Asset Maintenance6
+1.4.Recommendations summary9
+2.Detailed Summary20
+2.1Electrical view20
+MEDIUM VOLTAGE SWITCHGEARS22
+2.2MV Circuit Breakers22
+2.2.1Health Matrix22
+2.2.2Key Findings22
+2.2.3Asset Analysis23
+2.2.4Thermal Monitoring – MV Cubicle25
+2.2.5Condensation Presence25
+2.2.6Partial Discharge26
+Dry Transformers34
+2.3Dry Transformers34
+2.3.1Health Matrix34
+2.3.2Key findings35
+2.3.3Asset Analysis35
+2.3.4Thermal Monitoring – Dry Transformer37
+OIL TRANSFORMERS39
+2.4Oil Transformer39
+2.4.1Oil Transformer Health Overview39
+2.4.2Asset Analysis40
+LOW VOLTAGE CIRCUIT BREAKERS47
+2.5LV Circuit Breakers47
+2.5.1Health Matrices47
+2.5.2Asset Analysis48
+2.5.3Thermal Monitoring – LV panels53
+2.5.4Electrical Fire Risk Prevention (EFRP)54
+NETWORK ANALYSIS57
+2.6Electrical Health Analysis57
+2.6.1Key Findings57
+2.6.2MV Electrical Network58
+2.6.3LV Electrical Network61
+ENVIRONMENT ANALYSIS64
+2.7Environmental Monitoring64
+2.7.1Ambient Temperature64
+2.7.2Ambient Humidity65
+East E3-MDB65
+2.8Gateway Communication Status67
+3.Appendix68
+3.1Health Index Interpretations68
+3.2Electrical Fire Prevention Matrix Interpretations69
+3.3Asset Details70
+3.3.1. MV Switchgear70
+3.3.2. Dry Transformers70
+3.3.3. LV Circuit Breakers70
+3.4Analytics List71
+3.5EAA Enhancement75
+3.6List of Questions/ Clarifications76
+3.7Highlights of Maintenance Report77
+Right clk and update the field every time you finish your report
+If Logo to be replaced, first step is, rt clk existing logo and replace pic. If that is not working, create a text box and paste logo inside
+GLOSSARY
+Abbreviation
+Glossary
+aW
+Water Activity
+ESP
+EcoStruxture Service Plan
+ETE
+EcoStruxture Transformer Expert
+ESQCR
+UK Electrical Safety, Quality and Continuity Regulations
+HFCT 
+High Frequency Current Transformer
+LVCB
+Low Voltage Circuit Breaker
+ms
+Mill seconds
+MVCB
+Medium Voltage Circuit Breaker`
+ONAN 
+Oil Natural Air natural 
+PAS
+Panel Server
+PCC
+Point of Common Coupling
+PD
+Partial Discharge
+PF
+Power Factor
+RMU
+Ring Main Unit
+TEV 
+Transient Earth Voltage
+THDi
+Total Current harmonics distortion
+THDv
+Total Voltage harmonics distortion
+US 
+Ultrasonic (acoustic)
+ Customise glossary as per report
+Executive Summary  
+This report presents the health status of connected electrical assets and observations of the installation during the reporting period. 
+The information in the report is intended for qualified personnel who are responsible for serving and maintaining your electrical system. Use this information to correct the issues and improve the performance and reliability of the system.
+For detailed information on the issue types and asset health details, please see the full summary report.
+Change red font to automatic 
+Context
+Connected to the cloud since September 2022Connected to the cloud since September 2022
+Connected to the cloud since September 2022
+Connected to the cloud since September 2022
+     30Connected Assets30Connected Assets0MVAssets0MVAssets3Dry Transformers3Dry Transformers0Oil Transformers0Oil Transformers27LVAssets27LVAssets0LV & MV Drives0LV & MV Drives0Rotating Machines0Rotating Machines0Other Assets0Other Assets           
+30
+Connected Assets
+30
+Connected Assets
+0
+MV
+Assets
+0
+MV
+Assets
+3
+Dry 
+Transformers
+3
+Dry 
+Transformers
+0
+Oil Transformers
+0
+Oil Transformers
+27
+LVAssets
+27
+LVAssets
+0
+LV & MV Drives
+0
+LV & MV Drives
+0
+Rotating Machines
+0
+Rotating Machines
+0
+Other Assets
+0
+Other Assets
+Asset Health
+The following Health Matrix summarises the asset health status of all the assets computed by the platform and as evaluated by our experts.
+30 assets at medium criticality are considered in good health condition.
+count of assets--- to be matched,
+if count of assets not matching
+note: give reasons why some assets not included,   with a reco, 
+1. Add if any communication loss in the reporting period and mention that no analysis is done then and give a valid reason why they were in good when not communicating(if necessary).
+2.  Give any highlighted notes to be mentioned
+in ESP prime 1.3 Dynamic Asset maintenance  is mandatory ,don’t give 1.3 for ESP predict
+Dynamic Asset Maintenance
+The following table provides a summary of the maintenance index and recommendation for the monitored assets as computed by the platform and evaluated by our experts.
+Separate assets  that crossed  next maintenance date to a different table. And give recommendation please share latest maintenance date for those assets.
+Give a separate a list of Assets having mismatch due to non-availability of next maintenance date or non-initializing of GAF and provide reasons for it.
+Remove health status and asset criticality column in Maintenance index table give on MI.
+State the number of assets eligible and not eligible, keep it brief
+Building
+Location
+Asset Name
+Asset Type
+Last Maintenance DateDD/MM/YY
+Next Maintenance DateDD/MM/YYYY
+Maintenance Index
+M2 Building
+Substation – 22
+Dry Transformer T22A
+Dry TR
+05-10-2022
+05-10-2028
+1/5
+Dry Transformer T22B
+Dry TR
+05-10-2022
+05-10-2028
+1/5
+S Building Roof
+Substation – 14
+Dry Transformer TX-14A
+Dry TR
+01-09-2023
+01-09-2028
+1/5
+Dry Transformer TX-14B 
+Dry TR
+01-09-2023
+01-09-2028
+4/5
+Substation – 21
+Dry Transformer TX-21A
+Dry TR
+01-09-2023
+01-09-2028
+1/5
+Dry Transformer TX-21B
+Dry TR
+01-09-2023
+01-09-2028
+1/5
+U3 Building
+HV Sub 20
+Dry Transformer TX20A
+Dry TR
+16-09-2023
+16-09-2028
+1/5
+Dry Transformer TX20B
+Dry TR
+16-09-2023
+01-09-2028
+1/5
+M2-Building
+Substation-22
+VC2 - P2 Transformer Feeder 1
+MVCB
+05-10-2022
+05-10-2028
+1/5
+VC2 - P2 Transformer Feeder 2
+MVCB
+05-10-2022
+05-10-2028
+1/5
+VC6 - P8 Incoming 1
+MVCB
+05-10-2022
+05-10-2028
+1/5
+VC6 - P8 Incoming 2
+MVCB
+05-10-2022
+05-10-2028
+1/5
+S-Building Roof
+Substation-14
+01-CB144 - SUB 12 FEEDERS
+MVCB
+01-09-2023
+01-09-2028
+5/5
+02-CB/14A TX FEEDER
+MVCB
+01-09-2023
+01-09-2028
+5/5
+07-CB/14B - TX FEEDER
+MVCB
+01-09-2023
+01-09-2028
+5/5
+Substation-21
+02-CB -TX 21A Feeder
+MVCB
+17-09-2021
+17-09-2027
+1/5
+05-CB -TX 21B Feeder
+MVCB
+17-09-2021
+17-09-2027
+1/5
+U3 Building
+HV Sub 20
+2.T20/B TRANSFOMER MVCB
+MVCB
+16-09-2023
+16-09-2028
+1/5
+5.T20/A TRANSFOMER MVCB
+MVCB
+16-09-2023
+16-09-2028
+1/5
+Maintenance index- 2/5 or 1/5- No need for maintenance re-scheduling
+All assets currently show a Maintenance Index below 2, indicating no immediate need for maintenance rescheduling.
+Maintenance index -4/5 - maintenance to be scheduled within the next 12‑month period
+The following asset requires maintenance to be scheduled within the next 12‑month period:
+Dry Transformer TX‑14B (Location: S Building Roof / Substation 14)
+Maintenance index-5/5- require high‑priority rescheduling of maintenance
+The following assets located in S Building Roof – Substation 14 require high‑priority rescheduling:
+01-CB144 - SUB 12 FEEDERS
+02-CB/14A TX FEEDER
+07-CB/14B - TX FEEDER
+*Maintenance Index Indicates:1/5 Scheduled maintenance date is confirmed2/5 The maintenance plan has to be reviewed with the support of SE experts3/5 The maintenance date of the asset has to be scheduled in the next 2 years4/5 The maintenance date of the asset has to be scheduled in the next 12 months5/5 Maintenance activity has to be re-scheduled with high priority*Maintenance Index Indicates:1/5 Scheduled maintenance date is confirmed2/5 The maintenance plan has to be reviewed with the support of SE experts3/5 The maintenance date of the asset has to be scheduled in the next 2 years4/5 The maintenance date of the asset has to be scheduled in the next 12 months5/5 Maintenance activity has to be re-scheduled with high priority
+*Maintenance Index Indicates:
+1/5 Scheduled maintenance date is confirmed
+2/5 The maintenance plan has to be reviewed with the support of SE experts
+3/5 The maintenance date of the asset has to be scheduled in the next 2 years
+4/5 The maintenance date of the asset has to be scheduled in the next 12 months
+5/5 Maintenance activity has to be re-scheduled with high priority
+*Maintenance Index Indicates:
+1/5 Scheduled maintenance date is confirmed
+2/5 The maintenance plan has to be reviewed with the support of SE experts
+3/5 The maintenance date of the asset has to be scheduled in the next 2 years
+4/5 The maintenance date of the asset has to be scheduled in the next 12 months
+5/5 Maintenance activity has to be re-scheduled with high priority
+Please contact the Customer Success Manager to discuss matters concerning the rescheduling of maintenance.Please contact the Customer Success Manager to discuss matters concerning the rescheduling of maintenance.
+Please contact the Customer Success Manager to discuss matters concerning the rescheduling of maintenance.
+Please contact the Customer Success Manager to discuss matters concerning the rescheduling of maintenance.
+Please click here for more details *** Maintenance Schedule is applicable only for Ecostruxure Service Plan and EcoCare offersPlease click here for more details *** Maintenance Schedule is applicable only for Ecostruxure Service Plan and EcoCare offers
+Please click here for more details 
+*** Maintenance Schedule is applicable only for Ecostruxure Service Plan and EcoCare offers
+Please click here for more details 
+*** Maintenance Schedule is applicable only for Ecostruxure Service Plan and EcoCare offers
+If assets having different maintenance dates provide number of assets counts with one maintenance dates and others with one maintenance date . if maintenance date is not common, remove above text box
+For heat tag section
+Following Electrical Fire Prevention (EFP) matrix summarizes fire risk level of the monitored ------------- (mentioned the LV Panel name clearly) as computed by the platform and evaluated by our experts.
+ Give number of assets in criticality table  and the list
+Electrical Fire Risk Matrix
+Electrical Fire Risk Level
+0
+1
+2
+3
+No
+Low
+Medium
+High
+Monitoring Level
+3
+High
+Asset-1
+2
+Medium
+Asset-3
+Asset-2
+1
+Low
+0
+Bad
+Asset-4
+Asset-5
+Asset-6
+N/A
+N/A
+N/A
+Recommendations summary 
+Below, you will find the primary recommendations generated by the platform and our experts. 
+Note: Please retain Report/ Section ( month $2.3.2) as per our format.  The following is sort of a repository, which u can use for recommendations, this time updated with copilot.
+EFFICIENCY
+Report/ Section
+Asset
+Recommendation
+Benefit
+Priority/ Status
+ V thd
+Low Voltage Circuit breakers
+Conduct a power quality study to determine the cause of elevated voltage harmonics and identify suitable mitigation solutions.
+Improve power quality, avoid nuisance tripping, and reduce heating effects on electronic equipment.
+New
+ V thd
+LVCB
+Conduct a detailed harmonic study in line with ENA EREC G5/5 to determine the specific sources, dominant harmonic orders, and presence of any network resonance contributing to the elevated THDv. G5/5 requires assessment of individual orders.
+Based on the study outcomes, install appropriately sized harmonic filters at the affected incomers (e.g., active harmonic filters or tuned passive filters) to reduce both voltage and current harmonic distortion and restore compliance
+Improve quality of power/ avoid nuisance tripping / reduce heating effect on electronic equipment.
+ battery
+Low Voltage Circuit breakers
+Replace the Micrologic trip unit batteries, as the charge level is zero. 
+To ensure availability of history logs to identify the cause of tripping, even when other power sources fail.
+UNB- Current
+Dry Transformer
+Limit the current unbalances and enhance the efficiency of the installation by better monophasic load sharing between the phases 
+To avoid the phase Failure and reduce the possible harmonics in network from unbalanced loads
+ITHD 
+ MVCB
+Current harmonics are high on the mentioned medium voltage breakers. Conduct a power quality study to identify the source and mitigation solutions.
+Enhance power quality and reliability; prevent equipment damage, malfunction, overheating, and premature ageing.
+PF
+LVCBs 
+Conduct a power factor study to check whether compensation is sufficient, as PF is low at peak loads.… add the present scenario with reco
+To reduce loading and losses in the network
+PF 
+Main Incomer
+Conduct Power factor study as Leading power factor is observed at low loads
+Performance restoration
+THD 
+Network 
+Check the operational usage of installed harmonics filter, as the harmonics are above the standards --- add the present scenario in few words
+To mitigate the harmonics in the network.
+Condensation 
+MV Cubicle
+Provide additional CL110 environment sensor (as cold point) for detecting the condensation presence in MV cubicles.
+To monitor Condensation Prescence in MV cubicles.
+Starting time 
+Network
+ Reprogram the VFD or Soft starters to  increase the starting ramp time and reduce the high starting current
+Reduce the stress on the cable due to high switching current
+Sepam upgrade 
+5-8 - Sepam 20, 5-9 – Sepam 20 MVCBs
+Upgrade these relays with high end relays—here also present scenario not available, add the present challenge/ problem
+To obtain more assets and network indicators and to analyse the health of breaker
+RH& ageing 
+LV Circuit Breakers
+Considering date of commissioning of LVCBs and maximum ambient humidity at 90%, consider connecting micrologic of LVCBs to EAA. 
+Better health monitoring of the breaker s
+ neutral
+LVCBs 
+To mitigate floating neutral, check the load distribution and neutral in this network.
+To trip protective devices during faults
+Environmental 
+Location / Environment/ All the assets   
+Investigate the reason for elevated ambient temperature and enhance ventilation or install HVAC system to maintain the ambient temperature within the limits as per - IEC 61439-1.
+ In case of wrong sensor positioning, adjust the sensor position, if needed
+To ensure the assets operate within their recommended environmental conditions
+limits and to prevent accelerated ageing.
+Environmental 
+Location / Environment/ All the assets   
+Investigate the root cause of the elevated ambient temperature (41.8°C) in the East E3MDB location, including potential heatgenerating sources or restricted airflow. Consider installing a dedicated cooling system to maintain proper environmental control—specifically ambient temperature and relative humidity—in areas where natural ventilation is insufficient 
+Maintaining ambient temperature within IEC limits will help prevent equipment derating, reduce thermal ageing, and ensure reliable longterm operation.
+RH 
+LV Switch room MDB1
+Inspect the air-conditioning system and its accessories to ensure adequate air management and maintain ambient humidity below 50% 
+To ensure the assets operate within their recommended environmental conditions
+limits and to prevent accelerated ageing.
+UNB- voltage 
+LV incomer circuit breakers 
+Check the voltage unbalance issue in the Micrologic Trip unit in all the main incomer circuit breakers.
+Precise voltage measurement and analysis.
+Ch. Time & Open time 
+MV Circuit Breakers
+Check the availability of Charging time & Opening time for the breakers which has no values
+Ensuring clear operation values results in healthy operation during the need.
+Ageing/ upgrade/ ETE 
+Oil transformer
+Considering date of commissioning, we recommend connecting ETE sensor to transformer for better analysis.
+To evaluate health of the oil transformer with advanced analytics
+Magnetisation
+Oil transformer
+Both transformers recorded more than 25 magnetization events in the past year, exceeding the annual limit of 24. Avoid unnecessary switching OFF of transformers. Operate both units with shared (mutual) load to reduce energization frequency and prevent avoidable magnetization cycles.
+Reduces breaker wear, unnecessary protection operations and acceleration on transformer ageing .
+Power meter 
+LV Panel
+Connect power meter to EAA Platform to co-relate the temperature raise with currents.
+To check connection temperature raise
+Criticality 
+Criticality 
+Conduct *Eco-consult study to review the asset importance versus the application, considering the present Criticality matrix
+Assess the equipment importance resulting to better financial Opex management.
+Fault clearance 
+MV Cubicles / Dry Transformers
+Verify & correct the setting co-ordination for the transformer protection settings as the through fault clearance time is higher than the standard fault clearance limits.
+Safety to the asset and to prevent downtime.
+PQ event 
+MV Network / Dry transformer
+Conduct a power quality study to capture the power quality events. add the present scenario 
+To identify probable cause of stress in transformer due to poor power quality
+ WTI OTI
+Oil Transformers
+Recommend connecting the Winding Temperature indicator (WTI) and Oil temperature indicator (OTI) and secondary side Load current to EAA to calculate the ageing of the transformer.
+Computing thermal ageing of Oil Transformer
+Delta T 
+TR01
+Investigate high temperature discrepancy on LV phase B connection and check for loose connections or cable installation issues as per product guidelines.
+Prevent overheating and asset failure.
+No breaker op 
+LVCB
+Flip the Breaker manually/electrically at least once in year to ensure functional integrity of the breaker, if at all no breaker operation has happened.
+To ensure functional Integrity of Breakers
+Mech. Wear ch. Time. Rack in/ out 
+MVCB
+Evaluate the feasibility of extending all technical data (Number of operations, Charging Time, Opening Time, and Trip Circuit supervision) of assets to relays in MV systems to avail more asset health status such as mechanical wear, charging time and drawer rack in out.
+Enable early detection of spring/charging mechanism issues and breaker deterioration.
+Voltage high 
+Multiple instances of voltage exceeding upper threshold observed. Adopt improved voltage control strategies based on load behavior. Share details of installed equipment and connected loads for deeper analysis.
+Understand voltage rampups and recommend efficient voltage contro
+ENABLERS
+Report/ Section
+Asset
+Recommendation
+Benefit
+Priority/ Status
+ Th110 for conn. Quality
+MV Cubicle
+Install TH110 wireless Thermal Sensor for MV Cubicle Busbar and Connection Upstream of Breaker
+To assess the Connection Quality of different locations in MV cubicle .
+PD 
+MV Cubicle
+Install Partial Discharge Sensor (Power logic PD100) with active plus connectivity at MV Switchgear cubicle
+To prevent unplanned downtime by early detection of all types of Partial Discharge (Corona, surface, internal discharge) anomalies 
+MVCB 
+MV Circuit Breaker
+Connect remaining MV Circuit breakers in the 24KV substation to EAA
+Monitoring of critical equipments
+Th110 for mV, LV busbar, link 
+Dry type Transformer
+Install TH110 wireless Thermal sensor at dry type transformer in the Substation for temperature monitoring up to 4 LV Connections, 6 on MV connections and 3 on MV Tapping Links.). In addition, connect the existing power meters/protection relay to  enhance the EAA service.
+Thermal monitoring & Connection Quality of different positions in Dry type transformer. In addition, Transformer secondary side monitoring will help to calculate the transformers energization count (number of operations
+Cl110- condensation 
+Medium Voltage Cubicles
+Install two  CL110 environment sensors for detecting the condensation presence
+To detect moisture presence in cubicles.
+relay 
+Dry Transformers
+Connect Thermal relays to EAA
+To monitor winding temperature and compute ageing
+Easergy relay 
+MVCB
+Install P3 Easergy protection relay in F3_3.3KV QMC Chiller-1 and F4_3.3KV QMC Chiller-2 assets.
+To measure the health status of the chillers
+Upgrade relay 
+Medium Voltage Circuit Breakers
+Upgrade Protection relay to monitor more asset indicators.
+Reduces failure of risk with early equipment failure warnings.
+Tr relay 
+Dry Transformer
+Connect transformer relay (winding temperature) with EAA, to calculate transformer ageing. Connect the transformer's MV/LV power meter to calculate transformer magnetization
+Reduces failure of risk as it gives early Equipment failure warnings.
+Network
+Connect the power quality meter devices to EAA
+To know the level of the harmonics
+LVCB TR 
+ LVCB
+Connect the LVCB’s and Transformer LV side circuit breakers to EAA  
+To Correlate harmonics and other network parameters for better monitoring and
+ analysis 
+LV drive n Motor 
+Low Voltage Drives & LV Motors
+Consider connecting mains Voltage, drive fault status, cubicle fan operating time, power fan operating time, etc. to the EAA platform 
+ To correlate ageing and failure probability indices for the LV drives.  
+Ind. motor 
+Induction Motor
+Consider connecting EAA Rotating Machines with Motor current signature analysis (MCSA) for Induction Motors. 
+To assess and predict the slowly developing faults due to the motor load sides
+LV Power
+ meter for Voltage 
+Transformer
+Magnetization algorithm is not working as there is no voltage measurement available from transformer secondary side. At present micrologic 6.0A is connected, which do not have voltage measurement system. Connect the LV side power meter to EAA to capture the voltage interruptions. This enable the EAA to compute the number of magnetizations.
+To analyse THD voltage & current content in the system
+All assets 
+Enhancement
+Connect the critical assets to EAA for monitoring of the equipment.
+To facilitate predictive diagnostics and ensure a comprehensive evaluation of asset health.
+Micrologic trip unit 
+Sub 19A & 19B incomer CB 
+Upgrade and connect the micrologic trip unit of the incomer circuit breaker of Sub 19A and Sub 19B to monitor the critical asset healthiness. 
+Critical asset protection and monitoring
+ESP 
+All Assets 
+Subscribe to EcoStruxure service plan to run the condition-based maintenance and to plan the maintenance based on the asset need.  
+Opex savings and maintenance time reduced. 
+ESP 
+Q52 Incomer
+We recommend upgrading the service level to ESP (Ecostruxure service plan)- Prime, this helps to plan your maintenance dynamically and to improve the operational cost efficiency.
+Dynamic asset maintenance. Reduce the OPEX
+CL110 amb N condensation 
+Q52 Incomer Cubicle
+Provide three CL110 environment sensors in the monitored Asset
+To monitor the ambient and condensation 
+PD 
+Review the architecture with partial discharge to monitor the installation of partial discharge sensor
+Insulation failure detection. 
+6.0P upgrade 
+LV circuit Breakers
+Upgrade the trip unit to Micrologic 6.0P to configure the operation number, mechanical wear, and electrical wear. Voltage and power data to the EAA Platform
+Avail more data and health index of the circuit breaker
+Heat tag 
+LV circuit Breakers
+Install Heat tag sensor on the LV column / panel to detect the cable overheating.
+Detecting cable overheating and fire prevention. 
+ETE 
+Oil Transformer
+Upgrade to ETE (Ecostruxure Transformer expert) solutions, to get more insights over real time BDV, insulation state, PD activities, water content, hydrogen content, insulation paper health, vibration analysis. 
+Minimize the operational risks and support in maintenance planning.
+Configure ch. time 
+SEPAM S 80 Relay
+Check the spring charge status input in the Sepam S80 relay and ensure appropriate configuration in relay to compute charging time information
+Improved breaker monitoring
+PT wiring 
+MV Cubicle
+Connect PT wiring in power meters (RMU Incoming- MV Cubicle) 
+Monitoring and evaluating the health of the assets.
+ Dew point kit
+MV cubicles
+Install dew point kit in the MV panel to detect condensation presence.
+Detecting potential condensations
+SAFETY
+Report/
+Section
+Asset
+Recommendation
+Benefit
+Priority/
+Status
+Heat Tag
+Low Voltage panel
+Install Heat tag device in LV panel columns
+For  early detection of overheating of cables to avoid electrical fire risk
+Pending
+Delta
+LVCB- busbar connection
+As the temperature discrepancy is >xx°C, Check the upstream and downstream connection tightness.
+LVCB- busbar connection
+DGA
+Transformer Sub 20, 21A, 21B & 23.
+Prioritize the DGA gas testing in the laboratory for the transformer Sub 20, 21A, 21B & 23.
+Safe operation of the transformer. 
+PT100
+TR 2-5 & TR 1-2
+Check the PT100 sensor and its wiring with the thermal relay and replace the PT100 sensor / wiring if required.   
+Ensuring thermal relay healthiness. Detect winding temp variation. 
+Eco Consult
+TR1-3, TR2-1 to TR2-5
+Conduct Eco consult study to evaluate the elevated temperature in the neutral connection.
+Detecting issues related transformer stress 
+Temp rise
+Main LV Panel – Substation 2
+Identify and rectify the reason for temperature rise on priority at A5 Mains Incomer Phase – B Upstream connection.
+To avoid major disaster due to temperature, rise and to avoid high acceleration of ageing due to temperature rise
+Conn. temp
+Low Voltage Panel
+Conduct maintenance to tighten the terminals at connection points of PCC-1 & PCC-2 feeders identified to limit the connection point temperature
+To avoid electrical fire risk and asset downtime
+ERMS
+All the Breakers
+Avail “ERMS” digital module to ensure safety of the maintenance personnel during maintenance       
+ Reduction of the protection setting, enhance the safety
+ERMS
+Main Incomer
+Considering regular breaker operations, install Energy reduction maintenance Setting ’ERMS’ module. 
+Safety Enhancement
+PF study
+South Sub
+Review the reactive power compensation and carry out a power factor study if required.
+To maintain healthy power factor in entire network
+Amb. temp
+Manufacturing MSB room
+The ambient temperature in the Manufacturing MSB Room is higher than the standard limits. Install a mechanical ventilation fan to reduce the temperature within the standard limit.
+Reduce ageing and improve asset Life
+Amb. temp
+LV Electrical Room
+The ambient temperature of LV Electrical Room exceeds the recommendations from the IEC standard, many times/days. Hence, take steps to improve the cooling/ventilation around the LV drives/Motors
+ To reduce ageing of the assets
+Amb. temp
+MV Cubicle
+The ambient temperature on the cubicle MV Panel exceeds the recommendations from the IEC 62271-1 standard, many times. Hence, take steps to improve the cooling around the cubicle.
+ To reduce ageing of the assets and to improve the safety
+SUSTAINABLITY
+Report/ Section
+Asset
+Recommendation
+Benefit
+Priority/ Status
+ SLD
+Electrical View 
+Recommend for iSLD. 
+Availability of an updated SLD, during system modifications/ changes 
+SLD 
+Electrical view 
+Opt for iSLD  (Intelligent Single Line Diagram) using ETAP
+To update  the as built easily during modifications/ additions and to perform system studies 
+ Comm. temp
+Cast Coil Dry Transformer - 5-8, Cast Coil Dry Transformer - 5-9
+Check terminal connection points for any loose connection and ensure same material connector is used at connection point.
+To avoid excessive heating at transformer LV connection points
+Eco- Consult 
+Low Voltage Circuit Breakers
+Conduct Eco Consult Audit to analyse the load pattern
+To improve the safety, resiliency, and efficiency of the assets and systems
+ Amb. Humidity
+Low Voltage Circuit Breaker
+Maintain the ambient humidity within the standard limits by installing space heaters/dehumidifiers in the electrical rooms/locations
+To control accelerated ageing/ to limit the possibility of PD activity in MV switchgears.
+ Amb. Humidity
+MV Cubicle
+Control the humidity level within the threshold limit inside the MV Cubicles and switchgear room by ensuring the functional effectiveness of space heaters continuously and optimising the parameters of air-conditioning system installed at the HT panel room. 
+To contain the accelerated aging of the asset and avoid the PD activity
+Amb. temp 
+Low Voltage Circuit Breaker
+Maintain the ambient temperature within the limit by ensuring the ventilation/cooling systems are functioning effectively
+To control accelerated ageing. 
+ 6.P
+Low Voltage Circuit Breaker
+Upgrade the LVCB’s Micrologic to 6.0/P/X model and connect to EAA
+To continuous monitoring and ageing analysis of circuit breaker
+Solar gen opti 
+Low Voltage Circuit Breaker
+Ensure that active power back-feed from transformers is not injected into the grid. Install solar generation optimiser system to avoid excess solar generation and back feed into source
+To ensure system’s stability and safety
+OLTC relay 
+Dry Transformer
+Check main transformer’s OLTC Relay for its functional integrity and optimize the OLTC controller's   L set - R set limit and time delay settings as needed.
+To avoid over voltage instances/ limit electrical stress on the assets
+OLTC 
+Dry Transformer
+Maintain a secondary voltage around 415 Volts at LV Panel Incomers by deploying transformer OLTC and optimize the transformer Offload Tap Position.
+To limit transformer secondary voltage variation
+Configure trip unit 
+LVCB
+Configure the micrologic trip unit as per frame selection with reference to the device range to get the electrical wear data to EAA Platform
+To predict the health of the asset.
+ACCP
+Low Voltage cubicle
+There is  Unbalanced reactive load current in Automatic Capacitor Correction Panel (ACCP-2) feeder of MPP-2 Panel. Verify the three-phase current manually at ACCP-2 feeder as well as ACCP Panel end to validate this observation and check at the ACCP panel capacitor bank and replace the defective components, if any.
+To improve reactive Power Flow/Power Quality
+6.0P
+Low Voltage Circuit Breaker
+Upgrade the LVCB’s Micrologic to 6.0E/P/X model and connect to EAA
+To continuous monitoring and Ageing analysis of circuit breaker
+DGA n other test
+Transformer
+Repeat the Oil Screening, Dissolved Gas Analysis (DGA), and Furan Testing at an interval of one year
+To get ETE computed transformer insulation Ageing/life left data accuracy
+DATA QUALITY
+Report/ Section
+Asset
+Recommendation
+Priority/ Status
+Gateway
+Check the power supply/network issue of the gateway to ensure reception of data for the analysis
+ComX510
+Provide UPS power supply to EAA Box to avoid frequent ZBRN electrical view
+Power Meter 
+Check the power meter communication accessories to restore the communication to avail a healthy data flow.
+ MVCB
+Update relay configuration to show last changing time and opening time
+Gateway communication
+Check the internet connectivity and establish the communication. 
+Q52 Incomer
+We recommend checking the number of trips and trip current and opening time values in Easergy P3 relay by simulating the protection function in the relay during the upcoming maintenance Firmware upgradation of P3.
+TR-1-2, TR1-5, TR-2-1 to TR-2-5
+Check the communication issue between the 7 dry transformer’s (TR-1-2, TR1-5, TR-2-1 to TR-2-5) thermal relay to re-establish the communication.
+TR-1-3 
+Check and replace the TH110 sensor installed in TR-1-3 MV connection down temperature phase B
+TR-2-5
+Check and replace the TH110 sensor installed in TR-2-5 MV tapping link temperature phase C.
+TR-1-4 & TR-1-5.
+Investigate the reason for communication issue of all the TH110 sensors of TR-1-4 & TR-1-5. To check the communication status of respective ZBRN data concentrator.
+MDB-2-2
+Replace the TH110 sensor installed in MDB-2-2 busbar connection phase A.
+Cell-5 CB Blower 6
+Check whether sufficient load current is available to energise the sensor and TH110 sensors RSSI Signal strength to ensure sensor is communicating to ZBRN.
+Comx210
+To ensure reliable network connection for the router.
+SEC INCOMER-1
+Check the  sensor communication issue  in nine TH110 in MV cubicle possibly by adjusting the Zigbee Antenna to increase the Radio signal strength to restore the sensor communication.
+SEC INCOMER-2
+MDB2 block set cubicles
+Replace the AC/DC convertor module in MDB2 to establish the communication between IFE / IFM and ComX.
+Gateway communication
+Check the internet connectivity and establish the communication. 
+Q52 Incomer
+We recommend checking the number of trips and trip current and opening time values in Easergy P3 relay by simulating the protection function in the relay during the upcoming maintenance Firmware upgradation of P3.
+Medium Voltage Circuit Breakers  
+Check the CT direction in the ION 7650 power meter in Seccion Q01 Carga Total MVCB, which shows a negative value.
+Voltage & Current harmonics readings are constant and high, check the power meter for constant readings in MVCBs.
+Medium Voltage Circuit Breakers
+Asset related indicators (from Sepam protection relay) not updated, check the data flow from relay.
+ ComX Gateway
+Improve site network coverage (signal strength) or provide LAN connection at site to avoid frequent communication failure.
+Sub 19A & 19B power meter
+Check the Voltage ratio configuration in the Sub 19A & 19B power meter and verify the voltage measurement. 
+Sub 19ª  Power meter
+Check the current measurement on Sub 19B power meter and verify the data with EAA.
+ TR-Assembly 3A BUILDING
+Replace the TH sensor , as the MV Connection Up Temperature L2 shows incorrect reading.
+Medium Voltage circuit breakers
+Configure the missing parameters in Easergy relay.
+MV Circuit Breakers
+Replace the SIM card with a new SIM card to make seamless connectivity.
+MV Cubicles
+Check the communication between the TH110 sensor (12 sensors listed to have communication issue) and the associated ZBRN for RSSI signal quality. Replace the sensors, if found faulty.
+SE team shall check this issue in the next maintenance. 
+MV Circuit Breakers
+Verify whether the circuit breaker status closed wiring status is connected to the protection relay’s I101 input. If it found swapped, we recommend checking and swap the I101 and I102 wiring.
+MV Circuit Breakers
+We recommend making wiring and configuration for remote trip status, circuit breaker spring charged status, rack in – out status from the circuit breaker to the Sepam 80 protection relay to avail more asset health status such as mechanical wear, charging time and drawer rack in out. If there is no spare digital input available,  by adding one more MES120 module in each protection relay to accommodate these additional measurements.  
+Low Voltage Circuit Breaker
+Check the total number of operations(opNb) data manually in micrologic to ensure the received data is accurate
+B2-UPS_Supply_to_DC1082 
+Check the asset connectivity and establish communication.
+PME Gateway- Delay in data publication
+Remove redundant tags from EDC mappings that are not required on the EAA end. This will ensure only essential data is extracted from the SQL database, reducing CPU usage and improving system efficiency.
+             Priority – Low             Priority – Medium              Priority – High Status: New / Pending/ In Progress              Priority – Low             Priority – Medium              Priority – High Status: New / Pending/ In Progress 
+             Priority – Low
+             Priority – Medium 
+             Priority – High 
+Status: New / Pending/ In Progress 
+             Priority – Low
+             Priority – Medium 
+             Priority – High 
+Status: New / Pending/ In Progress 
+Detailed Summary
+This section offers comprehensive and detailed information regarding the observations made through Asset Advisor. It provides an overview of the connected assets at the site, presents a detailed health status assessment, and includes the prioritization of identified issues along with their corresponding recommendations. 
+Electrical view 
+Good HealthMedium HealthPoor HealthGood HealthMedium HealthPoor Health
+Good Health
+Medium Health
+Poor Health
+Good Health
+Medium Health
+Poor Health
+The above electrical view represents the Single Line Diagram (SLD) of the monitored site and its connected assets. Please share the as-built SLD to ensure that the electrical view accurately reflects the current configuration of the monitored site. 
+ Customise SLD text  as per site, another example
+The above Electrical view represents the Single Line Diagram (SLD)general arrangement of the monitored site switchboard and its connected assets. Please share the as-built SLD of the network to ensure that the electrical view accurately reflects the current configuration of the monitoring site.
+EcoConsult Electrical Digital Twin is our innovative SLD network energy-management solution.For more information, click the link- EcoConsult Electrical Digital Twin offer  Video link- EcoConsult Electrical Digital Twin Minimises Operational Risks | Schneider Electric - YouTubeFor more information, click the link- EcoConsult Electrical Digital Twin offer  Video link- EcoConsult Electrical Digital Twin Minimises Operational Risks | Schneider Electric - YouTube
+For more information, click the link- EcoConsult Electrical Digital Twin offer  
+Video link- EcoConsult Electrical Digital Twin Minimises Operational Risks | Schneider Electric - YouTube
+For more information, click the link- EcoConsult Electrical Digital Twin offer  
+Video link- EcoConsult Electrical Digital Twin Minimises Operational Risks | Schneider Electric - YouTube
+MEDIUM VOLTAGE SWITCHGEARS
+MV Circuit Breakers
+V cubicles are connected to EAA cloud platform. 
+Health Matrix 
+The following Health Matrix summarizes the connected MV Circuit Breakers’ health computed by the platform and the criticality as evaluated by the power network experts. 
+All the assets are in good health.
+Key Findings
+No key issues were identified in the MV cubicles based on the data analysed during this monitoring period.
+Asset Analysis
+Partial health Index
+Asset analysis is not applicable for the RM6 switchgear due to limited data available from the CB to the VIP300 relay for integration into the EAA platform. – this is one report
+The following table summarizes the partial health status of the assets. This from another report
+Location
+MV Circuit Breaker
+Electrical Wear
+Mechanical Wear
+Charging Time
+Opening Time
+CTVT Status
+Health Status
+SUBSTATION-B1
+VCB-BURINGTON DNO 1 INCOMER
+1
+1
+NA
+NA
+1
+Good
+VCB-SUBSTATION 14 INTERCONNECTOR
+1
+1
+NA
+NA
+1
+Good
+VCB-SUBSTATION 8
+1
+1
+NA
+NA
+1
+Good
+VCB-BUS SECTION TO B2
+1
+1
+NA
+NA
+1
+Good
+SUBSTATION-B2
+VCB-BUS SECTION TO B1
+1
+1
+NA
+NA
+1
+Good
+VCB-BURLINGTON 2 DNO INCOMER
+1
+1
+NA
+NA
+1
+Good
+VCB-SUBSTATION 15
+1
+1
+NA
+NA
+1
+Good
+VCB-BUS SECTION TO C1
+1
+1
+NA
+NA
+1
+Good
+SUBSTATION-C1
+VCB-BUS SECTION TO B2
+1
+1
+NA
+NA
+1
+Good
+VCB-INTERCONNECTOR TO INTAKE C
+1
+1
+NA
+NA
+1
+Good
+VCB-SUBSTATION 1
+1 
+ 1
+NA
+NA
+1 
+ Good
+VCB-SUBSTATION 3
+ 1
+ 1
+NA
+NA
+ 1
+ Good
+VCB-CARSLAKE 1 DNO INCOMER
+ 1
+ 1
+NA
+NA
+ 1
+ Good
+VCB-BUS SECTION TO W1
+ 1
+ 1
+NA
+NA
+ 1
+ Good
+SUBSTATION-W1
+VCB-BUS SECTION TO C1
+ 1
+ 1
+NA
+NA
+ 1
+ Good
+VCB-INTERCONNECTOR TO INTAKE D
+ 1
+ 1
+NA
+NA
+ 1
+ Good
+VCB-WIMBLEDON DNO INCOMER
+ 1
+ 1
+NA
+NA
+ 1
+ Good
+VCB-TRANSFORMER 6
+ 1
+ 1
+NA
+NA
+ 1
+ Good
+NA – Data not updated to run the algorithm
+ Ensure Every NA and phi are addressed , if needed Recommendation is given
+All the assets partial health index is in good health status.
+The partial health status can be interpreted as follows. 
+For details on the recommendation on each Health Index please refer to Appendix- 3.1
+The health index 1 indicates that.
+The equipment is in good health state., 
+No abnormal behaviour has been detected.
+Wear and aging are far from any critical level.
+Thermal Monitoring – MV Cubicle
+The Easergy TH110 is a wireless sensor designed for continuous thermal monitoring of critical field connections, such as cables, withdrawable circuit breakers, and busbar joints. It communicates through a dedicated ZigBee gateway that is self‑powered by the current flowing through the copper bar, requiring no battery. The TH110 can be installed on both existing switchboards and switchgear. With this device, periodic thermal inspections are no longer necessary, as continuous monitoring is ensured. The table below summarizes the temperature readings recorded by the TH110 sensors at various connection points.
+Location
+Asset
+Connection points
+Warning / Alarm Threshold(°C)
+Maximum Temperature (°C)
+Phase A
+Phase B
+Phase C
+Substation - 5
+1. Function-4
+Cable
+48 / 60
+NA
+NA
+NA
+2. Function-3
+Cable
+48 / 60
+24.9
+47.1
+47.2
+3. Function-2
+Cable
+48 / 60
+NA
+NA
+NA
+4. Function-1
+Cable
+48 / 60
+NA
+NA
+NA
+Substation - 6
+1. Function-4
+Cable
+48 / 60
+NA
+NA
+NA
+2. Function-3
+Cable
+48 / 60
+48.3
+48.1
+48.3
+3. Function-2
+Cable
+48 / 60
+NA
+NA
+NA
+4. Function-1
+Cable
+48 / 60
+NA
+NA
+NA
+Substation - 8
+1. Function-4
+Cable
+48 / 60
+NA
+NA
+NA
+2. Function-3
+Cable
+48 / 60
+NA
+NA
+NA
+3. Function-2
+Cable
+48 / 60
+NA
+NA
+NA
+4. Function-1
+Cable
+48 / 60
+NA
+NA
+NA
+NA- data not available, either due  to scenario 1/2/3
+Regarding the thermal monitoring of the MV cubicle connections, only a very limited number of sensors were energized during the monitoring period. Specifically, the sensors on “2. Function‑3” of Substations 5 and 6 communicated intermittently. Based on the available measurements, the maximum recorded temperatures remained below the recommended thresholds, indicating no significant issues with the connections. 
+In addition, there is no major variation in the temperature discrepancy ∆T which indicates the connection quality is good.
+Condensation Presence
+The Easergy CL110 is a wireless temperature‑and‑humidity sensor designed for indoor MV and LV electrical distribution equipment. It monitors environmental conditions by measuring temperature and humidity variations on de‑energized surfaces. Typically, two CL110 sensors (dew point kit) are installed in each cable chamber to detect any condensation inside the cubicle and to verify the proper operation of the anti‑condensation heater. However, at present, no CL110 sensors are installed within the cable chamber; therefore, this functionality cannot be performed.
+Recommendation
+Install dew point kit in the MV panel to detect condensation presence. 
+Partial Discharge
+The following table summarizes the Partial Discharge sensor and HFCT installed inside the MV Cubicle inside cable box -values recorded during the monitoring period:
+MV Cubicles PD 
+MV Cubicles 
+US-Amplitude in dB
+TEV-Amplitude in dB 
+Average
+Maximum
+Average
+Maximum
+ASC – 2
+1.Aux Tx Feeder 
+0
+0
+0
+0
+2.ASC 5L Feeder
+0
+0
+0
+0
+3.ASC 6L Feeder
+0
+0
+0
+0
+4.ASC 7L Feeder
+0
+0
+0
+0
+5.Incomer from Substation ASC 3
+0
+0
+0
+0
+6.ASC 8L Feeder
+0
+0
+0
+0
+9.ASC 5W Feeder
+1.26
+2.02
+0.09
+4.71
+10.Incomer from Primary A2
+2.42
+3.33
+0.01
+2.74
+11.ASC 6W Feeder
+2.44
+3.19
+4.33
+7.9
+12.ASC 7W Feeder
+2.09
+2.89
+0.07
+2.01
+13.ASC 8W Feeder
+2.8
+3.5
+0
+0
+ASC – 3
+1.Aux Tx Feeder
+1.59
+3.46
+2.2
+3.73
+2.ASC 9L Feeder
+2.59
+3.52
+8.43
+10.35
+3.ASC 10L Feeder
+2.11
+2.91
+2.4
+3.98
+4.ASC 11L Feeder
+2.11
+2.8
+1.55
+6.7
+5.Incomer Primary Sub Switchboard A1
+2.67
+3.33
+0.19
+7.86
+6.ASC 12L Feeder
+2.26
+3.1
+4.4
+10.12
+9.ASC 9W Feeder
+2.65
+4.2
+1.69
+14.54
+10.Incomer from Substation ASC 2
+2.25
+3.33
+0.21
+11.7
+11.ASC 10W Feeder
+2.48
+5.79
+0.16
+8.93
+12.ASC 11W Feeder
+2.62
+4.41
+8.79
+10.31
+13.ASC 12W Feeder
+1.74
+2.47
+6.08
+8.76
+Switchboard A1
+3.Incomer
+2.12
+16.27
+0.04
+13.3
+4.Feeder
+2.73
+16.01
+0.05
+7.94
+5.Transformer
+2.27
+14.29
+0.01
+2.25
+6.Coupler BB2
+2.59
+12.69
+0
+0.77
+7.Coupler BB1
+2.19
+10.8
+0
+0.48
+8.ASC -09
+1.87
+19.48
+0.01
+5.48
+9.QC -14
+2.53
+18.56
+0
+1.27
+10.S/C Charger - Future
+2.43
+19.43
+0
+1.75
+11.Berth 7 Ring - Future
+3.21
+14.93
+0.02
+5.45
+13.RMGC 5
+2.36
+16.82
+0
+0.5
+Switchboard A2
+1.Coupler BB1
+2.77
+31.99
+0.06
+6.18
+2.Coupler BB2
+3.02
+34.3
+0.01
+4.96
+3.Transformer
+3.13
+36.42
+0.02
+7.69
+4.Incomer
+2.85
+30.86
+0.04
+14.29
+5.Substation 37
+3.30
+40
+0.35
+7.11
+6.ASC 10
+3.15
+36.23
+0.06
+2.74
+7.QC.13
+2.79
+34.2
+0.02
+4.71
+8.RMGC-4
+2.76
+35.51
+0
+0.29
+9.Berth 7 Ring
+3.03
+28.92
+0.01
+2
+The Partial Discharge measurements are stable, and no large variations are observed in the switchgear. On every operation pattern, the discharge values are almost same. 
+Note: 
+1.Zero value in table indicate there is no measurement variation from Acoustic sensor. 
+2. Baseline values are fixed based on a one-month baseline measurement period. The baseline value varies according to the environment. 
+• TEV – Transient Earth voltage amplitude US- (Ultrasound / Acoustic amplitude) 
+TEV-amplitude trends.
+US-amplitude trends.
+Recommendation
+Install PD sensors to detect any insulation failures.
+ Partial Discharge (PD) sensors along with annunciators have been installed in various cubicles at the ASC-2 and ASC-3 substations, as well as at Borders A and B substations, for monitoring asset health and PD activity. 
+We recommend upgrading the PD sensors along with annunciators to enhance more insights. This will aid in accurate analysis and provide better recommendations.
+Operation Statistics
+The following table summarizes the operation statistics of the MV circuit breaker during the monitoring period:
+Location
+MV Circuit Breakers
+CB Operation Number (Δ)
+No of fault Trips(Δ)
+Average Load Factor (%)
+Max Load Factor (%)
+ASC-2
+1.Aux Tx Feeder 
+0
+Ø
+0
+0
+2.ASC 5L Feeder
+0
+Ø
+0
+0.02
+3.ASC 6L Feeder
+0
+Ø
+0
+0.02
+4.ASC 7L Feeder
+0
+Ø
+0
+0.02
+5.Incomer from Substation ASC 3
+-
+-
+-
+-
+6.ASC 8L Feeder
+0
+Ø
+0
+0.02
+8.Bus Section
+0
+Ø
+Ø
+Ø
+9.ASC 5W Feeder
+0
+Ø
+0
+0.02
+10.Incomer from Primary A2
+-
+-
+-
+-
+11.ASC 6W Feeder
+0
+Ø
+0
+0.02
+12.ASC 7W Feeder
+0
+Ø
+0
+0.02
+13.ASC 8W Feeder
+0
+Ø
+0
+0.02
+14.QC01 Feeder
+0
+Ø
+0.01
+0.06
+ASC-3
+1.Aux Tx Feeder
+0
+Ø
+0
+0
+2.ASC 9L Feeder
+0
+Ø
+0.04
+0.17
+3.ASC 10L Feeder
+0
+Ø
+0.05
+0.18
+4.ASC 11L Feeder
+0
+Ø
+0.05
+0.17
+5.Incomer Primary Sub Switchboard A1
+0
+Ø
+0.04
+0.17
+6.ASC 12L Feeder
+0
+Ø
+0.05
+0.17
+8.Bus Section
+0
+Ø
+0.03
+0.13
+9.ASC 9W Feeder
+0
+Ø
+0.05
+0.17
+10.Incomer from Substation     ASC 2
+0
+Ø
+0
+0
+11.ASC 10W Feeder
+0
+Ø
+0.05
+0.18
+12.ASC 11W Feeder
+0
+Ø
+0.05
+0.17
+13.ASC 12W Feeder
+0
+Ø
+0.05
+0.16
+14.Kalmar Fast Charge
+0
+Ø
+0.02
+0.14
+Switchboard A1
+3.Incomer
+9
+0
+0
+0.03
+4.Feeder
+0
+0
+0.01
+0.03
+5.Transformer
+0
+0
+0.01
+0.02
+7.Coupler BB1
+0
+0
+0
+0.03
+8.ASC -09
+8
+8
+0
+0.02
+9.QC -14
+11
+11
+0
+0.11
+10.S/C Charger - Future
+0
+0
+0
+0
+11.Berth 7 Ring - Future
+11
+10
+0
+0
+Switchboard A2
+2.Coupler BB2
+0
+0
+0
+0.07
+3.Transformer
+0
+0
+0.01
+0.03
+4.Incomer
+9
+9
+0.02
+0.11
+5.Substation 37
+0
+0
+0.01
+0.03
+6.ASC 10
+8
+8
+0
+0
+7.QC.13
+12
+12
+0.01
+0.12
+8.RMGC-4
+0
+0
+0
+0
+9.Berth 7 Ring
+1
+0
+0
+0
+Ø- Data not available
+May be we need to elaborate, why data is not available
+No major changes observed in the load factor, circuit breaker operations, number of trips and rack in-out operations.
+ Recommendations
+Operate the breaker once in year, as part of the OEM maintenance guide.
+Performance & Wear
+The following table summarizes the Circuit breaker performance and wear analysis.
+Location
+MV Circuit Breakers
+Charging Time (s)
+Opening Time (ms)
+Total number of Operations
+Mechanical Wear (%)
+Cumulative fault current I2kA 
+ASC-2
+1.Aux Tx Feeder 
+X
+0
+70
+Ø
+Ø
+2.ASC 5L Feeder
+X
+0
+47
+Ø
+Ø
+3.ASC 6L Feeder
+X
+0
+57
+Ø
+Ø
+4.ASC 7L Feeder
+X
+0
+77
+Ø
+Ø
+6.ASC 8L Feeder
+2.2
+0
+59
+Ø
+Ø
+8.Bus section
+2.2
+0
+39
+Ø
+Ø
+9.ASC 5W Feeder
+2.2
+0
+68
+Ø
+Ø
+11.ASC 6W Feeder
+2.2
+0
+50
+Ø
+Ø
+12.ASC 7W Feeder
+2.2
+0
+55
+Ø
+Ø
+13.ASC 8W Feeder
+2.2
+0
+47
+Ø
+Ø
+14.QC01 Feeder
+2.2
+0
+78
+Ø
+Ø
+ASC – 3
+1.Aux Tx Feeder
+2.2
+0
+81
+Ø
+Ø
+2.ASC 9L Feeder
+2.2
+0
+48
+Ø
+Ø
+3.ASC 10L Feeder
+2.2
+0
+49
+Ø
+Ø
+4.ASC 11L Feeder
+2.2
+0
+68
+Ø
+Ø
+5.Incomer Primary Sub Switchboard A1
+2.2
+0
+32
+Ø
+Ø
+6.ASC 12L Feeder
+2.2
+0
+27
+Ø
+Ø
+8.Bus Section
+2.2
+0
+35
+Ø
+Ø
+9.ASC 9W Feeder
+2.2
+0
+40
+Ø
+Ø
+10.Incomer from Substation ASC 2
+2.2
+0
+19
+Ø
+Ø
+11.ASC 10W Feeder
+2.2
+0
+52
+Ø
+Ø
+12.ASC 11W Feeder
+2.2
+0
+37
+Ø
+Ø
+13.ASC 12W Feeder
+2.2
+0
+50
+Ø
+Ø
+14.Kalmar Fast Charge
+2.2
+0
+80
+Ø
+Ø
+Switchboard A1
+3.Incomer
+2.2
+0
+81
+0.81
+355 
+4.Feeder
+2.2
+0
+67
+Ø
+43 
+5.Transformer
+7.03
+0
+119
+Ø
+56 
+7.Coupler BB1
+3.57
+0
+93
+Ø
+Ø
+8.ASC -09
+0
+0
+42
+Ø
+115 
+9.QC -14
+0
+0
+31
+Ø
+Ø
+10.S/C Charger - Future
+Ø
+0
+33
+Ø
+Ø
+11.Berth 7 Ring - Future
+2.2
+0
+13
+Ø
+Ø
+Switchboard A2
+2.Coupler BB2
+0
+0
+74
+Ø
+Ø
+3.Transformer
+0
+0
+66
+Ø
+Ø
+4.Incomer
+X
+0
+42
+Ø
+Ø
+5.Substation 37
+0
+0
+47
+Ø
+Ø
+6.ASC 10
+0
+0
+18
+Ø
+Ø
+7.QC.13
+0
+49
+22
+Ø
+Ø
+8.RMGC-4
+0
+0
+9
+Ø
+Ø
+9.Berth 7 Ring
+0
+0
+10
+Ø
+Ø
+Ø- Data is not available since data logging began in August 2025. 
+X- Data not updating to run the algorithm.
+Charging Motor:
+The charging motor is used to automatically charge the closing spring, which stores the mechanical energy needed to close the breaker contacts. Mechanical wear of motor is estimated based on the number of operations of the circuit breaker, and wear can increase if the auxiliary voltage is unstable. Wear can impact if the operating mechanism has an issue. As per the product manual, the standard spring charging time is ≤ 7 seconds, and any deviation may indicate potential mechanical or electrical faults.
+The charging time is within the limit, indicating that the MVCB is in normal health.
+Mechanical wear 
+Mechanical wear in MVCBs refers to the physical degradation of moving components within the breaker mechanism due to repeated operations, environmental exposure, and aging. Operational performance shall be impacted based on the number of operations performed & also by high intense fault. 
+The Mechanical Wear is very low in comparison with the age, indicating that the MVCB is in normal health. 
+Cumulative fault current [I2kA] 
+Cumulative fault current refers to the total amount of fault current that has passed through a circuit breaker and same recorded through the protection device over its operational life. It is a key parameter used to assess the electrical and thermal stress experienced by the breaker contacts. 
+The cumulative fault current was recorded at 528 A maximum in 9. QC -14 (installed in Switchboard A) is minimal compared to the breakers age, indicating that the MVCB is in normal health.
+Recommendations 
+• “X” represents data not updating to run the algorithm. The spring charging motor data flow stopped in the above mentioned the MVCB’s. Recommended to verify the operational health status of spring charging motor and wiring, and configuration in the SEPAM relay to ensure the data reception in EAA during the next maintenance. 
+• The SEPAM protection relays in ASC-2 and ASC-3 substations were disconnected in March 2024. It is recommended to reconnect them to enable detailed analysis and predictive the asset health. 
+DRY TRANSFORMERS
+Dry Transformers
+8 Dry transformers are connected to EAA cloud platform.
+Health Matrix
+The following criticality matrix summarises the connected dry transformers’ health computed by the platform, and the criticality as evaluated by our power network experts:
+Try to avoid the blue colour in screen shot. Paste the screenshot on a simple Ctrl V, don’t resize
+The health of the assets is the following:
+2 dry transformers are in good health at high criticality.
+3 dry transformers are in ok health at high criticality.
+2 dry transformers are in medium health at high criticality.
+1 dry transformer is in poor health at high criticality.
+Key findings
+Add if availble
+Asset Analysis
+Partial Health Index 
+The health index of the dry transformers is given in the below table.
+Building
+Location
+Transformer
+Health Index
+Health Status
+M2 Building
+Substation – 22
+Dry Transformer T22A
+1
+Good
+Dry Transformer T22B
+1
+Good
+S Building Roof
+Substation – 14
+Dry Transformer TX-14A
+3
+Medium
+Dry Transformer TX-14B 
+3
+Medium
+Substation – 21
+Dry Transformer TX-21A
+1
+Good
+Dry Transformer TX-21B
+1
+Good
+U3 Building
+HV Sub 20
+Dry Transformer TX20A
+2
+Ok
+Dry Transformer TX20B
+2
+Ok
+ Index is medium for Dry Transformer  TX14A & TX14B
+Partial Health index 
+For details on the recommendation on each health index please refer to Appendix- 3.1
+The health rating 3 indicates that.
+The health of the equipment is worrying.
+There are tangible signs of degradation.
+Wear or  is approaching the critical limit.
+Maintenance action should be planned.
+Analytics
+The following table summarises the various analytics computed on dry transformer.
+Building
+Location
+Dry Transformer
+Load Factor (%)
+Magnetization Number- Delta
+ Ageing %
+Average
+Maximum
+M2 Building
+Substation – 22
+Dry Transformer T22A
+6
+16
+1
+8.3%
+Dry Transformer T22B
+6
+13
+1
+5.8%
+S Building Roof
+Substation – 14
+Dry Transformer TX-14A
+13
+36
+0
+93.1%
+Dry Transformer TX-14B
+11
+20
+0
+93.1%
+Substation – 21
+Dry Transformer TX-21A
+17
+36
+1
+30.0%
+Dry Transformer TX-21B
+19
+41
+2
+30.0%
+U3 Building
+HV Sub 20
+Dry Transformer TX20A
+11
+27
+0
+59.1%
+Dry Transformer TX20B
+15
+24
+0
+59.1%
+ Note: Magnetisation delta we need to add, instead of magnetisation number- compare with the MVCB opn no.
+Remove ageing from table, but give info if ageing is above 90.
+Refer Section 2.4.2.4 for reco on magnetisation count
+No major changes were observed in the load factor nor the magnetization during the monitoring period. 
+The load factor of the transformer is far away from its maximum limit.
+The  index for Dry Transformers TX14A and TX14B is medium, measured at 93%.
+Winding temperature
+The winding temperature information is collected via a thermal relay; the minimum, average and maximum recording are captured as follows.
+Building
+Location
+Dry Transformer
+Thermal Class (°C)
+Max. Winding Temperature (°C)
+Phase A
+Phase B
+Phase C
+M2 Building
+Substation – 22
+Dry Transformer T22A
+155 (F)
+58
+62
+59
+Dry Transformer T22B
+155 (F)
+59
+62
+59
+S Building Roof
+Substation – 14
+Dry Transformer TX-14A
+155 (F)
+81
+91
+81
+Dry Transformer TX-14B 
+155 (F)
+52
+56
+49
+Substation – 21
+Dry Transformer TX-21A
+155 (F)
+66
+70
+65
+Dry Transformer TX-21B
+155 (F)
+65
+71
+65
+U3 Building
+HV Sub 20
+Dry Transformer TX20A
+155 (F)
+61
+61
+65
+Dry Transformer TX20B
+155 (F)
+56
+60
+57
+Concerning the transformer winding temperature monitoring, maximum values are recorded below the normal recommended values and thus there is no major issue.
+Thermal Monitoring – Dry Transformer 
+The following table summarises the temperature recordings of the TH110 sensor installed in the various connection points.
+Building
+Location
+Asset
+Connection points
+Warning / Alarm Threshold(°C)
+Maximum Temperature (°C)
+Phase A
+Phase B
+Phase C
+Neutral
+M2 Building
+Substation - 22
+Dry Transformer T22A
+MV Up
+55/65
+38.9
+39.5
+38.8
+-
+MV Down
+55/65
+37.4
+37.3
+36.9
+-
+Link
+55/65
+38.9
+39.2
+37.9
+-
+LV
+70/90
+44.8
+46.5
+44.8
+50
+Dry Transformer T22B
+MV Up
+55/65
+38.9
+39.5
+39.2
+-
+MV Down
+55/65
+37.3
+37.7
+37.4
+-
+Link
+55/65
+38.3
+39.2
+38.7
+-
+LV
+70/90
+42.9
+44.6
+43.6
+48.1
+S Building Roof
+Substation - 14
+Dry Transformer TX-14A
+MV Up
+55/65
+38.7
+40.5
+38.9
+-
+MV Down
+55/65
+37.2
+38.4
+36.9
+-
+Link
+55/65
+41.9
+47.2
+41.2
+-
+LV
+70/90
+34.9
+38
+38.3
+37.2
+Dry Transformer TX-14B
+MV Up
+55/65
+25.8
+22
+21
+-
+MV Down
+55/65
+24.2
+25.1
+25.1
+-
+Link
+55/65
+25.6
+26.8
+26.3
+-
+LV
+70/90
+37.2
+35.9
+34.7
+32.8
+Substation - 21
+Dry Transformer T21A
+MV Up
+55/65
+34.7
+34.8
+34.7
+-
+MV Down
+55/65
+34.1
+34.2
+34.5
+-
+Link
+55/65
+36.5
+37.3
+35.8
+-
+LV
+70/90
+36.4
+36.9
+37.7
+38
+Dry Transformer T21B
+MV Up
+55/65
+35.1
+35.5
+34.8
+-
+MV Down
+55/65
+34.8
+34.5
+34.4
+-
+Link
+55/65
+36.8
+37
+35.8
+-
+LV
+70/90
+38.9
+39.5
+38.8
+37.7
+U3 Building
+HV Sub 20
+Dry Transformer TX20A
+MV Up
+55/65
+37.2
+38.5
+37.6
+-
+MV Down
+55/65
+35.5
+35.8
+35.1
+-
+Link
+55/65
+40.1
+41.2
+39.6
+-
+LV
+70/90
+47.6
+49.8
+45.2
+52.1
+Dry Transformer TX20B
+MV Up
+55/65
+26.6
+26.6
+26.1
+-
+MV Down
+55/65
+24.9
+26.5
+26
+-
+Link
+55/65
+28.9
+30.4
+30.2
+-
+LV
+70/90
+34.9
+38.1
+37.6
+39.9
+Concerning the transformer thermal monitoring, maximum temperature values are recorded below the normal recommended values, and thus there is no major issue in the connections.
+OIL TRANSFORMERS
+Oil Transformer
+Three Oil transformers are connected to EAA cloud platform via ETE.
+Oil Transformer Health Overview
+Parameter
+Standard Limits
+Reference
+Hot spot temperature (°C)
+Normal <65, Warning 65 to 95, Alarm >95
+As per manufacture guideline
+Degree of Polymerization
+1200 to < 200 
+IEEE Std C57.140-2006
+DP value for 1200 for upgraded paper.DP value 900 for normal paper as per manufacture guideline acceptable limit is 900 to 200
+Health Overview
+Location
+Asset Name
+Maximum Hotspot Temperature °C
+Maximum Water Content in Paper
+Degree of Polymerization Estimate
+Life Left in Years
+Minimum breakdown Voltage %
+Name Plate Age in Years
+Transformer Compounds
+Primary PS01 33KV TX1
+54
+0.5%
+865
+50
+98
+12
+ Primary PS01 33kV TX2
+58.1
+0.5%
+753
+39
+98
+12
+XPS02 TX3
+49.7
+0.5%
+874
+50
+98
+10
+DP and life of insulation:
+The insulation used in transformers is cellulose based, made up of polymer chains. The average number of glucose rings which make up the cellulose molecules is known as the degree of polymerization (DP).
+For a new transformer, the DP of the insulation paper considered to be typically around 900. Over its life, the paper ages decreasing the DP. At the end of its life, it is usually around 200. This is the recommended DP for the end of life based on the paper losing 75-80% of its tensile strength. This point is regarded as the end-of-life criterion for the insulation, and it is recommended that the transformer is retired. Therefore, the life expectancy of the transformer is directly linked to the life of the insulation.
+ Knowing this start and endpoint for the DP of the paper, a life estimation can be made. However, this would require knowing the rate of aging of the insulation paper.
+The DP values of all three Transformers are within the limit.
+Hot spot temperature
+Period of hot spot temperature above 80°C place the transformer at risk of moisture droplets and bubbling, plus accelerated aging. High hot spot temperature can be caused by excessive load, extreme ambient conditions, or poor cooling system performance. 
+The maximum Hot spot temperature is within the limit for the above transformers. 
+Asset Analysis
+Dissolved Gas Analyzer values (DGA)
+The following table summarizes the DGA values recorded during the monitoring period. However, it is observed that the DGA report is of Feb 2025. 
+Gas (ppm) & Oil Quality
+Standard Reference
+Threshold Limit
+Present Status
+DGA-Offline PS01 33KV TX1
+DGA-Offline     PS01 33KV TX2
+DGA-Offline  
+XPS02 TX3
+H2- Hydrogen
+IEEE Reference C57.104
+100 ppm
+4
+3
+0
+CO-Carbon monoxide
+350 ppm/500 max
+308
+237
+31
+CO2 Carbon Dioxide
+2500 ppm
+904
+924
+570
+CH4-Methane
+120 ppm/150 Max
+4
+4
+1
+CH2H4-Ethylene
+50 ppm/ 60 Max
+1
+2
+0
+C2H6-Ethane
+65 ppm/150Max
+0
+1
+0
+C2H2-Acetylene
+1 ppm/15 Max
+0
+0
+0
+Moisture
+BS EN 60422:2024 (Good condition).
+ 30 mg/kg Max
+3
+7
+6
+Acidity
+0.15 mg KOH/g Max
+0.01
+0.01
+0.03
+Dielectric BDV
+> 40 kV Mi
+82
+79
+56
+2FAL
+NA
+Refer below recommendation
+Observation: 
+Gas concentrations are within the limit. 2FAL Value was not considered for testing in the last offline DGA report. 
+Recommendation
+Include the 2FAL Furan’s test in the next oil sampling offline DGA report and provide us to upload it to get ETE computed insulation aging/life left data accuracy.
+Water Activity/Moisture
+The following table summarizes the standard limit of water activity and moisture.
+Parameter
+Standard Limits
+Reference
+Water Activity Limit (%)
+Normal <0.15, Warning 0.15 to 0.3, Alarm >0.3
+Threshold Limits as per manufacture guideline
+Water content in Oil (ppm)
+≤ 35 ppm
+IEEE Std C57.106
+Water content in Paper (%)
+Normal <2, Warning 2 to 4, Alarm >4.5
+IEEE Std  C57.106
+Location
+Asset Name
+Top Water Activity (aw)
+Bottom Water Activity (aw)
+Water Content in Oil (PPM)
+Water Content in Paper (PPM)
+Avg
+Max
+Avg
+Max
+Avg
+Max
+Avg
+Max
+Transformer Compounds
+Primary PS01 33KV TX1
+0.01
+0.11
+0.02
+0.21
+1.08
+4.1
+0.87
+2.12
+Primary PS01 33kV TX2
+0.02
+0.04
+0.04
+0.11
+2.48
+4.8
+0.58
+0.79
+XPS02 TX3
+0.004
+0.02
+0.009
+0.05
+0.40
+1.4
+0.55
+0.7
+Primary PS01 33KV TX1, Primary PS01 33kV TX2 & XPS02 TX3 top and bottom water activity is within limits.
+Water activity 
+Water activity is the amount of water in the oil relative to the total amount of water it can hold. When the oil fully saturated with water, the any additional moisture added to the oil will form free water which will sink to the bottom of the transformer. At equilibrium, water activity equates to relative humidity of water in oil.
+Water activity is within the limit.
+Water Content in Oil (WCO) 
+Primary PS01 33KV TX1, Primary PS01 33kV TX2 & XPS02 TX3 water content of oil is within limits.
+Water Content in Paper (WCP) observation: 
+WCP is estimated over time using diffusion model, which considers moisture mass flow in the model.
+Primary PS01 33KV TX1, Primary PS01 33kV TX2 & XPS02 TX3 water content of paper is within limits.
+Operating Risk Index: 
+Primary-TX1 Oil Transformer                 
+Transformer Primary PS01 33KV TX2
+Transformer XPS02 TX3
+The CO₂/CO ratio represents the proportion of carbon oxide gases and serves as an indicator of the risk of accelerated cellulose aging due to contact with hot metal.
+The Primary-TX1 Oil Transformer operating risk index is “D” due to the ratio of CO2/CO is 2.94. This indicates a poor condition/ concern. 
+The ratio of carbon dioxide and carbon mono-oxide (CO2/CO) for a transformer with a healthy cellulose insulation system should be between 3 and 10 [reference-IEC 60599 Ed.3], If results of the dissolved gas analysis (DGA) of oil from transformers in service give the ratio value of CO2/CO less than 3, it means that the cellulose insulation is degrading rapidly.
+Recommendation
+We recommend conducting a new DGA that includes the Furans (2-FAL) test. This will provide a next data point for gas evolution over a ±6-month period and allow for a more accurate assessment of paper insulation health (DP), especially considering the transformer has been in operation for 12 years.
+Load factor and Magnetization count
+The following table summarizes the various analytics computed on oil transformer.
+Transformers
+Load Factor (%)
+Magnetization Count
+Average
+Maximum
+TR-1
+3
+13
+41
+TR-2
+2
+11
+33
+Below graph shows the loading of both transformers. The load factor of the transformer is far away from its maximum limit. The ageing of the transformer is low in accordance with the normal ageing.  
+Below graph shows the magnetization count of both transformers.
+Both transformers recorded more than 25 magnetization events in the past year, exceeding the annual limit of 24. Excessive magnetization cycles accelerate transformer ageing and increase inrush currents, breaker wear, and unnecessary protection operations (even with inrush restraint enabled).
+The main reason for the increased magnetization count is the frequent manual switching OFF of transformers due to consistently low facility load.
+Recommendation
+Avoid unnecessary switching OFF of transformers. Operate both units with shared (mutual) load to reduce energization frequency and prevent avoidable magnetization cycles.
+LOW VOLTAGE CIRCUIT BREAKERS
+LV Circuit Breakers
+Five LV Panels and 21 LV Circuit Breakers are connected to EAA cloud platform.
+Match numbers always
+Health Matrices
+The following Health Matrices summarize connected LV Circuit Breaker & LV panel health computed by the platform and the criticality as evaluated by our power network experts:
+The health of the assets is the following:
+22 LV circuit breakers are in good health at medium criticality.
+5 LV Panels are in good health at medium criticality.
+ If u can have a look at your screen shot, u can avoid the  blue line  around asset type
+Asset Analysis
+ Partial Health Index
+The following table summarises the partial health status of the assets. 
+ Table headers. 
+all words start with capital
+LV Panel
+LV Circuit Breaker
+Contact Wear
+Mechanical Wear
+Corrosion Ageing
+Trip Unit Corrosion Ageing
+Trip Unit Thermal Ageing
+Health Status
+DC 1027
+A1- Interconnector to LV Swbd DC 1028
+1
+1
+1
+1
+1
+Good
+B5 - Transformer T18 Incoming supply
+1
+1
+1
+1
+1
+Good
+C1-Future PFC
+NA
+1
+1
+1
+1
+Good
+C2-Future Module 2 Chiller 4
+NA
+1
+1
+1
+1
+Good
+D1-Chiller 21/01 (Standby)
+NA
+1
+1
+1
+1
+Good
+D2-DC 1063 Generator Switchboard SB-Gen
+NA
+NA
+1
+1
+1
+Good
+E1-Spare
+NA
+1
+1
+1
+1
+Good
+DC 1028
+B1-Future PFC
+NA
+1
+1
+1
+1
+Good
+C1-Chiller 21/02 (Duty)
+NA
+1
+1
+1
+1
+Good
+E6 - Transformer T19 Incoming supply
+NA
+1
+1
+1
+1
+Good
+DC-1029
+C1-Chiller 21/03 (Duty)
+NA
+1
+1
+1
+1
+Good
+E1-UPS_Supply_to_DC1070
+NA
+1
+1
+1
+1
+Good
+F5- Interconnector to LV Swbd DC 1028
+1
+1
+1
+1
+1
+Good
+F7 - Transformer T20 Incoming supply
+1
+1
+1
+1
+1
+Good
+DC-1063
+PM- Mains_Incoming_Supply_1
+NA
+NA
+1
+1
+1
+Good
+PM- Mains_Incoming_Supply_2
+NA
+NA
+1
+1
+1
+Good
+PM- Temp_Generator_Supply
+NA
+NA
+1
+1
+1
+Good
+NA-No data available to compute this partial health index. Why data is not available- add, if needed, use NA with start or different symbol
+For details on the recommendations on each Health Index please refer to Appendix- 3.1 
+The health rating 1 indicates that.
+The equipment is in a good health state., 
+No abnormal behaviour was detected.
+Wear and Ageing are far from any critical level.
+Analytics
+The following table summarizes the various analytics computed on Low Voltage Circuit Breakers.
+LV Panel
+LV Circuit Breaker
+CB Operation number (Δ)
+Total CB Operation
+Mechanical Wear (%)
+Electrical Wear (%)
+Trip Unit Battery level %
+Maximum Load Factor  % 
+DC 1027
+A1- Interconnector to LV Swbd DC 1028
+0
+19
+0.19%
+0.14
+NA
+14
+B5 - Transformer T18 Incoming supply
+0
+68
+0.68%
+0.66
+NA
+16
+C1-Future PFC
+0
+2
+0.02%
+NA
+0
+0
+C2-Future Module 2 Chiller 4
+0
+1
+0.01%
+NA
+0
+0
+D1-Chiller 21/01 (Standby)
+0
+3
+0.03%
+NA
+0
+39
+D2-DC 1063 Generator Switchboard SB-Gen
+0
+1
+0.01%
+NA
+0
+35
+E1-Spare
+0
+1
+0.01%
+NA
+0
+0
+DC 1028
+B1-Future PFC
+0
+5
+0.05%
+NA
+0
+0
+C1-Chiller 21/02 (Duty)
+0
+3
+0.03%
+NA
+0
+32
+E6 - Transformer T19 Incoming supply
+0
+39
+0.39%
+0.36
+NA
+15
+DC-1029
+C1-Chiller 21/03 (Duty)
+0
+1
+0.01%
+NA
+0
+50
+E1-UPS_Supply_to_DC1070
+0
+1
+0.01%
+NA
+0
+0
+F5- Interconnector to LV Swbd DC 1028
+0
+29
+0.29%
+0.22
+NA
+0
+F7 - Transformer T20 Incoming supply
+0
+26
+0.26%
+0.24
+NA
+13
+DC-1063
+PM- Mains_Incoming_Supply_1
+NA
+NA
+NA
+NA
+NA
+10
+PM- Mains_Incoming_Supply_2
+NA
+NA
+NA
+NA
+NA
+6
+PM- Temp_Generator_Supply
+NA
+NA
+NA
+NA
+NA
+10
+NA-No data available 
+Number of operations
+The number of operations during the monitoring period is in accordance with normal Ageing and does not present any issues.
+No breaker operations were recorded during the monitoring period. In most installations, the need to maintain uninterrupted service means that circuit breakers are seldom operated. While too many operating cycles can accelerate device wear, long periods without operation can also lead to mechanical issues or malfunctions.
+Regular operation is required to maintain the normal performance level of each part involved in the opening and closing cycles.
+Recommendation
+In installations where circuit breakers are used in source changeover systems, it is advised to periodically operate the circuit breaker for the alternate source.
+Mechanical Wear
+The Mechanical Wear is very low in comparison with the age in all the LVCB’s, indicating that LVCB is in normal health for all the assets except Q2 Incoming_2 Genset. The mechanical wear algorithm could not be executed because the LVCB data is not updated to EAA.
+Recommendation 
+Verify the operational health status of Micrologic trip unit of Q2 Incoming_2 Genset. Also, connect an uninterrupted power source to the Micrologic Trip unit to ensure continuous data flow to EAA and maintain availability of historical logs for identifying the cause of tripping. Also, make sure that the available data is transferred to EcoStruxure Asset Advisor in the Generator ACB/Spare ACB, even if the LVCB’s are in the TEST position.
+Electrical Wear 
+The electrical wear percentage in LVCBs is calculated from cumulative short-circuit current and reflects stress on breaker contacts due to load, faults, high switching currents and environmental factors. 
+High electrical wear increases Ageing, leading to degraded performance and unpredictable risk. 
+Electrical Wear is not available for compact breakers due to trip unit limitations.
+Electrical wear specific data is not available for Q21_Distribution BB02 - Busway A Row 2, Q11_Distribution BB01 - Future Busway B, Q10_Distribution BB01 - Busway B Row 3 & Q2 Incoming_2 Genset. 
+Recommendation
+Verify and configure settings in the Micrologic trip unit and communication module to ensure the data reception in EAA and evaluate the health of the assets during the next scheduled maintenance activity.
+Trip Unit Battery Status
+The battery’s function is to maintain the trip indicator LED in the absence of the main voltage and the auxiliary power supplies. Even if all the power sources are lost, the history logs are maintained in the non-volatile memory of the trip units. These logs can be accessed to indicate the reason of the circuit breaker trip. The Micrologic trip unit 6.3E does not include an inbuilt battery. Therefore, data related to battery status is not applicable for the above assets.
+Recommendation 
+Replace the trip unit battery for following breakers or connect an uninterrupted power source to the Micrologic Trip unit installed in the LVCB’s and gateway to ensure historical logs for identifying the cause of tripping and the continuous data flow to EAA. Also, make sure that the available data is transferred to EcoStruxure Asset Advisor in the Generator ACB/Spare ACB, even if the LVCB is in the TEST position.
+Q4 Distribution BB01_To_ BB02 MBB: A continuous data flow with load current over a two-month period is required to initiate the algorithm. The asset has only been utilized three times during the monitoring period.
+In installations where circuit breakers are used in source changeover systems, it is advised to periodically operate the circuit breaker for the alternate source.
+C1-Chiller 21/03 (Duty)
+E1-UPS_Supply_to_DC1070
+ Ageing
+The  ageing of the LV breakers is as follows:
+Location
+Low Voltage Circuit breaker
+ Ageing (%)
+Corrosion Ageing (%)
+Corrosion Ageing Trip Unit (%)
+Thermal Ageing of Trip Unit (%)
+DC 1027
+A1- Interconnector to LV Swbd DC 1028
+36.1
+36.1
+13.2
+22.1
+B5 - Transformer T18 Incoming supply
+44.6
+35.7
+35.7
+44.6
+C1-Future PFC
+44.6
+35.7
+35.7
+44.6
+C2-Future Module 2 Chiller 4
+44.6
+35.7
+35.7
+44.6
+D1-Chiller 21/01 (Standby)
+44.6
+35.7
+35.7
+44.6
+D2-DC 1063 Generator Switchboard SB-Gen
+44.6
+35.7
+35.7
+44.6
+E1-Spare
+44.6
+35.7
+35.7
+44.6
+DC 1028
+B1-Future PFC
+44.6
+35.7
+35.7
+44.6
+C1-Chiller 21/02 (Duty)
+44.6
+35.7
+35.7
+44.6
+E6 - Transformer T19 Incoming supply
+23.1
+18.5
+18.5
+23.1
+DC-1029
+C1-Chiller 21/03 (Duty)
+23.1
+18.5
+18.5
+23.1
+E1-UPS_Supply_to_DC1070
+45
+36.1
+36.1
+45
+F5- Interconnector to LV Swbd DC 1028
+45
+36.1
+36.1
+45
+F7 - Transformer T20 Incoming supply
+23.1
+18.5
+18.5
+23.1
+DC-1063
+PM- Mains_Incoming_Supply_1
+23.1
+18.5
+18.5
+23.1
+PM- Mains_Incoming_Supply_2
+23.1
+18.5
+18.5
+23.1
+PM- Temp_Generator_Supply
+23.1
+18.5
+18.5
+23.1
+The Ageing is consistent across the assessed breakers The Ageing is computed based on the environmental conditions, the commissioning date, and its nominal lifetime as per the manufacturer. 
+Note: To execute the new GAF (global Ageing framework) algorithm, we require the maintenance report and breaker assembly details.
+Thermal Monitoring – LV panels
+The following table summarizes the temperature recordings of the TH110 sensors installed at the various connection points.
+LV Panel
+Asset
+Sensor Position
+Warning / Alarm Threshold
+Maximum Temperature (°C)
+Phase A
+Phase B
+Phase C
+DC-1027
+Main Busbar Split B-C
+Busbar
+70/90
+29.7
+30.4
+30.4
+Main Busbar Split E-F
+Busbar
+70/90
+29.9
+30.4
+30.4
+Section_C_Busbar
+Busbar
+70/90
+29.3
+29.4
+28.9
+Section_D_Busbar
+Busbar
+70/90
+29.9
+30.2
+30.2
+DC-1028
+E6- Incomer Upstream
+upstream
+70/90
+27.6
+27.8
+Ø
+Main Busbar Split B-C
+Busbar
+70/90
+31.4
+32
+31.9
+Main Busbar Split C-D
+Busbar
+70/90
+31.4
+32
+31.9
+Main Busbar Split D-E
+Busbar
+70/90
+31.4
+32
+31.7
+Section_B_Busbar
+Busbar
+70/90
+31.6
+31.9
+31.9
+Section_C_Busbar
+Busbar
+70/90
+31
+30.8
+30.8
+DC-1029
+F7- Incomer Upstream
+upstream
+70/90
+26.8
+27.1
+26.8
+Main Busbar Spilt B-C
+Busbar
+70/90
+30.4
+31
+30.7
+Main Busbar Spilt C-D
+Busbar
+70/90
+30.2
+31
+30.7
+Main Busbar Split D-E
+Busbar
+70/90
+30
+30.8
+30.7
+Section_C_Busbar
+Busbar
+70/90
+30.2
+31
+30.7
+Section_D_Busbar
+Busbar
+70/90
+29.9
+29.7
+29.4
+DC-1063
+Busbar Riser E-F
+Busbar
+70/90
+21.6
+21.6
+21.8
+Main Busbar Spilt C-D
+Busbar
+70/90
+21.8
+21.8
+22
+Main Busbar Spilt F-G
+Busbar
+70/90
+21.2
+21.2
+21
+Main supply _Inocming Upstream
+upstream
+70/90
+22.7
+23.1
+22.9
+DC-1070
+Main Busbar Split A-B
+Busbar
+70/90
+26.5
+27
+26.3
+Main Busbar Split B-C
+Busbar
+70/90
+24.7
+25.6
+25.4
+Section_B_Busbar
+Busbar
+70/90
+27
+28.1
+27.3
+Section_C_Busbar
+Busbar
+70/90
+23.5
+23.5
+23.3
+UPS_Supply_Upstream
+upstream
+70/90
+26
+25.6
+25.4
+As per the temperature readings all the LV connections are in good condition. The average temperature discrepancy does not cross the threshold temperature of 15°C.
+Recommendations
+Please verify the DC-1028 LV Panel (E6) – Incomer Upstream Phase C sensor (Ø), as there is currently no temperature sensor data available.
+NA, (Ø), -, 0—need notes/ explanations
+ Heat  Tag  Recommendation – copied from Capgemini Hinjewadi Ph 1.
+Observation 
+DG Isolator Panel Incomer2 circuit breaker: The temperature difference between the phases exceed 20°C in both upstream and downstream connection points. Phase A temperature is significantly higher than Phases B and C, indicating a connection quality issue, most likely due to loose or deteriorated terminations.
+All other connected low-voltage (LV) connection points are operating within acceptable temperature thresholds, confirming that their terminations appear to be intact and healthy.
+Recommendation
+At DG Isolator Panel INCOMER-2 Upstream/downstream connections :
+Verify and Tighten Connection Points
+Inspect and verify the tightness of the DG Isolator Panel – Incomer 2 upstream and downstream connection points.
+Tighten connections strictly as per the manufacturer’s torque specifications.
+Check for signs of thermal stress such as discolouration, carbon deposits, or deformation.
+Conduct a thermal scan after maintenance to confirm temperature normalisation.
+Upgrade the existing low-voltage circuit breaker (LVCB) Micrologic units to Micrologic 6.0P or 6.0X and integrate them with the Electrical Assets Advisor (EAA) system.This upgrade will provide:
+Continuous health monitoring of LVCBs
+ and partial health index assessment
+Improved reliability and predictive maintenance insights
+Note: Schneider Electric has already submitted a proposal to the Capgemini team for further consideration.
+Electrical Fire Risk Prevention (EFRP)
+ Although TH110 sensors are installed for thermal monitoring of connection points, it is recommended to enhance fire risk prevention by installing HeatTag devices in the LV panel columns.
+HeatTag enables:
+Early detection of cable overheating
+Monitoring of gases and microparticles emitted from cable insulation
+Identification of pre-failure cable conditions that are not detectable with temperature sensors alone
+By combining:
+Current measurements
+Cable overheating detection (via HeatTag)
+Connection temperature monitoring (via TH110).
+The EAA platform generates a comprehensive Electrical Fire Risk Index, significantly improving early detection and fire prevention capability.
+Provide heat tag indicators tables for AQI and heat tag alarm level in single table and heat tag ambient temperature and humidity as separately.
+Provide recommendation according to it 
+Heat tag level
+Location
+Asset Name
+Heat Tag Level
+2
+Heat tag level is showing 2 which represents there is representing heat tag cable overheating. 
+Location
+Asset Name
+Heat Tag Air Quality Index
+Minimum
+Maximum
+Limit
+0
+9
+10
+Heat tag Air quality Index is reached 10 represents there is immediate attention is needed.
+Location
+Asset Name
+Heat Tag Ambient Temperature °C
+Minimum
+Average
+Maximum
+Limit
+40
+Heat tag Ambient temperature is reached to 40 °C which is due to environment conditions inside the feeder
+For more details regarding EFRP Index dashboard view ref, please refer to Appendix- 3.2
+NETWORK ANALYSIS
+Electrical Health Analysis 
+Key Findings
+Findings Related to Power factor Improvement/Harmonics/Voltage issues
+Event
+The current harmonics elevated in the following locations.
+Substation 21 - 01 Incomer 1 and 06 Incomer 2
+HV Sub 20 -1.Feed from GS21 (Sub 22) & 6.Feed from CB51 (Sub 05)
+Cause
+Potentially nonlinear loads in the network like chiller, compressor motor feeders (etc. controlled by VSD’s).
+Impact
+Reduced efficiency, system instability.
+Recommendation
+Conduct harmonic study to identify solutions and install harmonic filters at the incomers to mitigate harmonics 
+MV Electrical Network
+Voltage 
+The following tables summarize the allowable voltage limits and frequency limits based on UK Electrical Safety, Quality and Continuity Regulations (ESQCR).
+Nominal Voltage
+Minimum (V)
+UK ESQCR (-6%)
+Maximum (V)
+UK ESQCR (+10%)
+11000 V
+10340 V
+12100 V
+ Remove frequency-, avoid 0 values in voltage
+Frequency be aware of the DG feeders- for grid -frequency can be neglected
+The following table summarises the voltage recordings in the incomer circuit breakers. 
+Building
+Location
+MV Circuit Breaker
+Phase
+Minimum Voltage (V)
+Average Voltage (V)
+Maximum Voltage (V)
+Building-42
+Substation-19
+4. CB 19/1 Incomer-1
+A-B
+10865
+11196
+11483
+B-C
+10942
+11277
+11582
+C-A
+10940
+11252
+11526
+6. CB 19/2 Incomer-2
+A-B
+10764
+11161
+11487
+B-C
+10958
+11301
+11586
+C-A
+10754
+11215
+11542
+01-Incomer 2-PM
+A-B
+10951
+11276
+11573
+B-C
+11019
+11353
+11673
+C-A
+10967
+11326
+11633
+All MV incomer voltages across Building‑42, M2 Building, S‑Building Roof, and U3 Building comply with UK ESQCR voltage limits (10.34 kV to 12.1 kV). The site shows stable voltage performance with no evidence of undervoltage or overvoltage events. 
+Frequency remained fully compliant, with all values falling within the ESQCR 49.5–50.5 Hz band. 
+Network Analysis
+The following table summarises the allowable total harmonic voltage distortion (THDv) and total harmonic current distortion (THDi) level relevant to a voltage level of 11kV based on ENA G5/5.
+Voltage Harmonics THDV (%)
+Reference
+EREC G5/5 states 4.5% THDv limit at 11kV
+EREC G5/5
+Unbalance  remove, if u are not using
+The below table shows the network analysis of MV breakers incomer.
+Building
+Location
+MV Circuit Breaker
+Current (A)
+Max.
+Power (kW) Max
+Power Factor @peak load
+Voltage Harmonics VTHD % @ peak load
+Current Harmonics
+ITHD % @ peak load
+Building-42
+Substation-19
+4. CB 19/1 Incomer-1
+121
+2243
+0.96 lag
+3.1
+8
+6. CB 19/2 Incomer-2
+139
+2656
+0.97 lag
+2.7
+4.7
+M2 Building
+Substation-22
+VC6 - P8 Incoming 1
+153
+2924
+0.98 lag
+NA
+NA
+VC6 - P8 Incoming 2
+39
+686
+0.93 lag
+NA
+NA
+S-Building roof
+Substation-21
+01-Incomer 1-PM
+113
+2066
+0.93 lag
+3.7
+28.7
+06-Incomer 2-PM
+28
+511
+0.92 lag
+2.3
+39.1
+U3 Building
+HV Sub 20
+1.Feed from GS21 (Sub 22)
+44
+647
+0.99 lag
+2.3
+34.8
+6.Feed from CB51 (Sub 05)
+130
+2449
+0.98 lag
+3.4
+15.9
+NA- Not available data due to connected device limitations.
+Observations
+Voltage Harmonics 
+Across all measured incomers, Voltage harmonics % values range from 2.3% to 3.7%.
+Current Harmonics 
+Observed Current harmonics values vary widely, from 4.7% up to 39.1%.
+Elevated current harmonics cause:
+Overheating of transformers
+Nuisance tripping
+Reduced equipment lifespan.
+Power factor
+All MV breaker incomers show a lagging power factor above 0.90, which is generally good for system operation.
+A PF above 0.90 lag indicates: 
+Efficient active power usage
+Lower reactive power demand
+Reduced electrical losses
+Improved voltage stability
+Recommendation
+Conduct a detailed harmonic study in line with ENA EREC G5/5 to determine the specific sources, dominant harmonic orders, and presence of any network resonance contributing to the elevated THDv. G5/5 requires assessment of individual orders.
+Substation 21 - 01 Incomer 1 and 06 Incomer 2
+HV Sub 20 -1.Feed from GS21 (Sub 22) & 6.Feed from CB51 (Sub 05)
+LV Electrical Network
+Voltage 
+The following table summarizes the allowable voltage limits and frequency limits based on UK Electrical Safety, Quality and Continuity Regulations (ESQCR).
+Nominal Voltage
+Minimum (V)
+UK ESQCR (-6%)
+Maximum (V)
+UK ESQCR (+10%)
+400 V
+376 V
+440 V
+Remove frequency
+Voltage
+Building
+Location
+LV Circuit Breaker
+Phase
+Minimum Voltage (V)
+Average Voltage (V)
+Maximum Voltage (V)
+Building-8
+Substation-11/Sub-11 Main LV Switchboard
+A3-TX Incomer
+A-B
+393
+407
+417
+B-C
+394
+409
+419
+C-A
+392
+406
+416
+E.MAINS INCOMER 20B
+A-B
+405
+413
+426
+B-C
+407
+417
+423
+C-A
+405
+414
+425
+All monitored assets operated within UK ESQCR voltage limits of 376–440 V throughout the assessment period. 
+Minimum recorded voltage: 392 V → safely above the statutory minimum. 
+Maximum recorded voltage: 432 V → within the allowable 440 V ceiling. 
+No occurrences of sustained undervoltage or overvoltage across any incomer or building. 
+Voltage variations across phases were consistent with normal LV network behaviour and did not indicate load imbalance or supply instability. 
+Frequency remained fully compliant, with all values falling within the ESQCR 49.5–50.5 Hz band. 
+No frequency excursions or anomalies suggesting supplyquality concerns were detected. 
+Overall asset performance indicates healthy electrical conditions, with no signs of equipment stress or deterioration attributable to supply quality.
+Network Analysis
+The following table summarises the allowable total harmonic voltage distortion (THDv) and total current harmonic distortion (THDi) level relevant to a voltage level of 400V based on ENA G5/5.
+Voltage Harmonics THDV (%)
+Reference
+5%
+EREC G5/5 states THDv% limits at PCC
+The below screenshot shows an excerpt from ENA G5/5, detailing the total harmonic voltage distortion limits for different voltage levels, the first row relating to 400V is relevant to the LVCBs.
+Building
+Location
+LV Circuit Breaker
+Current (A) Max.
+Power (kW) Max.
+Power Factor @peak load
+Voltage Harmonics VTHD % @peak load
+Current Harmonics ITHD % @ Peak load
+S-2 Building
+Substation - 5-21/Sub 5 LV panel
+C1 - MAIN INCOMER 1
+134
+80
+0.92
+5.8
+9.2
+D1 - MAIN INCOMER 2
+421
+263
+0.91
+8.6
+13.5
+U3 Building
+Sub 20 LV/Sub 20 LV panel
+A.MAINS INCOMER 20A
+649
+443
+0.96
+5.3
+18
+E.MAINS INCOMER 20B
+535
+340
+0.91
+5.4
+20.2
+ This table does not say max. current or current at peak load, harmonics at peak load etc. pl. specify as per your analysis
+Voltage Harmonics 
+The voltage harmonic distortion (THDv) has exceeded the limit of 5% on the highlighted feeders, indicating non-compliance at those points of common coupling.
+Current Harmonics 
+The current harmonic distortion (THDi) is significantly elevated on the same feeders, suggesting the presence of substantial nonlinear loads (VFDs, UPS, LED drivers, etc.) that are likely contributing to the elevated voltage harmonics. 
+Recommendation
+Conduct a detailed harmonic study in line with ENA EREC G5/5 to determine the specific sources, dominant harmonic orders, and presence of any network resonance contributing to the elevated THDv. G5/5 requires assessment of individual orders.
+Based on the study outcomes, install appropriately sized harmonic filters at the affected incomers (e.g., active harmonic filters or tuned passive filters) to reduce both voltage and current harmonic distortion and restore compliance. 
+Power Factor
+The measured power factor (PF) across all highlighted feeders ranges between 0.91 and 0.97, indicating acceptable range for healthy Power factor.
+ENVIRONMENT ANALYSIS
+Environmental Monitoring
+Ambient Temperature 
+Based on the standard the following value indicates the normal service conditions for the electrical assets installed.
+Asset Type
+Category
+Limits
+ Transformer
+(Ref - IEC60076-1 -Oil)
+(Ref - IEC60076-11 -Dry)
+Ambient Temperature (T)
+Maximum T <40°C at any time
+Monthly Average T<30°C 
+Relative Humidity (RH)
+Average RH <93% for 24 hours
+MV Circuit Breaker
+(Ref - IEC 62271-1)
+Ambient Temperature (T)
+Maximum T <40°C, Minimum T > -5°C
+Average T <35°C for mean time of 24 hours
+Relative Humidity (RH)
+Average RH <95% for 24 hours 
+Average RH <90% for 1 month 
+LV Circuit Breaker
+(Ref - IEC 61439-1)
+Ambient Temperature (T)
+Maximum T <40°C, Minimum T > -5°C
+Average T <35°C for mean time of 24 hours
+Relative Humidity (RH)
+Maximum 95 % at −5°C to +30 °C 
+Maximum 70 % at +35 °C & 57 % at +40 °C
+ Customise  this standard table as per assets at site
+Ambient temperatures of various locations are given below:
+Location
+Ambient Temperature °C
+Minimum
+Average
+Maximum
+East E3-MDB
+13
+25.81
+41.8
+South S3-MDB
+12.3
+23.76
+34.8
+The average ambient temperature at the site remains within IECspecified limits for normal operating conditions. However, in the East E3MDB location, the maximum ambient temperature reached 41.8°C in several recorded samples, which exceeds the IEC reference limit of 40°C.
+Recommendation
+Investigate the root cause of the elevated ambient temperature (41.8°C) in the East E3MDB location, including potential heatgenerating sources or restricted airflow. Consider installing a dedicated cooling system to maintain proper environmental control—specifically ambient temperature and relative humidity—in areas where natural ventilation is insufficient 
+Maintaining ambient temperature within IEC limits will help prevent equipment derating, reduce thermal ageing, and ensure reliable longterm operation.
+The following graph shows the evolution of the ambient temperature during the period of monitoring: 
+Please include the data panel of the graphs
+Ambient Humidity 
+The Ambient humidity of the monitored locations given below:
+Location
+Relative Humidity %
+Minimum
+Average
+Maximum
+East E3-MDB
+18.12 
+34.39
+52.16
+South S3-MDB
+20.19
+40.73
+63.09
+The average ambient humidity of the location is within the limit specified in the standards.
+The following graph shows the evolution of the ambient humidity during the monitoring period:
+Please include data panel in your graph
+Therefore, there is no issue and any risk of accelerated ageing linked to corrosion.
+Recommendation
+Install CL110 sensor at the West Side location to monitor environmental conditions and assess asset ageing. The  continuous temperature and humidity tracking from the sensor helps prevent deterioration from moisture and overheating. 
+Gateway Communication Status
+Globally the communication between the gateway installed on site and EAA was healthy.
+Following table represents the communication status of various gateways installed in the site. 
+S. No.
+Gateway
+Communication Status
+Remarks
+     1
+GSKBC – PME Gateway- add serial no/ gateway key ID
+Ok
+Delay in data publication
+Data delays are occurring due to CPU overloading on the PME system, resulting in delay data publication.
+The following assets have communication issues with the gateway and no data flow.
+B2-UPS_Supply_to_DC1082 
+F1- Interconnector to LV Swbd DC 1029
+A1- Interconnector to LV Swbd DC 1029 
+B1-Future PFC (DC-1029)
+E6 - Transformer T19 Incoming supply 
+The following Thermal monitoring points have communication issues with the gateway and no data flow.
+Section_D_Busbar Phase-C
+F7- Incomer Upstream Phase-C
+E6- Incomer Upstream Phase-C
+Recommendations
+Remove redundant tags from EDC mappings that are not required on the EAA end. This will ensure only essential data is extracted from the SQL database, reducing CPU usage and improving system efficiency.
+Appendix
+Health Index Interpretations
+Level
+Definition
+The equipment is in good health state.
+No abnormal behaviour has been detected.
+Wear and Ageing are far from any critical level.
+No action is required but the normal maintenance.
+The health of the equipment is correct.
+There are signs of ongoing not critical degradation.
+Wear or Ageing is getting significant while not critical.
+No immediate action is needed but the equipment should be specifically watched.
+The health of the equipment is worrying.
+There are tangible signs of degradation.
+Wear or Ageing is approaching the critical limit.
+Maintenance action should be planned.
+The equipment is faulty on one noncritical function.
+The wear or Ageing of the equipment has reached a critical level.
+The probability of failure is high above the normal acceptable level.
+Short term maintenance action is needed.
+The equipment is faulty and not able to fulfil its main mission.
+Potentially dangerous events may occur.
+Immediate intervention is required.
+Electrical Fire Prevention Matrix Interpretations
+The following table represents the EFP matrix.
+Monitoring level
+EFR Index
+N°
+EFR message
+Colour
+0
+0,1,2,3
+1
+Electrical Fire index is temporarily not available based on the monitoring level of your installation
+Grey
+1
+0
+2
+No electrical fire detected based on the monitoring level of your installation
+Orange
+1
+1
+3
+Low electrical fire detected based on the monitoring level of your installation. Action might be requited.
+Orange
+2,3
+0
+4
+No electrical fire detected based on the monitoring level of your installation
+Green
+2.3
+1
+5
+Low electrical fire detected based on the monitoring level of your installation
+Green
+1,2,3
+2
+6
+Medium electrical fire detected based on the monitoring level of your installation. Action is required. Please check your installation and/or contact your local service representative.
+Orange
+1,2,3
+3
+7
+Electrical fire detected is high, immediate action is required
+Red
+Asset Details
+3.3.1. MV Switchgear
+MV Circuit Breaker
+Commercial Reference
+Rated Current / Voltage / Short Circuit current
+Serial Number
+Commissioning date DD/MM/YYY
+Incomer HVA VCB 27
+EVOLIS 
+630A/12000/25000
+102359195
+01/02/2016
+S/S N°2 BLDG 162 VCB31
+EVOLIS 
+630A/12000/25000
+102360045
+01/02/2016
+S/S N°3 BLDG 124A VCB32
+EVOLIS 
+630A/12000/25000
+102360047
+01/02/2016
+T10 BLDG 156 VCB33
+EVOLIS 
+630A/12000/25000
+102359203
+01/02/2016
+T9 BLDG 156 VCB34
+EVOLIS 
+630A/12000/25000
+102360059
+01/02/2016
+S/S N°1 BLDG 53A VCB35
+EVOLIS 
+630A/12000/25000
+102360061
+01/02/2016
+S/S N°6 BLDG 164 VCB36
+EVOLIS 
+630A/12000/25000
+102360063
+01/02/2016
+Incomer HVB VCB40
+EVOLIS 
+630A/12000/25000
+102360051
+01/02/2016
+3.3.2. Dry Transformers
+Transformer name
+Rated Capacity kVA
+Primary / Secondary Voltage (volts)
+Primary/Secondary Current (Amps)
+Serial number
+Cooling Method
+Commissioning date DD/MM/YYYY
+Transformer -T18
+1600
+20000/400
+46.18/2309.4
+NA
+AN
+22-03-2022
+Transformer - T19
+1600
+20000/400
+46.18/2309.4
+NA
+AN
+22-03-2022
+Transformer – T20
+1600
+20000/400
+46.18/2309.4
+NA
+AN
+22-03-2022
+NA-Not available
+3.3.3. LV Circuit Breakers
+LV Panel
+LV Circuit Breaker
+Commercial Reference / Range
+Breaker Rating Amps
+Micrologic Trip unit type
+Breaker Serial number
+Commissioning dateDD/MM/YYYY
+DC 1027
+A1- Interconnector to LV Swbd DC 1028
+Masterpact
+1600
+Micrologic 6.0X
+NA
+30-06-2018
+B5 - Transformer T18 Incoming supply
+Masterpact
+2500
+Micrologic 6.0X
+NA
+30-06-2018
+C1-Future PFC
+Compact
+630
+Micrologic 5.0E
+NA
+30-06-2018
+C2-Future Module 2 Chiller 4
+Compact
+630
+Micrologic 5.0E
+NA
+30-06-2018
+D1-Chiller 21/01 (Standby)
+Compact
+630
+Micrologic 5.0E
+NA
+30-06-2018
+D2-DC 1063 Generator Switchboard SB-Gen
+Compact
+630
+Micrologic 5.0E
+NA
+30-06-2018
+E1-Spare
+Compact
+630
+Micrologic 5.0E
+NA
+30-06-2018
+F1- Interconnector to LV Swbd DC 1029
+Masterpact
+1600
+Micrologic 6.0X
+NA
+30-06-2018
+DC 1028
+A1- Interconnector to LV Swbd DC 1029
+Masterpact
+1600
+Micrologic 6.0X
+NA
+30-06-2018
+B1-Future PFC
+Compact
+630
+Micrologic 5.0E
+NA
+30-06-2018
+B2-UPS_Supply_to_DC1082
+Compact
+630
+Micrologic 5.0E
+NA
+30-06-2018
+C1-Chiller 21/02 (Duty)
+Compact
+630
+Micrologic 5.0E
+NA
+30-06-2018
+C2-DC 1063 Generator Switchboard SB-Gen
+Compact
+630
+Micrologic 5.0E
+NA
+30-06-2018
+D1-Spare
+Compact
+630
+Micrologic 5.0E
+NA
+30-06-2018
+E5- Interconnector to LV Swbd DC 1027
+Masterpact
+1600
+Micrologic 6.0X
+NA
+30-06-2018
+E6 - Transformer T19 Incoming supply
+Masterpact
+2500
+Micrologic 6.0X
+NA
+31-12-2021
+DC-1029
+A1- Interconnector to LV Swbd DC 1027
+Masterpact
+1600
+Micrologic 6.0X
+NA
+30-06-2018
+B1-Future PFC
+Compact
+630
+Micrologic 5.0E
+NA
+30-06-2018
+C1-Chiller 21/03 (Duty)
+Compact
+630
+Micrologic 5.0E
+NA
+30-06-2018
+E1-UPS_Supply_to_DC1070
+Compact
+1000
+Micrologic 5.0E
+NA
+30-06-2018
+F5- Interconnector to LV Swbd DC 1028
+Masterpact
+1600
+Micrologic 6.0X
+NA
+30-06-2018
+F7 - Transformer T20 Incoming supply
+Masterpact
+2500
+Micrologic 6.0X
+NA
+31-12-2021
+DC-1063
+PM- Mains_Incoming_Supply_1
+Masterpact
+2500
+Micrologic 6.0X
+NA
+31-12-2021
+PM- Mains_Incoming_Supply_2
+Masterpact
+2500
+Micrologic 6.0X
+NA
+31-12-2021
+PM- Temp_Generator_Supply
+Masterpact
+2500
+Micrologic 6.0X
+NA
+31-12-2021
+NA-Not available
+Analytics List
+More than 100 different variables are measured and computed through our platform to provide accurate and reliable condition monitoring. To run our algorithms, we monitor (among others) the parameters highlighted in blue.
+As result of these analytics, different calculations such as the Ageing profile, life expectancy and global health index are constantly computed for all monitored assets and reported in the health matrices shown above.
+Discrepancy is spelt wrong in the above image, edited the Image
+EAA Enhancement 
+Our EcoStruxure Asset Advisor offer also gives you the opportunity to improve your site monitoring with the solutions below:
+For more details regarding Digital Services offer please have a look at the link below:https://www.se.com/ww/en/work/services/digital-services/ For more details regarding Digital Services offer please have a look at the link below:https://www.se.com/ww/en/work/services/digital-services/ 
+For more details regarding Digital Services offer please have a look at the link below:
+https://www.se.com/ww/en/work/services/digital-services/ 
+For more details regarding Digital Services offer please have a look at the link below:
+https://www.se.com/ww/en/work/services/digital-services/ 
+List of Questions/ Clarifications
+Any maintenance activity carried out during the monitoring period?Any maintenance activity carried out during the monitoring period?
+Any maintenance activity carried out during the monitoring period?
+Any maintenance activity carried out during the monitoring period?
+Highlights of Maintenance Report
+Kindly share the Dry Transformer and LVCB Maintenance Reports for integration into the EcoStruxure Asset Advisor platform
+© 2026 Schneider Electric Industries, SAS
+Schneider Electric takes your feedback to heart. Please take a moment to answer our satisfaction surveyBy clicking hereSchneider Electric takes your feedback to heart. Please take a moment to answer our satisfaction surveyBy clicking herewww.se.comwww.se.comThis publication is the property of Schneider Electric and GSK Bernard Castle. Partial or complete reprints, translations or reproductions of this document require written consent from both parties.This publication is the property of Schneider Electric and GSK Bernard Castle. Partial or complete reprints, translations or reproductions of this document require written consent from both parties.
+Schneider Electric takes your feedback to heart. 
+Please take a moment to answer our satisfaction survey
+By clicking here
+Schneider Electric takes your feedback to heart. 
+Please take a moment to answer our satisfaction survey
+By clicking here
+www.se.com
+www.se.com
+This publication is the property of Schneider Electric and GSK Bernard Castle. Partial or complete reprints, translations or reproductions of this document require written consent from both parties.
+This publication is the property of Schneider Electric and GSK Bernard Castle. Partial or complete reprints, translations or reproductions of this document require written consent from both parties.
