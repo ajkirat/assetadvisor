@@ -3,32 +3,33 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>Service Configurator</title>
+<title>Service Configurator | Schneider Electric</title>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Segoe UI',system-ui,sans-serif;background:#f4f6f8;color:#1a2332;font-size:14px;line-height:1.5}
 
 /* Header */
-.app-header{background:#003c71;color:#fff;padding:14px 32px;display:flex;align-items:center;gap:16px;box-shadow:0 1px 4px rgba(0,0,0,.25)}
-.app-header .brand{font-size:18px;font-weight:700;letter-spacing:-.3px}
-.app-header .sub{font-size:12px;color:#aac3e0;margin-top:1px}
+.app-header{background:#1F2B37;color:#fff;padding:12px 32px;display:flex;align-items:center;gap:16px;box-shadow:0 2px 0 #3DCD58,0 3px 6px rgba(0,0,0,.3)}
+.app-header .brand{font-size:17px;font-weight:700;letter-spacing:-.2px}
+.app-header .sub{font-size:11px;color:#8FBFAA;margin-top:1px}
+.se-logo{flex-shrink:0}
 
 /* Stepper */
 .stepper-bar{background:#fff;border-bottom:1px solid #dde3ea;padding:0 32px}
-.stepper{display:flex;max-width:900px;margin:0 auto}
+.stepper{display:flex;max-width:none;margin:0}
 .step-item{display:flex;align-items:center;padding:14px 0;gap:10px;flex:1;cursor:default}
 .step-item:last-child{flex:0}
 .step-num{width:28px;height:28px;border-radius:50%;border:2px solid #c5cdd8;color:#8a96a3;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:.2s}
 .step-label{font-size:12px;font-weight:600;color:#8a96a3;white-space:nowrap;transition:.2s}
 .step-connector{flex:1;height:1px;background:#dde3ea;margin:0 12px}
-.step-item.active .step-num{border-color:#003c71;background:#003c71;color:#fff}
-.step-item.active .step-label{color:#003c71}
+.step-item.active .step-num{border-color:#3DCD58;background:#3DCD58;color:#fff}
+.step-item.active .step-label{color:#1B8432}
 .step-item.done .step-num{border-color:#2e7d32;background:#2e7d32;color:#fff}
 .step-item.done .step-label{color:#2e7d32}
 .step-connector.done{background:#2e7d32}
 
 /* Layout */
-.app-body{max-width:1100px;margin:0 auto;padding:24px 24px 80px}
+.app-body{padding:20px 28px 80px}
 
 /* Panel */
 .panel{display:none}
@@ -39,25 +40,35 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#f4f6f8;color:#1a233
 
 /* Toolbar */
 .toolbar{display:flex;gap:10px;margin-bottom:14px;align-items:center;flex-wrap:wrap}
-.search-box{position:relative;flex:1;min-width:220px}
-.search-box input{width:100%;padding:8px 12px 8px 34px;border:1px solid #c5cdd8;border-radius:5px;font-size:13px;background:#fff;outline:none;transition:border-color .15s}
-.search-box input:focus{border-color:#003c71}
+.search-box{position:relative;flex:1;min-width:280px}
+.search-box input{width:100%;padding:8px 90px 8px 34px;border:1px solid #c5cdd8;border-radius:5px;font-size:13px;background:#fff;outline:none;transition:border-color .15s}
+.search-box input:focus{border-color:#3DCD58}
 .search-box .si{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:#8a96a3;pointer-events:none;font-size:14px}
+.search-mode-badge{position:absolute;right:8px;top:50%;transform:translateY(-50%);display:none;align-items:center;gap:3px;pointer-events:none}
+.search-mode-badge.has-chips{display:flex}
+.smb-chip{display:inline-flex;align-items:center;padding:2px 6px;border-radius:3px;font-size:10px;font-weight:700;white-space:nowrap;line-height:1.4}
+.smb-qty{background:#EBF9EE;color:#1B8432;border:1px solid #A8E6B5}
+.smb-cr{background:#fff3e0;color:#e65100;border:1px solid #f8d0a0}
+.smb-offer-ASP{background:#e8f5e9;color:#2e7d32;border:1px solid #a5d6a7}
+.smb-offer-ECR{background:#fbe9e7;color:#bf360c;border:1px solid #ffab91}
+.smb-offer-FSM{background:#e3f2fd;color:#1565c0;border:1px solid #90caf9}
+.smb-offer-FSM2{background:#f3e5f5;color:#6a1b9a;border:1px solid #ce93d8}
+.smb-text{background:#edf0f4;color:#3a4a5a;border:1px solid #c5cdd8}
 .filter-pills{display:flex;gap:6px;flex-wrap:wrap}
 .pill{padding:5px 12px;border-radius:4px;border:1px solid #c5cdd8;background:#fff;font-size:12px;font-weight:600;color:#5a6a7a;cursor:pointer;transition:.15s;white-space:nowrap}
-.pill:hover{border-color:#003c71;color:#003c71}
-.pill.active{background:#003c71;border-color:#003c71;color:#fff}
+.pill:hover{border-color:#3DCD58;color:#1B8432}
+.pill.active{background:#3DCD58;border-color:#3DCD58;color:#fff}
 .result-count{font-size:12px;color:#8a96a3;margin-left:auto;white-space:nowrap;padding-top:6px}
 
 /* Asset Table */
 .asset-table-wrap{background:#fff;border:1px solid #dde3ea;border-radius:6px;overflow:hidden}
 .asset-table{width:100%;border-collapse:collapse}
-.asset-table th{background:#f8f9fb;border-bottom:2px solid #dde3ea;padding:9px 14px;text-align:left;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#5a6a7a;white-space:nowrap}
+.asset-table th{background:#f8f9fb;border-bottom:2px solid #dde3ea;padding:9px 14px;text-align:left;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#5a6a7a;white-space:nowrap;position:sticky;top:0;z-index:10}
 .asset-table th:first-child{width:36px}
 .asset-table td{padding:9px 14px;border-bottom:1px solid #edf0f4;vertical-align:middle;font-size:13px}
 .asset-table tr:last-child td{border-bottom:none}
 .asset-table tbody tr:hover td{background:#f0f4fa;cursor:pointer}
-.asset-table tbody tr.selected td{background:#e8f0fb}
+.asset-table tbody tr.selected td{background:#EBF9EE}
 .asset-table .range-name{font-weight:600;color:#1a2332}
 .asset-table .code-cell{font-family:monospace;font-size:12px;color:#5a6a7a}
 .asset-table .dt-cell{color:#3a4a5a;max-width:320px}
@@ -71,38 +82,42 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#f4f6f8;color:#1a233
 .cat-ot{background:#f5f5f5;color:#616161}
 
 /* Quantity badge + inline edit */
-.qty-badge{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:24px;border-radius:4px;background:#003c71;color:#fff;font-size:11px;font-weight:700;cursor:pointer;user-select:none;padding:0 5px;white-space:nowrap}
-.qty-badge:hover{background:#00315e}
-.range-row .qty-badge{background:#1a5a9e}
-.qty-input{width:38px;height:24px;border:1.5px solid #003c71;border-radius:4px;text-align:center;font-size:12px;font-weight:700;color:#003c71;outline:none;padding:0;background:#fff}
+.qty-badge{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:24px;border-radius:4px;background:#3DCD58;color:#fff;font-size:11px;font-weight:700;cursor:pointer;user-select:none;padding:0 5px;white-space:nowrap}
+.qty-badge:hover{background:#28A745}
+.range-row .qty-badge{background:#28A745}
+.qty-input{width:38px;height:24px;border:1.5px solid #3DCD58;border-radius:4px;text-align:center;font-size:12px;font-weight:700;color:#1B8432;outline:none;padding:0;background:#fff}
 
 /* Grouped range rows */
 .range-row td{background:#f8f9fb;border-bottom:1px solid #dde3ea}
-.range-row:hover td{background:#edf2f8!important}
+.range-row:hover td{background:#EDF8F0!important}
 .range-row .expand-arrow{display:inline-block;font-size:9px;color:#8a96a3;transition:transform .15s;margin-right:6px;width:12px;text-align:center}
 .range-row.open .expand-arrow{transform:rotate(90deg)}
 .range-row .dt-count{font-size:11px;color:#8a96a3;font-weight:400;margin-left:6px}
 .sub-row td:nth-child(2){padding-left:38px}
 .sub-row td{font-size:12px;background:#fff}
-.sub-row.selected td{background:#e8f0fb}
+.sub-row.selected td{background:#EBF9EE}
 
 /* Category pills with select-all action */
 .pill-wrap{display:inline-flex;align-items:center;gap:0;border:1px solid #c5cdd8;border-radius:4px;overflow:hidden;transition:.15s}
-.pill-wrap:hover{border-color:#003c71}
+.pill-wrap:hover{border-color:#3DCD58}
 .pill-wrap .pill{border:none;border-radius:0;margin:0}
 .pill-wrap .pill-sel{padding:4px 6px;border-left:1px solid #c5cdd8;font-size:10px;font-weight:700;color:#8a96a3;cursor:pointer;background:#fff;transition:.15s;display:none}
-.pill-wrap .pill-sel:hover{color:#003c71;background:#edf2f8}
+.pill-wrap .pill-sel:hover{color:#1B8432;background:#EDF8F0}
 .pill-wrap:not(:first-child) .pill-sel{display:block}
-.pill-wrap .pill.active~.pill-sel{display:block;border-left-color:#003c71}
+.pill-wrap .pill.active~.pill-sel{display:block;border-left-color:#3DCD58}
 
 /* Checkbox */
-input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
+input[type=checkbox]{accent-color:#3DCD58;width:15px;height:15px;cursor:pointer}
 
 /* Bulk actions */
-.bulk-actions{display:flex;gap:6px;align-items:center}
+.bulk-actions{display:flex;gap:8px;align-items:center}
+.qty-preset{display:flex;align-items:center;gap:4px;background:#EBF9EE;border:1.5px solid #A8E6B5;border-radius:5px;padding:2px 8px}
+.qty-preset-label{font-size:11px;font-weight:700;color:#1B8432;white-space:nowrap}
+.qty-preset-input{width:44px;height:24px;border:1px solid #A8E6B5;border-radius:3px;text-align:center;font-size:12px;font-weight:700;color:#3DCD58;outline:none;background:#fff;padding:0}
+.qty-preset-input:focus{border-color:#3DCD58}
 .btn-sm{padding:4px 10px;border-radius:4px;font-size:11px;font-weight:600;border:1px solid #c5cdd8;background:#fff;color:#5a6a7a;cursor:pointer;transition:.15s;white-space:nowrap}
-.btn-sm:hover{border-color:#003c71;color:#003c71}
-.sel-badge{display:inline-flex;align-items:center;gap:4px;background:#003c71;color:#fff;border-radius:4px;padding:4px 10px;font-size:11px;font-weight:700;white-space:nowrap}
+.btn-sm:hover{border-color:#3DCD58;color:#1B8432}
+.sel-badge{display:inline-flex;align-items:center;gap:4px;background:#3DCD58;color:#fff;border-radius:4px;padding:4px 10px;font-size:11px;font-weight:700;white-space:nowrap}
 
 /* Empty state */
 .empty-state{text-align:center;padding:48px 24px;color:#8a96a3;font-size:13px}
@@ -112,13 +127,13 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
 /* Service list */
 .svc-list{display:flex;flex-direction:column;gap:8px}
 .svc-row{background:#fff;border:1px solid #dde3ea;border-radius:6px;padding:14px 16px;display:flex;gap:14px;align-items:flex-start;cursor:pointer;transition:.15s}
-.svc-row:hover{border-color:#8aaad0}
-.svc-row.checked{border-color:#003c71;background:#f0f4fb}
+.svc-row:hover{border-color:#6DD07E}
+.svc-row.checked{border-color:#3DCD58;background:#EBF9EE}
 .svc-row label{cursor:pointer;flex:1}
 .svc-name{font-weight:700;font-size:13px;color:#1a2332;margin-bottom:5px}
 .svc-desc{font-size:12px;color:#5a6a7a;margin-bottom:8px}
 .svc-refs{display:flex;flex-wrap:wrap;gap:5px}
-.ref-tag{display:inline-flex;align-items:center;gap:4px;background:#f0f4fb;border:1px solid #c8d8f0;border-radius:3px;padding:2px 8px;font-size:11px;font-family:monospace;color:#1a4a8a}
+.ref-tag{display:inline-flex;align-items:center;gap:4px;background:#EBF9EE;border:1px solid #B0E0B8;border-radius:3px;padding:2px 8px;font-size:11px;font-family:monospace;color:#1B8432}
 .ref-meta{color:#7a90aa;margin-left:2px;font-family:inherit;font-size:10px}
 
 /* Sticky footer */
@@ -129,7 +144,7 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
 .btn{padding:8px 20px;border-radius:5px;font-size:13px;font-weight:600;border:1.5px solid transparent;cursor:pointer;transition:.15s}
 .btn:hover{opacity:.88}
 .btn:disabled{opacity:.4;cursor:not-allowed}
-.btn-primary{background:#003c71;color:#fff;border-color:#003c71}
+.btn-primary{background:#3DCD58;color:#fff;border-color:#3DCD58}
 .btn-ghost{background:#fff;color:#1a2332;border-color:#c5cdd8}
 
 /* Review */
@@ -147,15 +162,15 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
 .review-svc-desc{font-size:12px;color:#5a6a7a;margin-top:2px}
 
 .confirm-bar{text-align:center;padding:12px 0 0}
-.btn-confirm{background:#003c71;color:#fff;border:none;border-radius:5px;padding:11px 36px;font-size:14px;font-weight:700;cursor:pointer;transition:.15s}
-.btn-confirm:hover{background:#00315e}
+.btn-confirm{background:#3DCD58;color:#fff;border:none;border-radius:5px;padding:11px 36px;font-size:14px;font-weight:700;cursor:pointer;transition:.15s}
+.btn-confirm:hover{background:#28A745}
 
 /* Toast */
 #toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%) translateY(20px);background:#1a2332;color:#fff;padding:10px 24px;border-radius:5px;font-size:13px;opacity:0;transition:.3s;pointer-events:none;z-index:999;white-space:nowrap}
 #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
 /* Scrollable table area */
-.table-scroll{max-height:420px;overflow-y:auto}
+.table-scroll{max-height:calc(100vh - 260px);overflow-y:auto}
 .table-scroll::-webkit-scrollbar{width:6px}
 .table-scroll::-webkit-scrollbar-thumb{background:#c5cdd8;border-radius:3px}
 
@@ -168,29 +183,45 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
 .offer-unknown{background:#f5f5f5;color:#757575}
 
 /* Config bar */
-.config-bar{background:#fff;border-bottom:1px solid #dde3ea;padding:12px 32px;display:flex;align-items:center;gap:24px;flex-wrap:wrap;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.config-bar{background:#f8f9fb;border:1px solid #dde3ea;border-radius:6px;padding:14px 18px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .config-group{display:flex;align-items:center;gap:8px}
 .config-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#8a96a3;white-space:nowrap}
 .seg-group{display:inline-flex;border:1.5px solid #c5cdd8;border-radius:5px;overflow:hidden}
 .seg-btn{padding:5px 14px;font-size:11px;font-weight:600;cursor:pointer;background:#fff;color:#5a6a7a;border:none;transition:.15s;white-space:nowrap}
 .seg-btn:not(:last-child){border-right:1px solid #c5cdd8}
-.seg-btn:hover{background:#edf2f8}
-.seg-btn.active{background:#003c71;color:#fff}
+.seg-btn:hover{background:#EDF8F0}
+.seg-btn.active{background:#3DCD58;color:#fff}
 .config-hidden{display:none!important}
 
 /* Service excludes in config bar */
 .svc-toggles{display:flex;gap:4px;flex-wrap:wrap}
-.svc-tog{padding:3px 8px;border-radius:3px;font-size:10px;font-weight:600;cursor:pointer;transition:.15s;border:1px solid #c5cdd8;background:#fff;color:#5a6a7a}
-.svc-tog:hover{border-color:#003c71}
-.svc-tog.on{background:#003c71;border-color:#003c71;color:#fff}
+.svc-tog{padding:3px 8px;border-radius:3px;font-size:10px;font-weight:600;cursor:pointer;transition:.15s;border:1px solid #c5cdd8;background:#fff;color:#5a6a7a;display:inline-flex;align-items:center;gap:4px}
+.svc-tog:hover{border-color:#3DCD58}
+.svc-tog.on{background:#3DCD58;border-color:#3DCD58;color:#fff}
+.svc-count{font-size:9px;font-weight:800;background:rgba(0,0,0,.12);border-radius:2px;padding:0 4px;line-height:1.5;cursor:pointer;pointer-events:auto;transition:.12s}
+.svc-count:hover{background:rgba(0,0,0,.28);transform:scale(1.1)}
+.svc-tog.on .svc-count{background:rgba(255,255,255,.25)}
+.svc-tog.on .svc-count:hover{background:rgba(255,255,255,.5)}
+.svc-count.drill-active{background:#1565c0;color:#fff;box-shadow:0 0 0 2px #1565c0}
+.svc-drill-banner{display:flex;align-items:center;gap:8px;background:#e3f2fd;border:1.5px solid #90caf9;border-radius:5px;padding:6px 12px;margin-bottom:8px;font-size:12px;color:#1565c0;font-weight:600}
+.svc-drill-banner button{margin-left:auto;font-size:10px;border:1px solid #90caf9;background:transparent;color:#1565c0;border-radius:3px;padding:1px 7px;cursor:pointer}
+.svc-drill-banner button:hover{background:#1565c0;color:#fff}
+.svc-tog.svc-has-na{border-color:#e65100}
+.svc-tog.on.svc-has-na{background:#e65100;border-color:#e65100}
 
 /* Review resolve */
-.resolve-summary{background:#f0f4fb;border:1px solid #bad0f0;border-radius:6px;padding:10px 16px;margin-bottom:14px;font-size:13px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.resolve-summary{background:#EBF9EE;border:1px solid #A8E6B5;border-radius:6px;padding:10px 16px;margin-bottom:14px;font-size:13px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .resolve-ok{color:#2e7d32;font-weight:700}
-.resolve-warn{color:#e65100;font-weight:700}
+.resolve-warn{color:#e65100;font-weight:700;cursor:pointer;padding:2px 8px;border-radius:3px;border:1.5px solid #e65100;transition:.15s}
+.resolve-warn:hover{background:#fff3e0}
+.resolve-warn.na-active{background:#e65100;color:#fff}
+.resolve-warn.na-active:hover{background:#c62800}
+.na-filter-clear{font-size:10px;color:#8a96a3;cursor:pointer;text-decoration:underline}
+.na-filter-clear:hover{color:#1a2332}
+.config-sublabel{font-size:9px;color:#8a96a3;font-weight:500;margin-top:3px;text-align:center;letter-spacing:.03em}
 .rv-section{background:#fff;border:1px solid #dde3ea;border-radius:6px;margin-bottom:6px;overflow:hidden}
 .rv-head{display:flex;align-items:center;gap:8px;padding:9px 14px;background:#f8f9fb;cursor:pointer;user-select:none}
-.rv-head:hover{background:#edf2f8}
+.rv-head:hover{background:#EDF8F0}
 .rv-toggle{font-size:9px;color:#8a96a3;transition:transform .15s;width:10px;text-align:center;flex-shrink:0}
 .rv-section.open .rv-toggle{transform:rotate(90deg)}
 .rv-range{font-weight:700;font-size:13px;color:#1a2332}
@@ -207,15 +238,134 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
 .rv-cr{font-family:monospace;font-weight:700;color:#1a2332;font-size:11px}
 .rv-detail{font-size:10px;color:#8a96a3;margin-left:4px}
 .rv-na{color:#b0b8c4;font-style:italic;font-size:11px}
+
+/* Stamp controls (Step 1 preset bar additions) */
+.stamp-seg{display:inline-flex;border:1.5px solid #A8E6B5;border-radius:4px;overflow:hidden}
+.stamp-btn{padding:3px 9px;font-size:10px;font-weight:700;cursor:pointer;background:#fff;color:#4AAF5C;border:none;transition:.12s;white-space:nowrap}
+.stamp-btn:not(:last-child){border-right:1px solid #A8E6B5}
+.stamp-btn.active{background:#3DCD58;color:#fff}
+
+/* Inline mount/period selectors inside rv-head (Step 2 per-asset) */
+.rv-inline-seg{display:inline-flex;border:1px solid #c5cdd8;border-radius:3px;overflow:hidden;flex-shrink:0}
+.rv-seg{padding:2px 7px;font-size:9px;font-weight:700;cursor:pointer;background:#fff;color:#8a96a3;border:none;transition:.1s;white-space:nowrap}
+.rv-seg:not(:last-child){border-right:1px solid #c5cdd8}
+.rv-seg.rv-seg-active{background:#3DCD58;color:#fff}
+.rv-seg:hover:not(.rv-seg-active){background:#EDF8F0;color:#1B8432}
+
+/* Coverage dots — offer availability per asset row */
+.cov-dots{display:inline-flex;gap:2px;align-items:center}
+.cov-dot{display:inline-flex;align-items:center;justify-content:center;width:26px;height:14px;border-radius:2px;font-size:8px;font-weight:800;color:#fff;letter-spacing:.01em;user-select:none}
+.cov-absent{background:#e8ecf0!important;color:#b0b8c4!important}
+
+/* Gap filter bar */
+.gap-bar{display:flex;align-items:center;gap:8px;padding:4px 0 10px;flex-wrap:wrap}
+.gap-label{font-size:11px;font-weight:700;color:#8a96a3;white-space:nowrap}
+.gap-chip{display:inline-flex;align-items:center;gap:3px;padding:3px 9px;border-radius:3px;border:1px solid #c5cdd8;background:#fff;font-size:11px;font-weight:700;color:#5a6a7a;cursor:pointer;transition:.12s}
+.gap-chip:hover{border-color:#c62828;color:#c62828}
+.gap-chip.active{background:#c62828;border-color:#c62828;color:#fff}
+.gap-count{font-weight:400;font-size:10px;opacity:.75}
+
+/* BOM — Step 3 */
+.bom-summary-bar{background:#EBF9EE;border:1px solid #A8E6B5;border-radius:6px;padding:14px 20px;margin-bottom:18px;display:flex;gap:24px;flex-wrap:wrap;align-items:center}
+.bom-kpi{text-align:center;min-width:64px}
+.bom-kpi-val{font-size:22px;font-weight:700;color:#3DCD58;line-height:1.1}
+.bom-kpi-label{font-size:10px;color:#8a96a3;font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-top:2px}
+.bom-kpi-sep{width:1px;background:#A8E6B5;align-self:stretch}
+.bom-context-bar{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+.bom-ctx-inp{padding:7px 10px;border-radius:5px;border:1.5px solid #d0d7de;font-size:12px;flex:1;min-width:140px;color:#1b2533;outline:none;transition:.15s}
+.bom-ctx-inp:focus{border-color:#3DCD58}
+.bom-export-bar{display:flex;gap:10px;align-items:center;margin-bottom:20px;flex-wrap:wrap}
+.btn-export{padding:9px 20px;border-radius:5px;font-size:13px;font-weight:600;border:1.5px solid #3DCD58;background:#3DCD58;color:#fff;cursor:pointer;transition:.15s;white-space:nowrap}
+.btn-export:hover{background:#28A745}
+.bom-section{margin-bottom:28px}
+.bom-section-title{font-size:13px;font-weight:700;color:#1a2332;margin-bottom:10px;padding-bottom:7px;border-bottom:2px solid #3DCD58;display:flex;align-items:center;gap:8px}
+.bom-section-title.gap-title{border-color:#c62828;color:#c62828}
+.bom-section-count{font-size:12px;font-weight:400;color:#8a96a3;margin-left:auto}
+.bom-asset-card{background:#fff;border:1px solid #dde3ea;border-radius:6px;margin-bottom:10px;overflow:hidden}
+.bom-asset-head{background:#f8f9fb;border-bottom:1px solid #dde3ea;padding:9px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bom-asset-name{font-weight:700;font-size:13px;color:#1a2332}
+.bom-asset-dt{font-size:12px;color:#5a6a7a;flex:1}
+.bom-attrs{display:flex;gap:5px;flex-shrink:0}
+.bom-attr{font-size:10px;font-weight:700;padding:2px 7px;border-radius:3px;background:#EBF9EE;color:#1B8432;border:1px solid #A8E6B5;white-space:nowrap}
+.bom-table{width:100%;border-collapse:collapse;font-size:12px}
+.bom-table th{text-align:left;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#5a6a7a;padding:7px 12px;background:#f8f9fb;border-bottom:2px solid #dde3ea;white-space:nowrap}
+.bom-table td{padding:7px 12px;border-bottom:1px solid #f0f2f5;vertical-align:middle}
+.bom-table tr:last-child td{border-bottom:none}
+.bom-table .na-row td{color:#c5cdd8;background:#fafafa}
+.bom-table tr:not(.na-row):hover td{background:#f7f9fc}
+.bom-tte-total{text-align:right;padding:7px 16px;font-size:11px;color:#1a2332;font-weight:700;background:#f8f9fb;border-top:1px solid #dde3ea}
+.bom-gap-card{background:#fff;border:1px solid #f5c6c6;border-left:3px solid #c62828;border-radius:6px;margin-bottom:8px;padding:11px 16px}
+.bom-gap-asset-name{font-weight:700;font-size:13px;color:#1a2332;margin-bottom:5px}
+.bom-gap-asset-dt{font-size:11px;color:#8a96a3;margin-bottom:7px}
+.bom-gap-line{font-size:11px;color:#5a6a7a;padding:2px 0;display:flex;gap:6px}
+.bom-gap-svc{min-width:200px;color:#5a6a7a}
+.bom-gap-reason{color:#c62828;font-weight:600}
+
+/* ── Search Assist: recent, presets, bundles ── */
+.search-assist{display:flex;flex-direction:column;gap:5px;margin-bottom:10px}
+.assist-row{display:flex;align-items:center;gap:5px;flex-wrap:wrap;min-height:24px}
+.assist-label{font-size:10px;font-weight:700;color:#b0b8c4;white-space:nowrap;text-transform:uppercase;letter-spacing:.05em;min-width:52px}
+.recent-chip{display:inline-flex;align-items:center;gap:3px;padding:2px 8px;border-radius:3px;border:1px solid #dde3ea;background:#fff;font-size:11px;color:#5a6a7a;cursor:pointer;transition:.12s;max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.recent-chip:hover{border-color:#3DCD58;color:#1B8432;background:#EBF9EE}
+.preset-chip{display:inline-flex;align-items:center;gap:3px;padding:2px 9px;border-radius:3px;border:1px solid #A8E6B5;background:#EBF9EE;font-size:11px;color:#1B8432;cursor:pointer;font-weight:600;transition:.12s;white-space:nowrap}
+.preset-chip:hover{background:#3DCD58;color:#fff;border-color:#3DCD58}
+.bundle-chip{display:inline-flex;align-items:center;gap:3px;padding:2px 9px;border-radius:3px;border:1px solid #c5cdd8;background:#f8f9fb;font-size:11px;color:#5a6a7a;cursor:pointer;font-weight:600;transition:.12s;white-space:nowrap}
+.bundle-chip:hover{border-color:#1565c0;color:#1565c0;background:#e3f2fd}
+.assist-x{font-size:10px;opacity:.45;cursor:pointer;padding:0 2px;line-height:1;flex-shrink:0}
+.assist-x:hover{opacity:1;color:#c62828}
+.assist-save-btn{padding:1px 7px;border-radius:3px;font-size:10px;font-weight:700;border:1px dashed #A8E6B5;background:transparent;color:#1B8432;cursor:pointer;white-space:nowrap;transition:.12s}
+.assist-save-btn:hover{background:#EBF9EE;border-style:solid}
+.assist-empty{font-size:11px;color:#c5cdd8;font-style:italic}
+
+/* ── Gap +all select button ── */
+.gap-sel-all{font-size:9px;font-weight:700;padding:1px 5px;border-radius:2px;border:1px solid transparent;background:transparent;cursor:pointer;opacity:.6;transition:.12s;white-space:nowrap}
+.gap-sel-all:hover{opacity:1;background:#fff3f3;border-color:#c62828;color:#c62828}
+
+/* ── Bulk float toolbar ── */
+.bulk-float{position:fixed;bottom:76px;left:50%;transform:translateX(-50%) translateY(12px);background:#1a2332;color:#fff;border-radius:8px;padding:8px 18px;display:flex;align-items:center;gap:12px;font-size:12px;z-index:500;box-shadow:0 4px 24px rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;white-space:nowrap}
+.bulk-float.visible{opacity:1;transform:translateX(-50%) translateY(0);pointer-events:all}
+.bulk-float-sep{color:#3a4a5a}
+.bulk-float-lbl{color:#8FBFAA;font-weight:700;font-size:11px}
+.bulk-qty-inp{width:44px;height:26px;border:1.5px solid #3DCD58;border-radius:4px;text-align:center;font-size:13px;font-weight:700;color:#3DCD58;outline:none;background:#1a2332;padding:0}
+.bulk-float-btn{padding:4px 12px;border-radius:4px;font-size:11px;font-weight:700;border:none;cursor:pointer;transition:.12s}
+.bfb-apply{background:#3DCD58;color:#fff}.bfb-apply:hover{background:#28A745}
+.bfb-desel{background:transparent;color:#8a96a3;border:1px solid #3a4a5a}.bfb-desel:hover{color:#fff;border-color:#fff}
+.bfb-bundle{background:transparent;color:#8FBFAA;border:1px solid #2a4a3a}.bfb-bundle:hover{color:#fff;border-color:#3DCD58}
+
+/* ── Trainer ── */
+.trainer-backdrop{position:fixed;inset:0;z-index:8000;display:none}
+.trainer-backdrop.open{display:block}
+.trainer-ring{position:fixed;border:3px solid #3DCD58;border-radius:7px;pointer-events:none;z-index:8001;transition:all .3s cubic-bezier(.4,0,.2,1);box-shadow:0 0 0 4000px rgba(15,25,35,.65)}
+.trainer-card{position:fixed;z-index:8002;background:#fff;border-radius:10px;box-shadow:0 10px 48px rgba(0,0,0,.4);padding:22px 24px 18px;width:320px}
+.trainer-card-title{font-size:15px;font-weight:700;color:#1a2332;margin-bottom:8px}
+.trainer-card-body{font-size:13px;color:#5a6a7a;line-height:1.6;margin-bottom:16px}
+.trainer-card-body code{background:#EBF9EE;color:#1B8432;padding:1px 5px;border-radius:3px;font-family:monospace;font-size:12px}
+.trainer-card-body strong{color:#1a2332}
+.trainer-footer{display:flex;align-items:center;justify-content:space-between}
+.trainer-dots{display:flex;gap:4px;align-items:center}
+.t-dot{width:6px;height:6px;border-radius:50%;background:#dde3ea;transition:.2s;flex-shrink:0}
+.t-dot.on{background:#3DCD58;width:14px;border-radius:3px}
+.trainer-nav{display:flex;gap:6px}
+.t-back{padding:5px 12px;border-radius:4px;font-size:11px;font-weight:600;border:1px solid #dde3ea;background:#fff;color:#5a6a7a;cursor:pointer}
+.t-back:hover{border-color:#3DCD58;color:#1B8432}
+.t-next{padding:5px 14px;border-radius:4px;font-size:11px;font-weight:700;border:none;background:#3DCD58;color:#fff;cursor:pointer}
+.t-next:hover{background:#28A745}
+.t-close{position:absolute;top:10px;right:14px;font-size:18px;color:#b0b8c4;cursor:pointer;background:none;border:none;line-height:1;padding:0}
+.t-close:hover{color:#c62828}
+.trainer-trigger{display:flex;align-items:center;gap:6px;margin-left:auto;padding:5px 13px;border-radius:5px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;font-size:12px;font-weight:600;cursor:pointer;transition:.15s;white-space:nowrap}
+.trainer-trigger:hover{background:rgba(61,205,88,.25);border-color:#3DCD58}
+.trainer-skip{font-size:10px;color:#b0b8c4;cursor:pointer;text-decoration:underline;background:none;border:none;padding:0}
+.trainer-skip:hover{color:#5a6a7a}
 </style>
 </head>
 <body>
 
 <header class="app-header">
   <div>
-    <div class="brand">Service Configurator</div>
-    <div class="sub">Select assets and configure applicable services</div>
+    <div class="brand">Schneider Electric</div>
+    <div class="sub">Service Configurator &nbsp;·&nbsp; Asset Care Services</div>
   </div>
+  <button class="trainer-trigger" onclick="startTrainer()" title="Interactive guide">&#9654; Guide</button>
 </header>
 
 <div class="stepper-bar">
@@ -227,28 +377,13 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
     <div class="step-connector" id="sc1"></div>
     <div class="step-item" id="si2">
       <div class="step-num" id="sn2">2</div>
-      <div class="step-label" id="sl2">Review &amp; Confirm</div>
+      <div class="step-label" id="sl2">Configure &amp; Confirm</div>
     </div>
-  </div>
-</div>
-
-<!-- Config bar -->
-<div class="config-bar" id="configBar">
-  <div class="config-group">
-    <span class="config-label">Offer</span>
-    <div class="seg-group" id="segOffer"></div>
-  </div>
-  <div class="config-group" id="cgMounting">
-    <span class="config-label">Mounting</span>
-    <div class="seg-group" id="segMounting"></div>
-  </div>
-  <div class="config-group config-hidden" id="cgPeriod">
-    <span class="config-label">Period</span>
-    <div class="seg-group" id="segPeriod"></div>
-  </div>
-  <div class="config-group">
-    <span class="config-label">Services</span>
-    <div class="svc-toggles" id="svcToggles"></div>
+    <div class="step-connector" id="sc2"></div>
+    <div class="step-item" id="si3">
+      <div class="step-num" id="sn3">3</div>
+      <div class="step-label" id="sl3">BOM &amp; Export</div>
+    </div>
   </div>
 </div>
 
@@ -258,23 +393,63 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
   <div class="panel active" id="step1">
     <div class="panel-head">
       <div class="panel-title">Select Assets</div>
-      <div class="panel-desc">Search and select product ranges. Configure offer, mounting, and services above — CRs resolve automatically.</div>
+      <div class="panel-desc">Search and select product ranges. Use bulk actions for quick selection.</div>
     </div>
     <div class="toolbar">
       <div class="search-box">
         <span class="si">&#128269;</span>
-        <input type="text" id="assetSearch" placeholder="Search by range, code, or device type…" oninput="renderAssetTable()"/>
+        <input type="text" id="unifiedSearch" placeholder="Search range / code · &quot;5 relay easergy fsm2&quot; · paste CR ref" oninput="onUnifiedSearchInput()" onpaste="handleSearchPaste(event)" autocomplete="off"/>
+        <span class="search-mode-badge" id="searchModeBadge"></span>
       </div>
       <div class="filter-pills" id="catPills"></div>
     </div>
+    <div class="search-assist" id="searchAssist">
+      <div class="assist-row" id="assistRecent">
+        <span class="assist-label">Recent</span>
+        <span class="assist-empty">start searching…</span>
+      </div>
+      <div class="assist-row" id="assistPresets">
+        <span class="assist-label">Presets</span>
+        <button class="assist-save-btn" onclick="saveCurrentSearch()">+ Save search</button>
+      </div>
+      <div class="assist-row" id="assistBundles">
+        <span class="assist-label">Bundles</span>
+        <button class="assist-save-btn" onclick="saveCurrentBundle()">+ Save selection</button>
+      </div>
+    </div>
     <div class="toolbar">
       <div class="bulk-actions">
+        <div class="qty-preset" style="gap:5px">
+          <span class="qty-preset-label">Mount:</span>
+          <div class="stamp-seg" id="stampMountSeg">
+            <button class="stamp-btn active" onclick="setStampMounting('Fixed')">Fixed</button>
+            <button class="stamp-btn" onclick="setStampMounting('Withdrawable')">W/Draw</button>
+          </div>
+        </div>
+        <div class="qty-preset" style="gap:5px">
+          <span class="qty-preset-label">Period:</span>
+          <div class="stamp-seg" id="stampPeriodSeg">
+            <button class="stamp-btn active" onclick="setStampPeriod('Time 1')">T1</button>
+            <button class="stamp-btn" onclick="setStampPeriod('Time 2')">T2</button>
+            <button class="stamp-btn" onclick="setStampPeriod('Time 3')">T3</button>
+          </div>
+        </div>
         <button class="btn-sm" onclick="selectAllVisible()">Select all visible</button>
         <button class="btn-sm" onclick="clearAllAssets()">Clear all</button>
       </div>
       <div id="selBadge"></div>
       <div class="result-count" id="assetCount"></div>
     </div>
+    <div class="gap-bar" id="gapBar">
+      <span class="gap-label">Missing offer:</span>
+      <span class="gap-chip" id="gchip-ASP"  onclick="toggleGapFilter('ASP')" ><span class="cov-dot" style="background:#2e7d32">ASP</span> <span class="gap-count" id="gcnt-ASP"></span></span><button class="gap-sel-all" style="color:#2e7d32" onclick="selectAllMissingOffer('ASP')" title="Select all assets missing ASP">+all</button>
+      <span class="gap-chip" id="gchip-ECR"  onclick="toggleGapFilter('ECR')" ><span class="cov-dot" style="background:#e65100">ECR</span> <span class="gap-count" id="gcnt-ECR"></span></span><button class="gap-sel-all" style="color:#e65100" onclick="selectAllMissingOffer('ECR')" title="Select all assets missing ECR">+all</button>
+      <span class="gap-chip" id="gchip-FSM"  onclick="toggleGapFilter('FSM')" ><span class="cov-dot" style="background:#1565c0">FSM</span> <span class="gap-count" id="gcnt-FSM"></span></span><button class="gap-sel-all" style="color:#1565c0" onclick="selectAllMissingOffer('FSM')" title="Select all assets missing FSM">+all</button>
+      <span class="gap-chip" id="gchip-FSM2" onclick="toggleGapFilter('FSM2')"><span class="cov-dot" style="background:#6a1b9a">FSM2</span><span class="gap-count" id="gcnt-FSM2"></span></span><button class="gap-sel-all" style="color:#6a1b9a" onclick="selectAllMissingOffer('FSM2')" title="Select all assets missing FSM2">+all</button>
+      <span class="gap-chip" id="gchip-clear" onclick="clearGapFilters()" style="display:none;color:#8a96a3;border-color:#c5cdd8">&#x2715; Clear filter</span>
+      <span style="font-size:9px;color:#8a96a3;margin-left:auto;white-space:nowrap"><span style="color:#2e7d32">ASP</span>=Advantage Service Plan · <span style="color:#e65100">ECR</span>=EcoCare · <span style="color:#1565c0">FSM</span>=On-Demand · <span style="color:#6a1b9a">FSM2</span>=EcoCare 1.0</span>
+    </div>
+
     <div class="asset-table-wrap">
       <div class="table-scroll">
         <table class="asset-table">
@@ -285,6 +460,7 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
               <th>Code</th>
               <th>Category</th>
               <th>Device Types</th>
+              <th title="Offer coverage: ASP / EcoCare / On-Demand / EcoCare 1.0">Coverage</th>
             </tr>
           </thead>
           <tbody id="assetTbody"></tbody>
@@ -293,17 +469,50 @@ input[type=checkbox]{accent-color:#003c71;width:15px;height:15px;cursor:pointer}
     </div>
   </div>
 
-  <!-- STEP 2: Review & Confirm -->
+  <!-- STEP 2: Configure & Confirm -->
   <div class="panel" id="step2">
     <div class="panel-head">
-      <div class="panel-title">Review &amp; Confirm</div>
-      <div class="panel-desc">CRs auto-resolved from your configuration. Expand an asset to see details.</div>
+      <div class="panel-title">Configure &amp; Confirm</div>
+      <div class="panel-desc">Set offer type, mounting, and services. CRs resolve automatically.</div>
     </div>
-    <div id="resolveSummary"></div>
+    <div class="config-bar" id="configBar">
+      <div class="config-group">
+        <span class="config-label">Offer</span>
+        <div class="seg-group" id="segOffer"></div>
+      </div>
+      <div class="config-group" id="cgMounting">
+        <span class="config-label" title="Applies chosen mounting to ALL assets">Apply mount to all →</span>
+        <div class="seg-group" id="segMounting"></div>
+      </div>
+      <div class="config-group config-hidden" id="cgPeriod">
+        <span class="config-label" title="Applies chosen period to ALL assets">Apply period to all →</span>
+        <div class="seg-group" id="segPeriod"></div>
+      </div>
+      <div class="config-group">
+        <span class="config-label">Services</span>
+        <div class="svc-toggles" id="svcToggles"></div>
+      </div>
+    </div>
+    <div id="resolveSummary" style="margin-top:16px"></div>
     <div id="reviewContent"></div>
-    <div class="confirm-bar">
-      <button class="btn-confirm" onclick="onConfirm()">Confirm Configuration</button>
+  </div>
+
+  <!-- STEP 3: BOM & Export -->
+  <div class="panel" id="step3">
+    <div class="panel-head">
+      <div class="panel-title">Bill of Materials</div>
+      <div class="panel-desc">Review resolved CRs and coverage gaps, then export a Word document.</div>
     </div>
+    <div id="bomSummaryBar"></div>
+    <div class="bom-context-bar">
+      <input type="text" id="bomCustomer" placeholder="Customer / Site name" class="bom-ctx-inp"/>
+      <input type="text" id="bomProject"  placeholder="Project / Quote ref"  class="bom-ctx-inp"/>
+      <input type="date" id="bomDate"     class="bom-ctx-inp" style="max-width:150px"/>
+    </div>
+    <div class="bom-export-bar">
+      <button class="btn-export" onclick="exportToWord()">&#128196;&nbsp; Export to Word (.doc)</button>
+    </div>
+    <div id="bomContent"></div>
   </div>
 
 </div><!-- app-body -->
@@ -10173,24 +10382,123 @@ function unesc(s){return s.replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(
 /* ── Build flat asset rows + range groups ── */
 const ASSET_ROWS=[];
 const RANGE_GROUPS=new Map(); // rangeName → {code, rows:[]}
+const COV_KEYS=['ASP','ECR','FSM','FSM2'];
+const COV_COLOR={ASP:'#2e7d32',ECR:'#e65100',FSM:'#1565c0',FSM2:'#6a1b9a'};
 for(const range of Object.keys(DATA).sort()){
   const rd=DATA[range];
   const group={code:rd.code,rows:[]};
   for(const dt of Object.keys(rd.devTypes)){
-    const row={range,code:rd.code,devType:dt,cat:devTypeCategory(dt)};
+    const svcs=rd.devTypes[dt];
+    const offers=new Set();
+    const crRefs=new Set();
+    const svcNames=new Set(Object.keys(svcs));
+    for(const entries of Object.values(svcs)){
+      for(const e of entries){
+        crRefs.add(e.ref);
+        if(e.ref.startsWith('ASP'))       offers.add('ASP');
+        else if(e.ref.startsWith('FSM2')) offers.add('FSM2');
+        else if(e.ref.startsWith('FSM'))  offers.add('FSM');
+        else if(e.ref.startsWith('ECR'))  offers.add('ECR');
+      }
+    }
+    const row={range,code:rd.code,devType:dt,cat:devTypeCategory(dt),offers,svcNames,crRefs};
     ASSET_ROWS.push(row);
     group.rows.push(row);
   }
   RANGE_GROUPS.set(range,group);
 }
+
+/* precompute per-offer missing counts across all ASSET_ROWS */
+const OFFER_MISSING_COUNT={};
+COV_KEYS.forEach(o=>{ OFFER_MISSING_COUNT[o]=ASSET_ROWS.filter(r=>!r.offers.has(o)).length; });
 function assetKey(r){return r.range+'|||'+r.devType}
 
 /* ── State ── */
 const selectedAssets=new Map();
 const assetQty=new Map(); // assetKey → quantity (default 1)
 const expandedRanges=new Set();
+let searchParsedQty=1;
 let activeCat='All';
 let lastVisibleRows=[];
+const gapFilters=new Set(); // active 'missing offer' filters
+var naFilterActive=false; // Step 2: show only assets with N/A lines
+var svcDrillFilter=null;  // Step 2: show only assets with this service
+
+/* ── Per-asset mounting / period ── */
+let stampMounting='Fixed';
+let stampPeriod='Time 1';
+const assetMounting=new Map(); // key → 'Fixed'|'Withdrawable'
+const assetPeriod=new Map();   // key → 'Time 1'|'Time 2'|'Time 3'
+
+function getAssetMounting(k){return assetMounting.get(k)||'Fixed';}
+function getAssetPeriod(k){return assetPeriod.get(k)||'Time 1';}
+function stampOnSelect(k){assetMounting.set(k,stampMounting);assetPeriod.set(k,stampPeriod);}
+function clearStamp(k){assetMounting.delete(k);assetPeriod.delete(k);}
+
+function setStampMounting(m){
+  stampMounting=m;
+  document.querySelectorAll('#stampMountSeg .stamp-btn').forEach(b=>b.classList.toggle('active',b.textContent===(m==='Fixed'?'Fixed':'W/Draw')));
+}
+function setStampPeriod(p){
+  stampPeriod=p;
+  const map={'Time 1':'T1','Time 2':'T2','Time 3':'T3'};
+  document.querySelectorAll('#stampPeriodSeg .stamp-btn').forEach(b=>b.classList.toggle('active',b.textContent===map[p]));
+}
+function resetAllMounting(m){
+  for(const k of selectedAssets.keys()) assetMounting.set(k,m);
+  renderConfigBar();if(currentStep===2)renderReview();
+}
+function resetAllPeriod(p){
+  for(const k of selectedAssets.keys()) assetPeriod.set(k,p);
+  renderConfigBar();if(currentStep===2)renderReview();
+}
+function setAssetMounting(k,m){k=unesc(k);assetMounting.set(k,m);renderReview();}
+function setAssetPeriod(k,p){k=unesc(k);assetPeriod.set(k,p);renderReview();}
+
+function assetHasDistinctMounting(r){
+  const svcs=DATA[r.range]?.devTypes[r.devType]||{};
+  return Object.values(svcs).some(entries=>classifyMounting(entries)==='distinct');
+}
+
+/* ── Coverage dot HTML helpers ── */
+function covDots(offersSet){
+  return '<span class="cov-dots">'+COV_KEYS.map(k=>{
+    const has=offersSet.has(k);
+    return`<span class="cov-dot${has?'':' cov-absent'}" title="${k}: ${has?'available':'not available'}" style="${has?'background:'+COV_COLOR[k]:''}">${k}</span>`;
+  }).join('')+'</span>';
+}
+function rangeCovDots(dtRows){
+  const merged=new Set();
+  for(const r of dtRows) r.offers.forEach(o=>merged.add(o));
+  return covDots(merged);
+}
+
+/* ── Gap filter controls ── */
+function toggleGapFilter(offer){
+  if(gapFilters.has(offer)) gapFilters.delete(offer);
+  else gapFilters.add(offer);
+  updateGapBar();
+  renderAssetTable();
+}
+function clearGapFilters(){
+  gapFilters.clear();
+  updateGapBar();
+  renderAssetTable();
+}
+function updateGapBar(){
+  COV_KEYS.forEach(o=>{
+    const chip=document.getElementById('gchip-'+o);
+    const cnt=document.getElementById('gcnt-'+o);
+    if(chip) chip.classList.toggle('active',gapFilters.has(o));
+    // show count of assets missing this offer (within current cat/search filter)
+    const missing=lastVisibleRows.length>0
+      ? lastVisibleRows.filter(r=>!r.offers.has(o)).length
+      : OFFER_MISSING_COUNT[o];
+    if(cnt) cnt.textContent=missing>0?'('+missing+')':'';
+  });
+  const clearBtn=document.getElementById('gchip-clear');
+  if(clearBtn) clearBtn.style.display=gapFilters.size>0?'':'none';
+}
 function getQty(k){return assetQty.get(k)||1}
 function setQty(k,n){assetQty.set(k,Math.max(1,n))}
 
@@ -10209,17 +10517,102 @@ function setCat(c){
 }
 function selectCat(c){
   c=unesc(c);
-  ASSET_ROWS.filter(r=>r.cat===c).forEach(r=>{const k=assetKey(r);selectedAssets.set(k,r);if(!assetQty.has(k))setQty(k,1);});
+  const pq=presetQty();
+  ASSET_ROWS.filter(r=>r.cat===c).forEach(r=>{const k=assetKey(r);selectedAssets.set(k,r);setQty(k,pq);stampOnSelect(k);});
+  renderAssetTable();
+}
+
+/* ── Fuzzy / intent-aware search engine ── */
+const _STOP=new Set(['for','of','the','and','a','an','in','with','some','to','add','want','need','i','me','my','us','please','get','give','show','find','on','by','some','few','many','lot','lots']);
+const _WORDNUM={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12,fifteen:15,twenty:20,thirty:30,fifty:50};
+
+function _ngramSet(s){
+  const t=s.toLowerCase(),set=new Set();
+  for(let i=0;i<t.length-1;i++) set.add(t.slice(i,i+2));
+  for(let i=0;i<t.length-2;i++) set.add(t.slice(i,i+3));
+  return set;
+}
+
+function _fuzzyMatch(needle,haystack){
+  if(!needle) return true;
+  const n=needle.toLowerCase(),h=haystack.toLowerCase();
+  if(h.includes(n)) return true;
+  if(n.length<4) return false;
+  // also try without trailing 's' (plurals)
+  if(n.endsWith('s')&&n.length>4&&h.includes(n.slice(0,-1))) return true;
+  // n-gram overlap
+  const ng=_ngramSet(n),hg=_ngramSet(h);
+  let overlap=0; for(const g of ng) if(hg.has(g)) overlap++;
+  return overlap/Math.max(ng.size,1)>=0.50;
+}
+
+function _tokenize(text){
+  return text.toLowerCase().split(/[\s,]+/).filter(t=>t.length>1&&!_STOP.has(t));
+}
+
+function parseUnifiedSearch(){
+  const raw=(document.getElementById('unifiedSearch')||{value:''}).value||'';
+  const trimmed=raw.trim();
+  // CR mode: starts with a known offer prefix AND has no spaces (e.g. "FSM2-12345", not "fsm2 relay")
+  if(!trimmed.includes(' ')){
+    for(const pfx of['ASP','ECR','FSM2','FSM']){
+      if(trimmed.toUpperCase().startsWith(pfx)) return{mode:'cr',q:trimmed.toLowerCase(),tokens:[]};
+    }
+  }
+  // Word-number at start: "five protection relays" → qty=5
+  const wn=trimmed.match(new RegExp('^('+Object.keys(_WORDNUM).join('|')+')\\s+(.+)$','i'));
+  if(wn) return{mode:'qty',qty:_WORDNUM[wn[1].toLowerCase()],tokens:_tokenize(wn[2])};
+  // "x5" alone
+  const xOnly=trimmed.match(/^x(\d+)$/i);
+  if(xOnly) return{mode:'qty',qty:Math.max(1,parseInt(xOnly[1])),tokens:[]};
+  // "5 text" or "x5 text" (number + space)
+  const qtySpace=raw.match(/^x?(\d+)\s(.*)$/i);
+  if(qtySpace) return{mode:'qty',qty:Math.max(1,parseInt(qtySpace[1])),tokens:_tokenize(qtySpace[2]||'')};
+  // Natural text / intent mode
+  return{mode:'text',tokens:_tokenize(trimmed)};
+}
+
+function onUnifiedSearchInput(){
+  const parsed=parseUnifiedSearch();
+  const badge=document.getElementById('searchModeBadge');
+  if(parsed.mode==='qty'){
+    searchParsedQty=parsed.qty;
+    badge.className='search-mode-badge smb-qty';
+    badge.textContent='× '+parsed.qty;
+    badge.style.display='';
+  }else if(parsed.mode==='cr'){
+    badge.className='search-mode-badge smb-cr';
+    badge.textContent='CR';
+    badge.style.display='';
+  }else{
+    badge.style.display='none';
+  }
   renderAssetTable();
 }
 
 /* ── Step 1: Grouped asset table ── */
 function getVisibleRows(){
-  const q=(document.getElementById('assetSearch').value||'').toLowerCase();
+  const parsed=parseUnifiedSearch();
+  const tokens=parsed.tokens||[];
+  const mode=parsed.mode;
   return ASSET_ROWS.filter(r=>{
     const matchCat=activeCat==='All'||r.cat===activeCat;
-    const matchQ=!q||r.range.toLowerCase().includes(q)||r.code.toLowerCase().includes(q)||r.devType.toLowerCase().includes(q);
-    return matchCat&&matchQ;
+    let matchQ=true;
+    if(mode==='cr'){
+      const q=(parsed.q||'');
+      if(q) matchQ=[...r.crRefs].some(ref=>ref.toLowerCase().includes(q));
+    }else if(tokens.length>0){
+      // every token must match at least one field
+      // offer codes (ASP/FSM/FSM2/ECR) use exact prefix; descriptive fields use fuzzy
+      const descFields=[r.range,r.code,r.devType,r.cat,...r.svcNames];
+      const offerCodes=[...r.offers].map(o=>o.toLowerCase());
+      matchQ=tokens.every(t=>
+        descFields.some(f=>_fuzzyMatch(t,f))||
+        offerCodes.some(o=>o===t||o.startsWith(t))
+      );
+    }
+    const matchGap=gapFilters.size===0||[...gapFilters].some(o=>!r.offers.has(o));
+    return matchCat&&matchQ&&matchGap;
   });
 }
 
@@ -10236,13 +10629,14 @@ function getVisibleGroups(){
 function renderAssetTable(){
   const {rows,grouped}=getVisibleGroups();
   lastVisibleRows=rows;
+  updateGapBar();
   const totalGroups=grouped.size;
   document.getElementById('assetCount').textContent=totalGroups+' range'+(totalGroups!==1?'s':'')+' ('+rows.length+' device type'+(rows.length!==1?'s':'')+')';
   updateSelBadge();
   const tbody=document.getElementById('assetTbody');
 
   if(rows.length===0){
-    tbody.innerHTML='<tr><td colspan="5"><div class="empty-state"><strong>No results</strong>Adjust your search or category filter.</div></td></tr>';
+    tbody.innerHTML='<tr><td colspan="6"><div class="empty-state"><strong>No results</strong>Adjust your search or category filter.</div></td></tr>';
     updateHeaderCb(rows);
     return;
   }
@@ -10274,6 +10668,7 @@ function renderAssetTable(){
       <td class="code-cell">${esc(code)}</td>
       <td>${catBadges}</td>
       <td class="dt-cell">${hasSingle?esc(dtRows[0].devType):(selCount>0?selCount+' of '+dtRows.length+' selected':'')}</td>
+      <td>${hasSingle?covDots(dtRows[0].offers):rangeCovDots(dtRows)}</td>
     </tr>`;
 
     // sub-rows
@@ -10287,6 +10682,7 @@ function renderAssetTable(){
         html+=`<tr class="sub-row${sel?' selected':''}" onclick="toggleAsset('${escAttr(r.range)}','${escAttr(r.devType)}')">
           <td>${firstCell}</td>
           <td class="dt-cell" colspan="4">${esc(r.devType)}</td>
+          <td>${covDots(r.offers)}</td>
         </tr>`;
       }
     }
@@ -10317,13 +10713,14 @@ function toggleRange(rangeName){
 
 function toggleRangeSel(rangeName){
   rangeName=unesc(rangeName);
+  const pq=presetQty();
   const visible=getVisibleRows();
   const dtRows=visible.filter(r=>r.range===rangeName);
   const allSel=dtRows.every(r=>selectedAssets.has(assetKey(r)));
   dtRows.forEach(r=>{
     const k=assetKey(r);
-    if(allSel){selectedAssets.delete(k);assetQty.delete(k);}
-    else{selectedAssets.set(k,r);if(!assetQty.has(k))setQty(k,1);}
+    if(allSel){selectedAssets.delete(k);assetQty.delete(k);clearStamp(k);}
+    else{selectedAssets.set(k,r);setQty(k,pq);stampOnSelect(k);}
   });
   renderAssetTable();
 }
@@ -10345,13 +10742,16 @@ function updateSelBadge(){
     `<span class="sel-badge">${n} asset${n!==1?'s':''} selected`+(totalUnits>n?` (${totalUnits} units)`:'')+`</span>`;
 }
 
+function presetQty(){return searchParsedQty;}
+
+
 function toggleAsset(range,devType){
   range=unesc(range);devType=unesc(devType);
   const r=ASSET_ROWS.find(x=>x.range===range&&x.devType===devType);
   if(!r) return;
   const k=assetKey(r);
-  if(selectedAssets.has(k)){selectedAssets.delete(k);assetQty.delete(k);}
-  else{selectedAssets.set(k,r);setQty(k,1);}
+  if(selectedAssets.has(k)){selectedAssets.delete(k);assetQty.delete(k);clearStamp(k);}
+  else{selectedAssets.set(k,r);setQty(k,presetQty());stampOnSelect(k);}
   renderAssetTable();
 }
 
@@ -10387,58 +10787,77 @@ function openQtyEdit(el,rangeOrKey,devType){
 
 function toggleAllVisible(){
   const rows=lastVisibleRows;
+  const pq=presetQty();
   const allSel=rows.every(r=>selectedAssets.has(assetKey(r)));
   rows.forEach(r=>{
     const k=assetKey(r);
-    if(allSel){selectedAssets.delete(k);assetQty.delete(k);}
-    else{selectedAssets.set(k,r);if(!assetQty.has(k))setQty(k,1);}
+    if(allSel){selectedAssets.delete(k);assetQty.delete(k);clearStamp(k);}
+    else{selectedAssets.set(k,r);setQty(k,pq);stampOnSelect(k);}
   });
   renderAssetTable();
 }
 function selectAllVisible(){
-  lastVisibleRows.forEach(r=>{const k=assetKey(r);selectedAssets.set(k,r);if(!assetQty.has(k))setQty(k,1);});
+  const pq=presetQty();
+  lastVisibleRows.forEach(r=>{const k=assetKey(r);selectedAssets.set(k,r);setQty(k,pq);stampOnSelect(k);});
   renderAssetTable();
 }
 function clearAllAssets(){
-  selectedAssets.clear();assetQty.clear();
+  if(selectedAssets.size>0&&!confirm('Clear all '+selectedAssets.size+' selected assets? This cannot be undone.')) return;
+  selectedAssets.clear();assetQty.clear();assetMounting.clear();assetPeriod.clear();
   renderAssetTable();
 }
 
 /* ── Global config state ── */
-let globalOffer='ECR';       // ASP | FSM | ECR | FSM2
-let globalMounting='Fixed';  // Fixed | Withdrawable
-let globalPeriod='Time 1';   // Time 1 | Time 2 | Time 3
+const selectedOffers=new Set(['ECR']);
 const excludedSvcs=new Set();
 const OFFER_MAP={ASP:{label:'ASP',cls:'offer-asp'},FSM:{label:'On-Demand',cls:'offer-fsm'},ECR:{label:'EcoCare',cls:'offer-ecr'},FSM2:{label:'EcoCare 1.0',cls:'offer-fsm2'}};
 const OFFER_KEYS=['ASP','FSM','ECR','FSM2'];
 const PERIOD_KEYS=['Time 1','Time 2','Time 3'];
 
-function offerPrefix(key){
-  if(key==='FSM2') return 'FSM2';
-  if(key==='FSM') return 'FSM';
-  return key;
-}
 function matchesOffer(ref,key){
   if(key==='FSM') return ref.startsWith('FSM')&&!ref.startsWith('FSM2');
-  return ref.startsWith(offerPrefix(key));
+  return ref.startsWith(key);
 }
 
 /* ── Config bar rendering ── */
 function renderConfigBar(){
-  // Offer
   document.getElementById('segOffer').innerHTML=OFFER_KEYS.map(k=>
-    `<button class="seg-btn${k===globalOffer?' active':''}" onclick="setGlobalOffer('${k}')">${OFFER_MAP[k].label}</button>`
+    `<button class="seg-btn${selectedOffers.has(k)?' active':''}" onclick="toggleOffer('${k}')">${OFFER_MAP[k].label}</button>`
   ).join('');
-  // Mounting
+
+  // "one or more" sublabel under offer group
+  let offerSubLabel=document.getElementById('offerSubLabel');
+  if(!offerSubLabel){
+    offerSubLabel=document.createElement('div');
+    offerSubLabel.id='offerSubLabel';
+    offerSubLabel.className='config-sublabel';
+    offerSubLabel.textContent='select one or more';
+    document.getElementById('segOffer').after(offerSubLabel);
+  }
+
   document.getElementById('segMounting').innerHTML=['Fixed','Withdrawable'].map(m=>
-    `<button class="seg-btn${m===globalMounting?' active':''}" onclick="setGlobalMounting('${m}')">${m}</button>`
+    `<button class="seg-btn" onclick="resetAllMounting('${m}')" title="Set ALL assets to ${m}">${m}</button>`
   ).join('');
-  // Period — only visible for FSM2
-  document.getElementById('cgPeriod').className='config-group'+(globalOffer==='FSM2'?'':' config-hidden');
+  document.getElementById('cgPeriod').className='config-group'+(selectedOffers.has('FSM2')?'':' config-hidden');
   document.getElementById('segPeriod').innerHTML=PERIOD_KEYS.map(p=>
-    `<button class="seg-btn${p===globalPeriod?' active':''}" onclick="setGlobalPeriod('${escAttr(p)}')">${esc(p)}</button>`
+    `<button class="seg-btn" onclick="resetAllPeriod('${escAttr(p)}')" title="Set ALL assets to ${esc(p)}">${esc(p)}</button>`
   ).join('');
-  // Service toggles
+
+  // Count how many selected assets have each service, and whether any would be N/A
+  const svcCount={},svcNa={};
+  for(const r of selectedAssets.values()){
+    const svcsObj=DATA[r.range]?.devTypes[r.devType];
+    if(!svcsObj) continue;
+    const ak=assetKey(r);
+    for(const s of Object.keys(svcsObj)){
+      svcCount[s]=(svcCount[s]||0)+1;
+      // check if this service resolves for any selected offer
+      const entries=svcsObj[s];
+      const anyOk=[...selectedOffers].some(ok=>resolveCR(entries,ok,getAssetMounting(ak),getAssetPeriod(ak)).status==='ok');
+      if(!anyOk) svcNa[s]=(svcNa[s]||0)+1;
+    }
+  }
+
   const allSvcNames=[...new Set(ASSET_ROWS.flatMap(r=>{
     const svcs=DATA[r.range]?.devTypes[r.devType];
     return svcs?Object.keys(svcs):[];
@@ -10446,12 +10865,32 @@ function renderConfigBar(){
   document.getElementById('svcToggles').innerHTML=allSvcNames.map(s=>{
     const on=!excludedSvcs.has(s);
     const short=s.replace('PS - ','');
-    return`<span class="svc-tog${on?' on':''}" onclick="toggleSvcExclude('${escAttr(s)}')" title="${esc(s)}">${esc(short)}</span>`;
+    const cnt=svcCount[s]||0;
+    const hasNa=svcNa[s]>0;
+    const naClass=on&&hasNa?' svc-has-na':'';
+    const title=hasNa?`${esc(s)} — ${svcNa[s]} asset(s) have no matching CR for this service`:esc(s);
+    const drillActive=svcDrillFilter===s;
+    return`<span class="svc-tog${on?' on':''}${naClass}" onclick="toggleSvcExclude('${escAttr(s)}')" title="${title}">${esc(short)}${cnt?`<span class="svc-count${drillActive?' drill-active':''}" onclick="drillBySvc('${escAttr(s)}');event.stopPropagation()" title="Filter review to assets with this service">${cnt}</span>`:''}</span>`;
   }).join('');
 }
-function setGlobalOffer(k){globalOffer=k;renderConfigBar();if(currentStep===2)renderReview();}
-function setGlobalMounting(m){globalMounting=m;renderConfigBar();if(currentStep===2)renderReview();}
-function setGlobalPeriod(p){globalPeriod=unesc(p);renderConfigBar();if(currentStep===2)renderReview();}
+function toggleNaFilter(){
+  naFilterActive=!naFilterActive;
+  renderReview();
+}
+
+function drillBySvc(s){
+  s=unesc(s);
+  svcDrillFilter=(svcDrillFilter===s)?null:s;
+  naFilterActive=false; // clear N/A filter when switching to svc drill
+  renderConfigBar();
+  renderReview();
+}
+
+function toggleOffer(k){
+  if(selectedOffers.has(k)){if(selectedOffers.size>1)selectedOffers.delete(k);}
+  else selectedOffers.add(k);
+  renderConfigBar();if(currentStep===2)renderReview();
+}
 function toggleSvcExclude(s){
   s=unesc(s);
   if(excludedSvcs.has(s))excludedSvcs.delete(s);else excludedSvcs.add(s);
@@ -10508,18 +10947,21 @@ function resolveCR(entries,offerKey,mounting,period){
 }
 
 function resolveAllCRs(){
+  const offers=[...selectedOffers];
   const results=[];
   for(const r of selectedAssets.values()){
     const ak=assetKey(r);
     const svcsObj=DATA[r.range].devTypes[r.devType];
-    const assetResults={asset:r,ak,qty:getQty(ak),services:[]};
+    const assetResults={asset:r,ak,qty:getQty(ak),lines:[]};
     for(const svcName of Object.keys(svcsObj).sort()){
       if(excludedSvcs.has(svcName)) continue;
       const entries=svcsObj[svcName];
-      const result=resolveCR(entries,globalOffer,globalMounting,globalPeriod);
-      assetResults.services.push({svcName,...result});
+      for(const offerKey of offers){
+        const result=resolveCR(entries,offerKey,getAssetMounting(ak),getAssetPeriod(ak));
+        assetResults.lines.push({svcName,offerKey,...result});
+      }
     }
-    if(assetResults.services.length>0) results.push(assetResults);
+    if(assetResults.lines.length>0) results.push(assetResults);
   }
   return results;
 }
@@ -10527,20 +10969,26 @@ function resolveAllCRs(){
 /* ── Step 2: Review & Confirm ── */
 function renderReview(){
   const allResults=resolveAllCRs();
+  const offerLabels=[...selectedOffers].map(k=>OFFER_MAP[k].label).join(', ');
   let totalOk=0,totalNa=0,totalTTE=0;
   allResults.forEach(a=>{
     const q=a.qty;
-    a.services.forEach(s=>{
-      if(s.status==='ok'){totalOk++;totalTTE+=(s.entry.tte||0)*q;}
+    a.lines.forEach(l=>{
+      if(l.status==='ok'){totalOk++;totalTTE+=(l.entry.tte||0)*q;}
       else totalNa++;
     });
   });
 
+  // if naFilter was active but now there are no N/As, reset it
+  if(naFilterActive&&totalNa===0) naFilterActive=false;
+
   document.getElementById('resolveSummary').innerHTML=`<div class="resolve-summary">
     <span class="resolve-ok">${totalOk} CR${totalOk!==1?'s':''} auto-resolved</span>
-    ${totalNa>0?`<span class="resolve-warn">${totalNa} not available for ${OFFER_MAP[globalOffer].label}</span>`:''}
+    ${totalNa>0?`<span class="resolve-warn${naFilterActive?' na-active':''}" onclick="toggleNaFilter()" title="${naFilterActive?'Show all assets':'Show only assets with gaps'}">${totalNa} N/A${naFilterActive?' ✕':' ▼'}</span>`:''}
+    ${naFilterActive?`<span class="na-filter-clear" onclick="toggleNaFilter()">show all</span>`:''}
     <span style="margin-left:auto;display:flex;gap:16px;font-size:12px;color:#5a6a7a;align-items:center">
-      <span>Total TTE: <strong style="color:#1a2332">${totalTTE.toFixed(1)} hrs</strong></span>
+      <span>TTE: <strong style="color:#1a2332">${totalTTE.toFixed(1)} hrs</strong></span>
+      <span>${selectedOffers.size} offer${selectedOffers.size!==1?'s':''}</span>
       <span>${selectedAssets.size} asset${selectedAssets.size!==1?'s':''}</span>
     </span>
   </div>`;
@@ -10551,28 +10999,57 @@ function renderReview(){
     return;
   }
 
-  wrap.innerHTML=allResults.map((a,idx)=>{
-    const okCount=a.services.filter(s=>s.status==='ok').length;
-    const totalSvc=a.services.length;
-    const allOk=okCount===totalSvc;
+  let visibleResults=allResults;
+  if(svcDrillFilter) visibleResults=visibleResults.filter(a=>{
+    const svcs=DATA[a.asset.range]?.devTypes[a.asset.devType];
+    return svcs&&Object.keys(svcs).includes(svcDrillFilter);
+  });
+  if(naFilterActive) visibleResults=visibleResults.filter(a=>a.lines.some(l=>l.status==='na'));
+
+  // drill banner
+  const drillBanner=svcDrillFilter
+    ?`<div class="svc-drill-banner">&#128269; Showing assets with: <strong>${esc(svcDrillFilter.replace('PS - ',''))}</strong> &mdash; ${visibleResults.length} asset${visibleResults.length!==1?'s':''}<button onclick="drillBySvc('${escAttr(svcDrillFilter)}')">&#x2715; Clear</button></div>`
+    :'';
+
+  wrap.innerHTML=drillBanner+visibleResults.map((a,idx)=>{
+    const okCount=a.lines.filter(l=>l.status==='ok').length;
+    const totalLines=a.lines.length;
+    const allOk=okCount===totalLines;
+    const ak=a.ak;
+    const m=getAssetMounting(ak);
+    const p=getAssetPeriod(ak);
+    const hasDistinctMount=assetHasDistinctMounting(a.asset);
+    const hasFSM2=a.asset.offers.has('FSM2')&&selectedOffers.has('FSM2');
+    const mountSel=hasDistinctMount
+      ?`<span class="rv-inline-seg" onclick="event.stopPropagation()"><button class="rv-seg${m==='Fixed'?' rv-seg-active':''}" onclick="setAssetMounting('${escAttr(ak)}','Fixed');event.stopPropagation()" title="Fixed mounting">F</button><button class="rv-seg${m==='Withdrawable'?' rv-seg-active':''}" onclick="setAssetMounting('${escAttr(ak)}','Withdrawable');event.stopPropagation()" title="Withdrawable mounting">W</button></span>`
+      :'';
+    const periodSel=hasFSM2
+      ?`<span class="rv-inline-seg" onclick="event.stopPropagation()"><button class="rv-seg${p==='Time 1'?' rv-seg-active':''}" onclick="setAssetPeriod('${escAttr(ak)}','Time 1');event.stopPropagation()">T1</button><button class="rv-seg${p==='Time 2'?' rv-seg-active':''}" onclick="setAssetPeriod('${escAttr(ak)}','Time 2');event.stopPropagation()">T2</button><button class="rv-seg${p==='Time 3'?' rv-seg-active':''}" onclick="setAssetPeriod('${escAttr(ak)}','Time 3');event.stopPropagation()">T3</button></span>`
+      :'';
     let assetTTE=0;
-    const lines=a.services.map(s=>{
-      if(s.status==='ok'){
-        const e=s.entry;
+    const html=a.lines.map(l=>{
+      if(l.status==='ok'){
+        const e=l.entry;
         const t=e.tte||0;
         assetTTE+=t;
-        const o=offerType(e.ref);
+        const o=OFFER_MAP[l.offerKey];
         let detail=[];if(e.mounting)detail.push(e.mounting);if(e.period)detail.push(e.period);
         return`<div class="rv-line">
-          <span class="rv-svc">${esc(s.svcName.replace('PS - ',''))}</span>
+          <span class="rv-svc">${esc(l.svcName.replace('PS - ',''))}</span>
           <span class="rv-arrow">&rarr;</span>
-          <span class="offer-badge ${o.cls}" style="font-size:9px;padding:1px 5px">${o.name}</span>
+          <span class="offer-badge ${o.cls}" style="font-size:9px;padding:1px 5px">${o.label}</span>
           <span class="rv-cr">${esc(e.ref)}</span>
           ${detail.length?'<span class="rv-detail">('+detail.join(', ')+')</span>':''}
           <span class="rv-detail" style="margin-left:auto;color:#1a2332;font-weight:600">${t.toFixed(1)}h</span>
         </div>`;
       }
-      return`<div class="rv-line"><span class="rv-svc">${esc(s.svcName.replace('PS - ',''))}</span><span class="rv-arrow">&rarr;</span><span class="rv-na">${esc(s.note)}</span></div>`;
+      const o=OFFER_MAP[l.offerKey];
+      return`<div class="rv-line">
+        <span class="rv-svc">${esc(l.svcName.replace('PS - ',''))}</span>
+        <span class="rv-arrow">&rarr;</span>
+        <span class="offer-badge ${o.cls}" style="font-size:9px;padding:1px 5px;opacity:.5">${o.label}</span>
+        <span class="rv-na">${esc(l.note)}</span>
+      </div>`;
     }).join('');
     const assetTTETotal=assetTTE*a.qty;
 
@@ -10581,10 +11058,11 @@ function renderReview(){
         <span class="rv-toggle">&#9654;</span>
         <span class="rv-range">${esc(a.asset.range)}${a.qty>1?' &times;'+a.qty:''}</span>
         <span class="rv-dt">${esc(a.asset.devType)}</span>
-        <span style="font-size:11px;color:#1a2332;font-weight:600;margin-right:6px">${assetTTETotal.toFixed(1)}h</span>
-        <span class="rv-stats ${allOk?'rv-stats-ok':'rv-stats-warn'}">${okCount}/${totalSvc}</span>
+        ${mountSel}${periodSel}
+        <span style="font-size:11px;color:#1a2332;font-weight:600;margin-right:6px;margin-left:auto">${assetTTETotal.toFixed(1)}h</span>
+        <span class="rv-stats ${allOk?'rv-stats-ok':'rv-stats-warn'}">${okCount}/${totalLines}</span>
       </div>
-      <div class="rv-body">${lines}</div>
+      <div class="rv-body">${html}</div>
     </div>`;
   }).join('');
 }
@@ -10595,15 +11073,19 @@ let currentStep=1;
 function goStep(n){
   if(n===2&&selectedAssets.size===0) return;
   currentStep=n;
+  updateBulkFloat();
   document.querySelectorAll('.panel').forEach((p,i)=>p.classList.toggle('active',i+1===n));
-  [1,2].forEach(i=>{
+  [1,2,3].forEach(i=>{
     const si=document.getElementById('si'+i);
-    const sn=document.getElementById('sn'+i);
     si.className='step-item'+(i===n?' active':i<n?' done':'');
-    sn.textContent=i<n?'✓':i;
+    if(i<n){si.style.cursor='pointer';si.onclick=()=>goStep(i);}
+    else{si.style.cursor='default';si.onclick=null;}
+    document.getElementById('sn'+i).textContent=i<n?'✓':i;
   });
   document.getElementById('sc1').className='step-connector'+(n>1?' done':'');
-  if(n===2) renderReview();
+  document.getElementById('sc2').className='step-connector'+(n>2?' done':'');
+  if(n===2){renderConfigBar();renderReview();}
+  if(n===3) renderBOM();
   updateFooter(n);
   window.scrollTo({top:0,behavior:'smooth'});
 }
@@ -10613,29 +11095,814 @@ function updateFooter(step){
   const fa=document.getElementById('footerActions');
   const na=selectedAssets.size;
   if(step===1){
-    fi.innerHTML=na>0
-      ?`<strong>${na}</strong> asset${na!==1?'s':''} selected`
-      :'No assets selected';
-    fa.innerHTML=`<button class="btn btn-primary" ${na>0?'':'disabled'} onclick="goStep(2)">Review &rarr;</button>`;
-  }else{
+    fi.innerHTML=na>0?`<strong>${na}</strong> asset${na!==1?'s':''} selected`:'No assets selected';
+    fa.innerHTML=`<button class="btn btn-primary" ${na>0?'':'disabled'} onclick="goStep(2)">Configure &rarr;</button>`;
+  }else if(step===2){
     const allResults=resolveAllCRs();
-    let ok=0,tte=0;allResults.forEach(a=>{const q=a.qty;a.services.forEach(s=>{if(s.status==='ok'){ok++;tte+=(s.entry.tte||0)*q;}});});
-    fi.innerHTML=`<strong>${ok}</strong> CR${ok!==1?'s':''} resolved &middot; <strong>${tte.toFixed(1)}h</strong> total TTE &middot; ${na} asset${na!==1?'s':''}`;
-    fa.innerHTML=`<button class="btn btn-ghost" onclick="goStep(1)">&larr; Back</button>`;
+    let ok=0,tte=0;allResults.forEach(a=>{const q=a.qty;a.lines.forEach(l=>{if(l.status==='ok'){ok++;tte+=(l.entry.tte||0)*q;}});});
+    fi.innerHTML=`<strong>${ok}</strong> CR${ok!==1?'s':''} &middot; <strong>${tte.toFixed(1)}h</strong> TTE &middot; ${selectedOffers.size} offer${selectedOffers.size!==1?'s':''} &middot; ${na} asset${na!==1?'s':''}`;
+    fa.innerHTML=`<button class="btn btn-ghost" onclick="goStep(1)">&larr; Assets</button><button class="btn btn-primary" onclick="goStep(3)">Confirm &amp; Generate BOM &rarr;</button>`;
+  }else{
+    fi.innerHTML='BOM ready';
+    fa.innerHTML=`<button class="btn btn-ghost" onclick="goStep(1)">&#8635; Start Over</button><button class="btn btn-ghost" onclick="goStep(2)">&larr; Configure</button><button class="btn-export" onclick="exportToWord()">&#128196;&nbsp;Export Word</button>`;
   }
 }
 
-function onConfirm(){
-  const toast=document.getElementById('toast');
-  toast.classList.add('show');
-  setTimeout(()=>toast.classList.remove('show'),3000);
+/* ── Step 3: BOM rendering ── */
+let bomGapsOnly=false;
+function toggleBomGaps(){bomGapsOnly=!bomGapsOnly;renderBOM();}
+
+function renderBOM(){
+  const allResults=resolveAllCRs();
+  let totalCRs=0,totalTTE=0,totalNa=0,totalUnits=0;
+  allResults.forEach(a=>{
+    totalUnits+=a.qty;
+    a.lines.forEach(l=>{
+      if(l.status==='ok'){totalCRs++;totalTTE+=(l.entry.tte||0)*a.qty;}
+      else totalNa++;
+    });
+  });
+  const applied=allResults.filter(a=>a.lines.some(l=>l.status==='ok'));
+  const fullGaps=allResults.filter(a=>a.lines.every(l=>l.status==='na'));
+  // assetsWithAnyGap: has ≥1 ok AND ≥1 na (partial gaps), plus fullGaps
+  const withAnyGap=allResults.filter(a=>a.lines.some(l=>l.status==='na'));
+
+  const gapKpiStyle=bomGapsOnly
+    ?'cursor:pointer;border:2px solid #c62828;border-radius:6px;padding:6px 14px;background:#fff0f0'
+    :totalNa>0?'cursor:pointer;border:2px solid transparent;border-radius:6px;padding:6px 14px;transition:.15s':'padding:6px 14px';
+
+  document.getElementById('bomSummaryBar').innerHTML=`<div class="bom-summary-bar">
+    <div class="bom-kpi"><div class="bom-kpi-val">${allResults.length}</div><div class="bom-kpi-label">Assets</div></div>
+    <div class="bom-kpi-sep"></div>
+    <div class="bom-kpi"><div class="bom-kpi-val">${totalUnits}</div><div class="bom-kpi-label">Units</div></div>
+    <div class="bom-kpi-sep"></div>
+    <div class="bom-kpi"><div class="bom-kpi-val">${totalCRs}</div><div class="bom-kpi-label">CRs Resolved</div></div>
+    <div class="bom-kpi-sep"></div>
+    <div class="bom-kpi"><div class="bom-kpi-val">${totalTTE.toFixed(1)}h</div><div class="bom-kpi-label">Total TTE</div></div>
+    <div class="bom-kpi-sep"></div>
+    <div class="bom-kpi" onclick="${totalNa>0?'toggleBomGaps()':''}" title="${totalNa>0?(bomGapsOnly?'Click to show full BOM':'Click to show gaps only'):'No gaps'}" style="${gapKpiStyle}">
+      <div class="bom-kpi-val" style="color:${totalNa>0?'#c62828':'#2e7d32'}">${totalNa}</div>
+      <div class="bom-kpi-label" style="${totalNa>0?'color:#c62828':''}">Gaps${bomGapsOnly?' ✕':totalNa>0?' ↗':''}</div>
+    </div>
+  </div>`;
+
+  let html='';
+
+  if(bomGapsOnly){
+    // Gaps-only view: show every asset with any N/A, only showing the N/A lines
+    html+=`<div class="bom-section">
+      <div class="bom-section-title gap-title" style="display:flex;align-items:center;gap:8px">
+        Coverage Gaps
+        <span style="font-size:10px;font-weight:400;color:#c62828;background:#fff0f0;border:1px solid #f5c6c6;padding:2px 8px;border-radius:3px">${withAnyGap.length} asset${withAnyGap.length!==1?'s':''} · ${totalNa} N/A item${totalNa!==1?'s':''}</span>
+        <span class="bom-section-count" style="margin-left:auto;cursor:pointer;color:#3DCD58" onclick="toggleBomGaps()">&#8592; Show full BOM</span>
+      </div>
+      ${withAnyGap.length
+        ?withAnyGap.map(a=>bomGapOnlyCard(a)).join('')
+        :'<div class="empty-state"><strong>No gaps found</strong>All services resolved successfully.</div>'}
+    </div>`;
+  }else{
+    // Full BOM view
+    html+=`<div class="bom-section">
+      <div class="bom-section-title">Applied Services <span class="bom-section-count">${applied.length} asset${applied.length!==1?'s':''}</span></div>
+      ${applied.length?applied.map(a=>bomAssetCard(a)).join(''):'<div class="empty-state"><strong>No CRs resolved</strong></div>'}
+    </div>`;
+    if(fullGaps.length){
+      html+=`<div class="bom-section">
+        <div class="bom-section-title gap-title">No Coverage — Gaps <span class="bom-section-count">${fullGaps.length} asset${fullGaps.length!==1?'s':''}</span></div>
+        ${fullGaps.map(a=>bomGapCard(a)).join('')}
+      </div>`;
+    }
+  }
+
+  document.getElementById('bomContent').innerHTML=html;
+}
+
+/* gaps-only card: shows only the N/A lines for an asset */
+function bomGapOnlyCard(a){
+  const naLines=a.lines.filter(l=>l.status==='na');
+  const okCount=a.lines.filter(l=>l.status==='ok').length;
+  const lines=naLines.map(l=>{
+    const o=OFFER_MAP[l.offerKey];
+    return`<div class="bom-gap-line">
+      <span class="bom-gap-svc">${esc(l.svcName.replace('PS - ',''))} / <span class="offer-badge ${o.cls}" style="font-size:9px;padding:1px 5px">${o.label}</span></span>
+      <span style="color:#c5cdd8">&rarr;</span>
+      <span class="bom-gap-reason">${esc(l.note)}</span>
+    </div>`;
+  }).join('');
+  const partialNote=okCount>0?`<span style="font-size:10px;color:#2e7d32;margin-left:6px">(${okCount} CR${okCount!==1?'s':''} resolved)</span>`:'';
+  return`<div class="bom-gap-card">
+    <div class="bom-gap-asset-name">${esc(a.asset.range)}${a.qty>1?' &times;'+a.qty:''}${partialNote}</div>
+    <div class="bom-gap-asset-dt">${esc(a.asset.devType)}</div>
+    ${lines}
+  </div>`;
+}
+
+function bomAssetCard(a){
+  const ak=a.ak;
+  const m=getAssetMounting(ak);
+  const p=getAssetPeriod(ak);
+  let assetTTE=0;
+  const rows=a.lines.map(l=>{
+    if(l.status==='ok'){
+      const e=l.entry;
+      const t=e.tte||0;assetTTE+=t;
+      const o=OFFER_MAP[l.offerKey];
+      const attrs=[e.mounting,e.period,e.duration].filter(Boolean).join(' · ')||'—';
+      return`<tr>
+        <td>${esc(l.svcName.replace('PS - ',''))}</td>
+        <td><span class="offer-badge ${o.cls}">${o.label}</span></td>
+        <td style="font-family:monospace;font-weight:700;font-size:11px;color:#3DCD58">${esc(e.ref)}</td>
+        <td style="color:#5a6a7a;font-size:11px">${esc(attrs)}</td>
+        <td style="text-align:right;color:#5a6a7a">${t.toFixed(1)}h</td>
+        <td style="text-align:right;font-weight:700;color:#1a2332">${(t*a.qty).toFixed(1)}h</td>
+      </tr>`;
+    }
+    const o=OFFER_MAP[l.offerKey];
+    return`<tr class="na-row">
+      <td>${esc(l.svcName.replace('PS - ',''))}</td>
+      <td><span class="offer-badge ${o.cls}" style="opacity:.35">${o.label}</span></td>
+      <td colspan="4" style="font-size:11px;color:#c5cdd8;font-style:italic">N/A — ${esc(l.note)}</td>
+    </tr>`;
+  }).join('');
+  const tteTot=(assetTTE*a.qty).toFixed(1);
+  return`<div class="bom-asset-card">
+    <div class="bom-asset-head">
+      <span class="bom-asset-name">${esc(a.asset.range)}${a.qty>1?' &times;'+a.qty:''}</span>
+      <span class="bom-asset-dt">${esc(a.asset.devType)}</span>
+      <div class="bom-attrs">
+        <span class="bom-attr">${esc(a.asset.code)}</span>
+        <span class="bom-attr">${esc(m)}</span>
+        <span class="bom-attr">${esc(p)}</span>
+      </div>
+    </div>
+    <table class="bom-table">
+      <thead><tr><th>Service</th><th>Offer</th><th>CR Reference</th><th>Attributes</th><th>TTE/unit</th><th>TTE Total</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+    <div class="bom-tte-total">Asset TTE: ${tteTot}h${a.qty>1?' ('+assetTTE.toFixed(1)+'h &times; '+a.qty+')':''}</div>
+  </div>`;
+}
+
+function bomGapCard(a){
+  const lines=a.lines.map(l=>{
+    const o=OFFER_MAP[l.offerKey];
+    return`<div class="bom-gap-line">
+      <span class="bom-gap-svc">${esc(l.svcName.replace('PS - ',''))} / ${o.label}</span>
+      <span style="color:#c5cdd8">&rarr;</span>
+      <span class="bom-gap-reason">${esc(l.note)}</span>
+    </div>`;
+  }).join('');
+  return`<div class="bom-gap-card">
+    <div class="bom-gap-asset-name">${esc(a.asset.range)}</div>
+    <div class="bom-gap-asset-dt">${esc(a.asset.devType)}</div>
+    ${lines}
+  </div>`;
+}
+
+/* ── Word (.doc HTML) export ── */
+function exportToWord(){
+  const allResults=resolveAllCRs();
+  const applied=allResults.filter(a=>a.lines.some(l=>l.status==='ok'));
+  const fullGaps=allResults.filter(a=>a.lines.every(l=>l.status==='na'));
+  let totalCRs=0,totalTTE=0,totalNa=0;
+  allResults.forEach(a=>{a.lines.forEach(l=>{
+    if(l.status==='ok'){totalCRs++;totalTTE+=(l.entry.tte||0)*a.qty;}else totalNa++;
+  });});
+  const dateStr=new Date().toLocaleDateString('en-GB',{day:'2-digit',month:'long',year:'numeric'});
+  const offerNames=[...selectedOffers].map(k=>OFFER_MAP[k].label).join(', ')||'None';
+  const ctxCustomer=(document.getElementById('bomCustomer')||{}).value||'';
+  const ctxProject=(document.getElementById('bomProject')||{}).value||'';
+  const ctxDate=(document.getElementById('bomDate')||{}).value||'';
+
+  // Build BOM rows
+  let bomRows='',rowNum=0;
+  applied.forEach(a=>{
+    const ak=a.ak;
+    const m=getAssetMounting(ak);
+    const p=getAssetPeriod(ak);
+    a.lines.filter(l=>l.status==='ok').forEach(l=>{
+      rowNum++;
+      const e=l.entry;
+      const o=OFFER_MAP[l.offerKey];
+      const mounting=e.mounting||m||'—';
+      const period=e.period||'—';
+      const duration=e.duration||'—';
+      const svcGroup=e.svcGrp||'—';
+      bomRows+=`<tr>
+        <td>${rowNum}</td>
+        <td>${e2(a.asset.range)}</td>
+        <td>${e2(a.asset.code)}</td>
+        <td>${e2(a.asset.devType)}</td>
+        <td style="text-align:center">${a.qty}</td>
+        <td>${e2(l.svcName.replace('PS - ',''))}</td>
+        <td>${e2(o.label)}</td>
+        <td style="font-family:Courier New,monospace;font-weight:bold">${e2(e.ref)}</td>
+        <td>${e2(e.short||'—')}</td>
+        <td style="text-align:center">${e2(mounting)}</td>
+        <td style="text-align:center">${e2(period)}</td>
+        <td style="text-align:center">${e2(duration)}</td>
+        <td style="text-align:center">${e2(svcGroup)}</td>
+        <td style="text-align:right">${(e.tte||0).toFixed(1)}</td>
+        <td style="text-align:right;font-weight:bold">${((e.tte||0)*a.qty).toFixed(1)}</td>
+      </tr>`;
+    });
+  });
+
+  // Build gap rows
+  let gapRows='';
+  fullGaps.forEach(a=>{
+    a.lines.forEach(l=>{
+      const o=OFFER_MAP[l.offerKey];
+      gapRows+=`<tr>
+        <td>${e2(a.asset.range)}</td>
+        <td>${e2(a.asset.devType)}</td>
+        <td>${e2(l.svcName.replace('PS - ',''))}</td>
+        <td>${e2(o.label)}</td>
+        <td style="color:#c00000">${e2(l.note)}</td>
+      </tr>`;
+    });
+  });
+
+  function e2(s){return(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+
+  const doc=`<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Service Configuration — Bill of Materials</title>
+<!--[if gte mso 9]><xml>
+<w:WordDocument>
+  <w:View>Print</w:View>
+  <w:OrientationVertical>Landscape</w:OrientationVertical>
+  <w:DoNotOptimizeForBrowser/>
+</w:WordDocument>
+</xml><![endif]-->
+<style>
+/* body: no margin — @page owns margins in Word */
+body{font-family:Calibri,Arial,sans-serif;font-size:11pt;color:#1a2332;margin:0;padding:0}
+/* Page margins — all four sides explicit; landscape via mso attribute */
+@page{margin:2.54cm 2cm 2.54cm 2cm;mso-page-orientation:landscape}
+h1{font-size:18pt;color:#3DCD58;margin:0 0 6pt 0;padding-bottom:6pt;border-bottom:2pt solid #3DCD58}
+h2{font-size:12pt;color:#3DCD58;margin:14pt 0 5pt 0;padding-bottom:3pt;border-bottom:0.75pt solid #A8E6B5}
+p{font-size:10pt;margin:0 0 6pt 0;line-height:1.4}
+.meta{font-size:9pt;color:#8a96a3;margin-bottom:2pt}
+/* All tables */
+table{border-collapse:collapse;font-size:8pt;margin:0 0 14pt 0}
+th{background:#3DCD58;color:#fff;padding:4pt 5pt;text-align:left;font-size:7.5pt;font-weight:bold;vertical-align:bottom;word-wrap:break-word}
+td{padding:3.5pt 5pt;border-bottom:0.5pt solid #dde3ea;vertical-align:top;word-wrap:break-word;overflow-wrap:break-word}
+tr:nth-child(even) td{background:#f4f6f8}
+/* Summary KPI table */
+.kpi-tbl{width:auto;margin-bottom:14pt}
+.kpi-tbl td{border:1pt solid #A8E6B5;background:#EBF9EE;padding:7pt 16pt;text-align:center;font-weight:bold;font-size:13pt;color:#3DCD58;white-space:nowrap}
+.kpi-tbl .lbl{font-size:7.5pt;color:#8a96a3;font-weight:normal;display:block;margin-top:3pt}
+/* Glossary table */
+.glos-tbl{width:100%}
+.glos-tbl td{border:none;border-bottom:0.5pt solid #edf0f4;padding:3pt 10pt 3pt 0;background:transparent;font-size:9pt}
+.glos-tbl td:first-child{font-weight:bold;color:#3DCD58;width:145pt;white-space:nowrap}
+/* BOM table — width:100% + fixed layout controlled by colgroup */
+.bom-tbl{width:100%;table-layout:fixed}
+/* Gap table */
+.gap-tbl{width:100%;table-layout:fixed}
+.gap-tbl th{background:#c00000}
+</style>
+</head>
+<body>
+
+<h1>Service Configuration &mdash; Bill of Materials</h1>
+<p class="meta">Schneider Electric Field Services</p>
+${ctxCustomer?`<p class="meta"><strong>Customer:</strong> ${e2(ctxCustomer)}${ctxProject?' &nbsp;&middot;&nbsp; <strong>Project:</strong> '+e2(ctxProject):''}</p>`:''}
+<p class="meta">Generated: ${ctxDate?new Date(ctxDate).toLocaleDateString('en-GB',{day:'2-digit',month:'long',year:'numeric'}):dateStr} &nbsp;&middot;&nbsp; Offers applied: ${e2(offerNames)}</p>
+
+<h2>Summary</h2>
+<table class="kpi-tbl"><tr>
+  <td>${allResults.length}<span class="lbl">Total Assets</span></td>
+  <td>${totalCRs}<span class="lbl">CRs Resolved</span></td>
+  <td>${totalTTE.toFixed(1)}&nbsp;h<span class="lbl">Total TTE</span></td>
+  <td style="color:${totalNa>0?'#c00000':'#2e7d32'}">${totalNa}<span class="lbl">Coverage Gaps</span></td>
+</tr></table>
+
+<h2>Glossary</h2>
+<p style="font-size:8.5pt;color:#5a6a7a;margin-bottom:5pt">Definitions for all columns and codes used in this document.</p>
+<table class="glos-tbl">
+<colgroup><col style="width:145pt"><col></colgroup>
+<tr><td>CR Reference</td><td>Commercial Reference &mdash; the unique ordering code used to procure this service from Schneider Electric.</td></tr>
+<tr><td>TTE (Time to Execute)</td><td>Estimated on-site engineer hours to perform the service for <em>one unit</em> of equipment.</td></tr>
+<tr><td>Mounting &mdash; Fixed</td><td>Equipment is permanently bolted into the switchboard; cannot be extracted while energised.</td></tr>
+<tr><td>Mounting &mdash; Withdrawable</td><td>Equipment sits on draw-out rails and can be removed from the switchboard while energised.</td></tr>
+<tr><td>Period T1 / T2 / T3</td><td>Contract period variant: T1 = Year 1 or base interval &middot; T2 = Year 2 or mid-term &middot; T3 = Year 3 or end-of-term.</td></tr>
+<tr><td>ASP</td><td>Advantage Service Plan &mdash; bundled, scheduled preventive maintenance programme.</td></tr>
+<tr><td>EcoCare (ECR)</td><td>Schneider Electric&rsquo;s sustainability-oriented offer combining digital monitoring with on-site visits.</td></tr>
+<tr><td>On-Demand (FSM)</td><td>Field Service Management &mdash; reactive or scheduled maintenance ordered on demand.</td></tr>
+<tr><td>EcoCare 1.0 (FSM2)</td><td>Enhanced EcoCare offer with predictive diagnostics and multi-period contract variants.</td></tr>
+<tr><td>Service Group</td><td>Internal logistics code used for scheduling and engineer dispatch.</td></tr>
+<tr><td>Duration</td><td>Total elapsed on-site time (may differ from TTE due to travel and preparation).</td></tr>
+</table>
+
+<h2>Bill of Materials &mdash; Applied Services</h2>
+${bomRows
+  ?`<table class="bom-tbl">
+<colgroup>
+  <col style="width:20pt">
+  <col style="width:75pt">
+  <col style="width:42pt">
+  <col style="width:78pt">
+  <col style="width:20pt">
+  <col style="width:66pt">
+  <col style="width:58pt">
+  <col style="width:85pt">
+  <col style="width:66pt">
+  <col style="width:44pt">
+  <col style="width:28pt">
+  <col style="width:44pt">
+  <col style="width:34pt">
+  <col style="width:34pt">
+  <col style="width:34pt">
+</colgroup>
+<thead><tr>
+  <th>#</th><th>Asset Range</th><th>Code</th><th>Device Type</th><th>Qty</th>
+  <th>Service</th><th>Offer Type</th><th>CR Reference</th><th>Description</th>
+  <th>Mounting</th><th>Period</th><th>Duration</th><th>Svc Grp</th>
+  <th>TTE/unit&nbsp;h</th><th>TTE total&nbsp;h</th>
+</tr></thead>
+<tbody>${bomRows}</tbody>
+</table>`
+  :'<p style="color:#8a96a3;font-style:italic">No CRs resolved.</p>'}
+
+${gapRows
+  ?`<h2 style="color:#c00000;border-color:#f5c6c6;margin-top:20pt">Coverage Gaps &mdash; No CR Available</h2>
+<p style="font-size:8.5pt;color:#5a6a7a;margin-bottom:5pt">The assets below could not have the listed service/offer applied due to missing commercial references.</p>
+<table class="gap-tbl">
+<colgroup>
+  <col style="width:110pt">
+  <col style="width:100pt">
+  <col style="width:95pt">
+  <col style="width:75pt">
+  <col>
+</colgroup>
+<thead><tr><th>Asset Range</th><th>Device Type</th><th>Service</th><th>Offer Type</th><th>Reason Not Applied</th></tr></thead>
+<tbody>${gapRows}</tbody>
+</table>`
+  :''}
+
+</body></html>`;
+
+  const blob=new Blob([doc],{type:'application/msword;charset=utf-8'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='ServiceBOM_'+new Date().toISOString().slice(0,10)+'.doc';
+  document.body.appendChild(a);a.click();
+  setTimeout(()=>{URL.revokeObjectURL(url);document.body.removeChild(a);},1000);
 }
 
 /* init */
-renderConfigBar();
 renderAssetTable();
 updateFooter(1);
+initKeyboardNav();
+renderAssist();
+
+// ═══════════════════════════════════════════════════════════════
+// QUICK SELECTION FEATURES
+// ═══════════════════════════════════════════════════════════════
+
+// ── Toast notification ──────────────────────────────────────────
+function showToast(msg,duration){
+  var t=document.getElementById('toast');
+  if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t);}
+  t.textContent=msg;t.classList.add('show');
+  clearTimeout(t._tid);
+  t._tid=setTimeout(()=>t.classList.remove('show'),duration||2400);
+}
+
+// ── Recent searches ────────────────────────────────────────────
+var _recentSearches = JSON.parse(localStorage.getItem('se_recent')||'[]');
+
+function addToRecent(q){
+  q=(q||'').trim();
+  if(q.length<2) return;
+  _recentSearches=[q,..._recentSearches.filter(x=>x!==q)].slice(0,7);
+  localStorage.setItem('se_recent',JSON.stringify(_recentSearches));
+  renderAssist();
+}
+
+// ── Saved presets ───────────────────────────────────────────────
+var _presets = JSON.parse(localStorage.getItem('se_presets')||'[]');
+
+function saveCurrentSearch(){
+  const q=(document.getElementById('unifiedSearch').value||'').trim();
+  if(!q){showToast('Type a search first');return;}
+  const name=prompt('Name this preset:',q.slice(0,32));
+  if(!name) return;
+  _presets=[..._presets.filter(p=>p.name!==name),{name,query:q}];
+  localStorage.setItem('se_presets',JSON.stringify(_presets));
+  renderAssist();
+  showToast('Preset "'+name+'" saved');
+}
+
+function _loadSearch(q){
+  const el=document.getElementById('unifiedSearch');
+  el.value=q; onUnifiedSearchInput(); el.focus();
+}
+
+function _deletePreset(name){
+  _presets=_presets.filter(p=>p.name!==name);
+  localStorage.setItem('se_presets',JSON.stringify(_presets));
+  renderAssist();
+}
+
+// ── Saved bundles ───────────────────────────────────────────────
+var _bundles = JSON.parse(localStorage.getItem('se_bundles')||'[]');
+
+function saveCurrentBundle(){
+  if(selectedAssets.size===0){showToast('Select some assets first');return;}
+  const name=prompt('Bundle name:','My Bundle');
+  if(!name) return;
+  const snap=[...selectedAssets.keys()].map(k=>{
+    const r=selectedAssets.get(k);
+    return {k,q:getQty(k),range:r.range,devType:r.devType};
+  });
+  _bundles=[..._bundles.filter(b=>b.name!==name),{name,snap}];
+  localStorage.setItem('se_bundles',JSON.stringify(_bundles));
+  renderAssist();
+  showToast('Bundle "'+name+'" saved — '+snap.length+' assets');
+}
+
+function _loadBundle(name){
+  const b=_bundles.find(x=>x.name===name);
+  if(!b) return;
+  let added=0;
+  for(const s of b.snap){
+    const r=ASSET_ROWS.find(x=>x.range===s.range&&x.devType===s.devType);
+    if(r){const k=assetKey(r);selectedAssets.set(k,r);setQty(k,s.q||1);stampOnSelect(k);added++;}
+  }
+  renderAssetTable();
+  showToast('Loaded "'+name+'" — '+added+' assets added');
+}
+
+function _deleteBundle(name){
+  _bundles=_bundles.filter(b=>b.name!==name);
+  localStorage.setItem('se_bundles',JSON.stringify(_bundles));
+  renderAssist();
+}
+
+// ── Render assist section ───────────────────────────────────────
+function renderAssist(){
+  _renderAssistRow('assistRecent', _recentSearches,
+    r=>{const c=_chip('recent-chip',r,r);c.onclick=()=>_loadSearch(r);return c;},
+    null, '+ Save search', saveCurrentSearch, 'start searching…');
+
+  _renderAssistRow('assistPresets', _presets,
+    p=>{const c=_chip('preset-chip',p.name,p.query);c.onclick=()=>_loadSearch(p.query);
+        const x=_xBtn();x.onclick=(e)=>{e.stopPropagation();_deletePreset(p.name);};c.appendChild(x);return c;},
+    null, '+ Save search', saveCurrentSearch, 'none saved');
+
+  _renderAssistRow('assistBundles', _bundles,
+    b=>{const c=_chip('bundle-chip',b.name+' ('+b.snap.length+')',b.name);
+        c.onclick=()=>_loadBundle(b.name);
+        const x=_xBtn();x.onclick=(e)=>{e.stopPropagation();_deleteBundle(b.name);};c.appendChild(x);return c;},
+    null, '+ Save selection', saveCurrentBundle, 'none saved');
+}
+
+function _chip(cls,text,title){
+  const c=document.createElement('span');
+  c.className=cls;c.textContent=text;c.title=title||text;return c;
+}
+function _xBtn(){
+  const x=document.createElement('span');x.className='assist-x';x.innerHTML='&times;';return x;
+}
+function _renderAssistRow(id,items,makeChip,_unused,btnLabel,btnFn,emptyText){
+  const row=document.getElementById(id); if(!row) return;
+  const label=row.firstElementChild;
+  row.innerHTML=''; row.appendChild(label);
+  if(!items||items.length===0){
+    const e=document.createElement('span');e.className='assist-empty';e.textContent=emptyText;row.appendChild(e);
+  } else {
+    items.forEach(item=>row.appendChild(makeChip(item)));
+  }
+  const btn=document.createElement('button');
+  btn.className='assist-save-btn';btn.textContent=btnLabel;btn.onclick=btnFn;
+  row.appendChild(btn);
+}
+
+/* ── Live search tokens inside search box ── */
+const _OFFER_PREFIXES=['FSM2','FSM','ASP','ECR'];
+function renderSearchTokens(){
+  const badge=document.getElementById('searchModeBadge');
+  const inp=document.getElementById('unifiedSearch');
+  if(!badge||!inp) return;
+  const parsed=parseUnifiedSearch();
+  const raw=inp.value.trim();
+
+  if(!raw){
+    badge.className='search-mode-badge';
+    badge.innerHTML='';
+    inp.style.paddingRight='90px';
+    return;
+  }
+
+  const chips=[];
+  if(parsed.mode==='qty'){
+    chips.push(`<span class="smb-chip smb-qty">×${parsed.qty}</span>`);
+    (parsed.tokens||[]).forEach(t=>chips.push(_smbChip(t)));
+  }else if(parsed.mode==='cr'){
+    chips.push(`<span class="smb-chip smb-cr">CR</span>`);
+  }else{
+    (parsed.tokens||[]).forEach(t=>chips.push(_smbChip(t)));
+  }
+
+  badge.className='search-mode-badge has-chips';
+  badge.innerHTML=chips.join('');
+  // push input text left so it doesn't overlap chips
+  requestAnimationFrame(()=>{
+    inp.style.paddingRight=(badge.offsetWidth+16)+'px';
+  });
+}
+function _smbChip(t){
+  const up=t.toUpperCase();
+  for(const o of _OFFER_PREFIXES){if(up===o||up.startsWith(o)) return `<span class="smb-chip smb-offer-${o}">${up}</span>`;}
+  return `<span class="smb-chip smb-text">${esc(t)}</span>`;
+}
+
+// Hook recent tracking into search input
+const _origOnUnified = onUnifiedSearchInput;
+window.onUnifiedSearchInput = function(){
+  _origOnUnified();
+  renderSearchTokens();
+  const q=(document.getElementById('unifiedSearch').value||'').trim();
+  if(q.length>1) clearTimeout(window._recentTimer);
+  window._recentTimer=setTimeout(()=>{if(q.length>1)addToRecent(q);},1200);
+};
+
+// ── Paste product code list ─────────────────────────────────────
+function handleSearchPaste(e){
+  const text=(e.clipboardData||window.clipboardData).getData('text');
+  const lines=text.split(/[\r\n]+/).map(s=>s.trim()).filter(Boolean);
+  if(lines.length<2) return; // single line → normal paste
+  e.preventDefault();
+  const upper=lines.map(l=>l.toUpperCase());
+  const matches=ASSET_ROWS.filter(r=>upper.some(c=>r.code===c||r.range.toUpperCase()===c));
+  if(matches.length===0){showToast('No matches for pasted codes');return;}
+  const pq=presetQty();
+  matches.forEach(r=>{const k=assetKey(r);selectedAssets.set(k,r);setQty(k,pq);stampOnSelect(k);});
+  renderAssetTable();
+  showToast(matches.length+' asset'+(matches.length!==1?'s':'')+' matched and added');
+}
+
+// ── Gap quick-select ────────────────────────────────────────────
+function selectAllMissingOffer(offer){
+  // Respect active search/category filter — only act on currently visible rows
+  const rows=(lastVisibleRows&&lastVisibleRows.length?lastVisibleRows:ASSET_ROWS).filter(r=>!r.offers.has(offer));
+  const pq=presetQty();
+  rows.forEach(r=>{const k=assetKey(r);selectedAssets.set(k,r);setQty(k,pq);stampOnSelect(k);});
+  renderAssetTable();
+  showToast(rows.length+' visible assets missing '+offer+' added');
+}
+
+// ── Bulk float bar ──────────────────────────────────────────────
+function updateBulkFloat(){
+  const bar=document.getElementById('bulkFloat');
+  if(!bar) return;
+  const n=selectedAssets.size;
+  const lbl=document.getElementById('bulkFloatLbl');
+  if(n>1&&currentStep===1){
+    bar.classList.add('visible');
+    if(lbl) lbl.textContent=n+' assets selected';
+  } else {
+    bar.classList.remove('visible');
+  }
+}
+
+function applyBulkQty(){
+  const v=Math.max(1,parseInt(document.getElementById('bulkQtyInp').value)||1);
+  for(const k of selectedAssets.keys()) setQty(k,v);
+  renderAssetTable();
+  showToast('Qty '+v+' applied to all '+selectedAssets.size+' assets');
+}
+
+function deselectAllAssets(){
+  if(selectedAssets.size>0&&!confirm('Deselect all '+selectedAssets.size+' assets?')) return;
+  selectedAssets.clear();assetQty.clear();assetMounting.clear();assetPeriod.clear();
+  renderAssetTable();
+}
+
+// Patch renderAssetTable to drive the bulk float bar + autosave session
+const _origRenderAssetTable=renderAssetTable;
+window.renderAssetTable=function(){_origRenderAssetTable();updateBulkFloat();_saveSession();};
+
+// ── Session persistence ─────────────────────────────────────────
+function _saveSession(){
+  try{
+    const snap=[...selectedAssets.keys()].map(k=>{
+      const r=selectedAssets.get(k);
+      return{range:r.range,devType:r.devType,q:getQty(k),m:assetMounting.get(k)||null,p:assetPeriod.get(k)||null};
+    });
+    localStorage.setItem('se_session',JSON.stringify(snap));
+  }catch(e){}
+}
+
+function _restoreSession(){
+  try{
+    const snap=JSON.parse(localStorage.getItem('se_session')||'[]');
+    if(!snap.length) return;
+    for(const s of snap){
+      const r=ASSET_ROWS.find(x=>x.range===s.range&&x.devType===s.devType);
+      if(r){const k=assetKey(r);selectedAssets.set(k,r);setQty(k,s.q||1);stampOnSelect(k);
+        if(s.m)assetMounting.set(k,s.m);if(s.p)assetPeriod.set(k,s.p);}
+    }
+    if(selectedAssets.size>0){_origRenderAssetTable();updateBulkFloat();showToast('Session restored — '+selectedAssets.size+' assets');}
+  }catch(e){}
+}
+_restoreSession();
+
+// ── Keyboard navigation ─────────────────────────────────────────
+var _kbIdx=-1;
+
+function initKeyboardNav(){
+  document.addEventListener('keydown',e=>{
+    const active=document.activeElement;
+    const inInput=active&&(active.tagName==='INPUT'||active.tagName==='TEXTAREA');
+    if(e.key==='Escape'&&!inInput){
+      document.getElementById('unifiedSearch').value='';
+      window.onUnifiedSearchInput();return;
+    }
+    if(inInput&&active.id!=='unifiedSearch') return;
+    if(active.id==='unifiedSearch'&&e.key==='ArrowDown'){e.preventDefault();_kbMove(0);return;}
+    if(!inInput){
+      if(e.key==='ArrowDown'){e.preventDefault();_kbMove(_kbIdx+1);}
+      else if(e.key==='ArrowUp'){e.preventDefault();_kbMove(_kbIdx-1);}
+      else if(e.key===' '){
+        e.preventDefault();
+        const rows=_kbRows();
+        if(_kbIdx>=0&&_kbIdx<rows.length){const cb=rows[_kbIdx].querySelector('input[type=checkbox]');if(cb)cb.click();}
+      }
+    }
+  });
+}
+
+function _kbRows(){return[...document.querySelectorAll('#assetTbody tr')];}
+
+function _kbMove(idx){
+  const rows=_kbRows();
+  if(!rows.length) return;
+  _kbIdx=Math.max(0,Math.min(rows.length-1,idx));
+  rows.forEach((r,i)=>{
+    r.style.outline=i===_kbIdx?'2px solid #3DCD58':'none';
+    r.style.outlineOffset='-2px';
+  });
+  if(rows[_kbIdx]) rows[_kbIdx].scrollIntoView({block:'nearest'});
+}
+
+// ═══════════════════════════════════════════════════════════════
+// IN-APP TRAINER
+// ═══════════════════════════════════════════════════════════════
+const TRAINER_STEPS=[
+  {title:'Welcome to the Guide',
+   body:'This quick tour shows every shortcut for selecting assets in seconds. Click <strong>Next</strong> to begin, or skip anytime.',
+   sel:null,pos:'center'},
+  {title:'Smart search bar',
+   body:'Type anything — range name, product code, device type, service name, or offer code.<br><br>Prefix with a number to set qty: <code>5 relay easergy fsm2</code> filters Easergy relays with FSM2 offer <em>and</em> sets qty to 5.',
+   sel:'#unifiedSearch',pos:'below'},
+  {title:'Recent searches',
+   body:'Your last searches appear here as chips. Click one to instantly re-run it. They persist across sessions.',
+   sel:'#assistRecent',pos:'below'},
+  {title:'Saved presets',
+   body:'Click <strong>+ Save search</strong> to name and save any search. One click reloads it. Great for recurring queries like "easergy protection relay fsm2".',
+   sel:'#assistPresets',pos:'below'},
+  {title:'Category pills',
+   body:'Click <strong>LV</strong>, <strong>MV</strong>, <strong>Relay</strong> etc. to filter by category. The <strong>+all</strong> button next to each pill selects every asset in that category in one click.',
+   sel:'#catPills',pos:'below'},
+  {title:'Gap filter + +all',
+   body:'The gap bar shows how many assets are <em>missing</em> each offer type. Click a chip to filter. Hit <strong>+all</strong> beside it to select every missing asset instantly.',
+   sel:'#gapBar',pos:'below'},
+  {title:'Select all visible',
+   body:'After filtering the list with your search, click <strong>Select all visible</strong> to add every row at once — using the qty from your search.',
+   sel:'.bulk-actions',pos:'below'},
+  {title:'Bulk qty toolbar',
+   body:'When 2 or more assets are selected, a toolbar appears at the bottom of the screen. Use it to set qty for all selected assets at once, or deselect everything.',
+   sel:'#bulkFloat',pos:'above'},
+  {title:'Saved bundles',
+   body:'Select a set of assets, then click <strong>+ Save selection</strong> to create a bundle. Clicking the bundle later re-adds all those assets with their saved quantities.',
+   sel:'#assistBundles',pos:'below'},
+  {title:'Paste import',
+   body:'Copy a column of product codes from Excel (one per line) and paste into the search box. The tool auto-matches all codes and adds them to your selection.',
+   sel:'#unifiedSearch',pos:'below'},
+  {title:'Keyboard shortcuts',
+   body:'<strong>↓ / ↑</strong> — move focus through the list<br><strong>Space</strong> — check / uncheck the focused row<br><strong>Escape</strong> — clear search<br><br>Combine with search to navigate any filtered list hands-free.',
+   sel:null,pos:'center'},
+  {title:"You're ready!",
+   body:'Use the search + presets + bundles together to go from zero to a full asset config in seconds. Hit <strong>Configure →</strong> when you\'re done selecting.',
+   sel:null,pos:'center'},
+];
+
+let _tStep=0;
+
+function startTrainer(){
+  _tStep=0;
+  document.getElementById('trainerBackdrop').classList.add('open');
+  _showTrainerStep();
+}
+
+function closeTrainer(){
+  document.getElementById('trainerBackdrop').classList.remove('open');
+  const ring=document.getElementById('trainerRing');
+  const card=document.getElementById('trainerCard');
+  if(ring) ring.style.display='none';
+  if(card) card.style.display='none';
+}
+
+function trainerStep(dir){
+  _tStep=Math.max(0,Math.min(TRAINER_STEPS.length-1,_tStep+dir));
+  _showTrainerStep();
+}
+
+function _showTrainerStep(){
+  const s=TRAINER_STEPS[_tStep];
+  const ring=document.getElementById('trainerRing');
+  const card=document.getElementById('trainerCard');
+  if(!ring||!card) return;
+
+  document.getElementById('tTitle').textContent=s.title;
+  document.getElementById('tBody').innerHTML=s.body;
+  document.getElementById('tBack').style.visibility=_tStep===0?'hidden':'visible';
+  const nextBtn=document.getElementById('tNext');
+  nextBtn.textContent=_tStep===TRAINER_STEPS.length-1?'Done ✓':'Next →';
+  if(_tStep===TRAINER_STEPS.length-1) nextBtn.onclick=closeTrainer;
+  else nextBtn.onclick=()=>trainerStep(1);
+
+  // Dots
+  const dotsEl=document.getElementById('tDots');
+  dotsEl.innerHTML=TRAINER_STEPS.map((_,i)=>`<span class="t-dot${i===_tStep?' on':''}"></span>`).join('');
+
+  // Highlight target
+  if(s.sel){
+    const el=document.querySelector(s.sel);
+    if(el){
+      ring.style.display='block';
+      card.style.display='block';
+      const rect=el.getBoundingClientRect();
+      const pad=8;
+      ring.style.left=(rect.left-pad)+'px';
+      ring.style.top=(rect.top-pad)+'px';
+      ring.style.width=(rect.width+pad*2)+'px';
+      ring.style.height=(rect.height+pad*2)+'px';
+      // Position card
+      const cw=324,ch=220;
+      let cx=rect.left,cy;
+      if(s.pos==='below') cy=rect.bottom+pad+16;
+      else cy=rect.top-ch-pad-16;
+      // clamp to viewport
+      cx=Math.max(12,Math.min(window.innerWidth-cw-12,cx));
+      cy=Math.max(12,Math.min(window.innerHeight-ch-12,cy));
+      card.style.left=cx+'px';card.style.top=cy+'px';
+    } else {
+      _centerCard(ring,card);
+    }
+  } else {
+    ring.style.display='none';
+    _centerCard(null,card);
+  }
+}
+
+function _centerCard(ring,card){
+  if(ring) ring.style.display='none';
+  card.style.display='block';
+  card.style.left='50%';card.style.top='50%';
+  card.style.transform='translate(-50%,-50%)';
+  setTimeout(()=>{card.style.transform='';
+    card.style.left=Math.max(12,(window.innerWidth-324)/2)+'px';
+    card.style.top=Math.max(12,(window.innerHeight-260)/2)+'px';
+  },0);
+}
 </script>
+
+<!-- ── Bulk float bar ── -->
+<div class="bulk-float" id="bulkFloat">
+  <span class="bulk-float-lbl" id="bulkFloatLbl">0 assets selected</span>
+  <span class="bulk-float-sep">·</span>
+  <span style="font-size:11px;color:#8FBFAA">Set qty all:</span>
+  <input type="number" class="bulk-qty-inp" id="bulkQtyInp" min="1" value="1"/>
+  <button class="bulk-float-btn bfb-apply" onclick="applyBulkQty()">Apply</button>
+  <button class="bulk-float-btn bfb-bundle" onclick="saveCurrentBundle()">Save as bundle</button>
+  <button class="bulk-float-btn bfb-desel" onclick="deselectAllAssets()">Deselect all</button>
+  <button onclick="document.getElementById('bulkFloat').classList.remove('visible')" style="background:none;border:none;color:#5a6a7a;font-size:18px;cursor:pointer;padding:0 0 0 6px;line-height:1" title="Dismiss">&#10005;</button>
+</div>
+
+<!-- ── Trainer overlay ── -->
+<div class="trainer-backdrop" id="trainerBackdrop" onclick="closeTrainer()"></div>
+<div class="trainer-ring" id="trainerRing" style="display:none"></div>
+<div class="trainer-card" id="trainerCard" style="display:none" onclick="event.stopPropagation()">
+  <button class="t-close" onclick="closeTrainer()">&#10005;</button>
+  <div class="trainer-card-title" id="tTitle"></div>
+  <div class="trainer-card-body" id="tBody"></div>
+  <div class="trainer-footer">
+    <div class="trainer-dots" id="tDots"></div>
+    <div class="trainer-nav">
+      <button class="t-back" id="tBack" onclick="trainerStep(-1)">← Back</button>
+      <button class="t-next" id="tNext" onclick="trainerStep(1)">Next →</button>
+    </div>
+  </div>
+</div>
 </body>
 </html>
 
